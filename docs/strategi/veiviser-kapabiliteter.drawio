@@ -1,14 +1,14 @@
 <mxfile host="65bd71144e">
     <diagram id="cap-map" name="Kapabilitetskart">
-        <mxGraphModel dx="1600" dy="1209" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="720" math="0" shadow="0">
+        <mxGraphModel dx="2011" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="720" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#333333;" value="Kapabiliteter for digital veiviser – sammenstilling fra arbeidsdokument" vertex="1">
-                    <mxGeometry height="38" width="1500" x="35" y="20" as="geometry"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#333333;" value="Kapabiliteter for digital veiviser" vertex="1">
+                    <mxGeometry height="38" width="855" x="35" y="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontColor=#333333;" value="Mørk blå = egen beskrivelse i kilden  |  Lys blå = kun nevnt  |  Tematiske grupper, ikke formelt kapabilitetshierarki" vertex="1">
-                    <mxGeometry height="30" width="1500" x="35" y="62" as="geometry"/>
+                    <mxGeometry height="30" width="1005" x="35" y="62" as="geometry"/>
                 </mxCell>
                 <mxCell id="grp-front" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;dashed=1;fillColor=none;fontSize=17;fontStyle=1;fontColor=#333333;verticalAlign=top;spacingTop=12;" value="Pasient- og tjenestenære evner" vertex="1">
                     <mxGeometry height="480" width="500" x="30" y="110" as="geometry"/>
@@ -17,7 +17,7 @@
                     <mxGeometry height="480" width="500" x="550" y="110" as="geometry"/>
                 </mxCell>
                 <mxCell id="grp-foundation" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;dashed=1;fillColor=none;fontSize=17;fontStyle=1;fontColor=#333333;verticalAlign=top;spacingTop=12;" value="Grunnmur og økosystem" vertex="1">
-                    <mxGeometry height="480" width="500" x="1070" y="110" as="geometry"/>
+                    <mxGeometry height="240" width="1020" x="30" y="620" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-map" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Kartlegging" vertex="1">
                     <mxGeometry height="62" width="215" x="55" y="165" as="geometry"/>
@@ -71,57 +71,54 @@
                     <mxGeometry height="62" width="215" x="575" y="405" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-catalog" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Tjenestekatalog / katalogtjenester" vertex="1">
-                    <mxGeometry height="62" width="215" x="1095" y="165" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="55" y="680" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-quality" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Kvalitetssikring" vertex="1">
-                    <mxGeometry height="62" width="215" x="1330" y="165" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="290" y="680" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-information" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Informasjonsforvaltning" vertex="1">
-                    <mxGeometry height="62" width="215" x="1095" y="245" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="55" y="760" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-collaboration" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Samhandling" vertex="1">
-                    <mxGeometry height="62" width="215" x="1330" y="245" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="290" y="760" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-quality-governance" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Kvalitet og styring" vertex="1">
-                    <mxGeometry height="62" width="215" x="1095" y="325" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="575" y="680" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-financing" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Finansiering" vertex="1">
-                    <mxGeometry height="62" width="215" x="1330" y="325" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="810" y="680" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-orchestration" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Orkestrering / dirigering" vertex="1">
-                    <mxGeometry height="62" width="215" x="1095" y="405" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="575" y="760" as="geometry"/>
                 </mxCell>
                 <mxCell id="c-platform" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Plattform" vertex="1">
-                    <mxGeometry height="62" width="215" x="1330" y="405" as="geometry"/>
-                </mxCell>
-                <mxCell id="note" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#666666;" value="* Kilden markerer Søking med stiplet ramme og Administrering med spørsmålstegn. Se markdown for beskrivelser, kildebegrensninger og analytiske merknader." vertex="1">
-                    <mxGeometry height="35" width="1500" x="35" y="625" as="geometry"/>
+                    <mxGeometry height="62" width="215" x="810" y="760" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="cap-relations" name="Illustrerte relasjoner">
-        <mxGraphModel dx="1571" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1250" math="0" shadow="0">
+        <mxGraphModel dx="2011" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1250" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="r-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#333333;" value="Sammenhenger eksplisitt vist i kilden" vertex="1">
-                    <mxGeometry height="38" width="1500" x="35" y="20" as="geometry"/>
+                <mxCell id="r-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#333333;" value="Sammenhenger mellom kapabiliteter" vertex="1">
+                    <mxGeometry height="38" width="875" x="35" y="20" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontColor=#333333;" value="Doble piler gjengir gjensidige koblinger i kildens skisser. De viser ikke ansvar, implementasjon eller nødvendigvis styrende avhengighet." vertex="1">
-                    <mxGeometry height="30" width="1500" x="35" y="62" as="geometry"/>
+                    <mxGeometry height="30" width="875" x="35" y="62" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-core-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#999999;verticalAlign=top;spacingTop=10;fontSize=16;fontStyle=1;" value="Kartlegging, triagering, veivisning og helserådgivning" vertex="1">
-                    <mxGeometry height="400" width="680" x="30" y="110" as="geometry"/>
+                    <mxGeometry height="370" width="680" x="30" y="110" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-base-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#999999;verticalAlign=top;spacingTop=10;fontSize=16;fontStyle=1;" value="Grunnmur: katalog, kvalitet, informasjon og samhandling" vertex="1">
-                    <mxGeometry height="400" width="820" x="740" y="110" as="geometry"/>
+                    <mxGeometry height="370" width="820" x="740" y="110" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-orch-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#999999;verticalAlign=top;spacingTop=10;fontSize=16;fontStyle=1;" value="Dirigering / orkestrering" vertex="1">
-                    <mxGeometry height="620" width="990" x="30" y="545" as="geometry"/>
+                    <mxGeometry height="500" width="990" x="30" y="520" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-treatment-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;strokeColor=#999999;verticalAlign=top;spacingTop=10;fontSize=16;fontStyle=1;" value="Behandling og behandlingsformer" vertex="1">
-                    <mxGeometry height="300" width="510" x="1050" y="545" as="geometry"/>
+                    <mxGeometry height="280" width="510" x="1050" y="520" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-kart" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Kartlegging" vertex="1">
                     <mxGeometry height="65" width="220" x="85" y="190" as="geometry"/>
@@ -141,10 +138,10 @@
                 <mxCell id="r-kart-guide" edge="1" parent="1" source="r-kart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-guide">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="r-kart-advice" edge="1" parent="1" source="r-kart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-advice">
+                <mxCell id="r-kart-advice" edge="1" parent="1" source="r-kart" style="rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-advice">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="r-triage-guide" edge="1" parent="1" source="r-triage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-guide">
+                <mxCell id="r-triage-guide" edge="1" parent="1" source="r-triage" style="rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-guide">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-triage-advice" edge="1" parent="1" source="r-triage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-advice">
@@ -171,32 +168,32 @@
                 <mxCell id="r-catalog-info" edge="1" parent="1" source="r-catalog" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-information">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="r-quality-info" edge="1" parent="1" source="r-quality" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-information">
+                <mxCell id="r-quality-info" edge="1" parent="1" source="r-quality" style="rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-information">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-collab-info" edge="1" parent="1" source="r-collaboration" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-information">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-orch" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Dirigering / orkestrering" vertex="1">
-                    <mxGeometry height="70" width="260" x="385" y="785" as="geometry"/>
+                    <mxGeometry height="70" width="840" x="90" y="750" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-search" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Søking *" vertex="1">
-                    <mxGeometry height="62" width="210" x="90" y="625" as="geometry"/>
+                    <mxGeometry height="62" width="210" x="90" y="590" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-kart2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Kartlegging" vertex="1">
-                    <mxGeometry height="62" width="210" x="405" y="625" as="geometry"/>
+                    <mxGeometry height="62" width="210" x="405" y="590" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-triage2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Triagering" vertex="1">
-                    <mxGeometry height="62" width="210" x="720" y="625" as="geometry"/>
+                    <mxGeometry height="62" width="210" x="720" y="590" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-admin" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Administrering? *" vertex="1">
-                    <mxGeometry height="62" width="210" x="90" y="955" as="geometry"/>
+                    <mxGeometry height="62" width="210" x="90" y="920" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-guide2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Veivisning" vertex="1">
-                    <mxGeometry height="62" width="210" x="405" y="955" as="geometry"/>
+                    <mxGeometry height="62" width="210" x="405" y="920" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-advice2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#D5E8D4;fontColor=#274E13;fontSize=15;" value="Helserådgivning" vertex="1">
-                    <mxGeometry height="62" width="210" x="720" y="955" as="geometry"/>
+                    <mxGeometry height="62" width="210" x="720" y="920" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-orch-search" edge="1" parent="1" source="r-orch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-search">
                     <mxGeometry relative="1" as="geometry"/>
@@ -216,20 +213,17 @@
                 <mxCell id="r-orch-advice" edge="1" parent="1" source="r-orch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-advice2">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="r-orch-note" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontColor=#666666;" value="* Uavklart i kilden" vertex="1">
-                    <mxGeometry height="28" width="250" x="70" y="1090" as="geometry"/>
-                </mxCell>
                 <mxCell id="r-treatment" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=15;" value="Behandling" vertex="1">
-                    <mxGeometry height="62" width="250" x="1170" y="625" as="geometry"/>
+                    <mxGeometry height="62" width="250" x="1170" y="600" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-self-help" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=14;" value="Selvhjelp" vertex="1">
-                    <mxGeometry height="62" width="145" x="1070" y="730" as="geometry"/>
+                    <mxGeometry height="62" width="145" x="1070" y="705" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-digital-treatment" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=14;" value="Digital behandling" vertex="1">
-                    <mxGeometry height="62" width="145" x="1225" y="730" as="geometry"/>
+                    <mxGeometry height="62" width="145" x="1225" y="705" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-physical-treatment" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#DAE8FC;fontColor=#1B3A57;fontSize=14;" value="Fysisk behandling" vertex="1">
-                    <mxGeometry height="62" width="145" x="1380" y="730" as="geometry"/>
+                    <mxGeometry height="62" width="145" x="1380" y="705" as="geometry"/>
                 </mxCell>
                 <mxCell id="r-treatment-self" edge="1" parent="1" source="r-treatment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#52677A;strokeWidth=1.5;" target="r-self-help">
                     <mxGeometry relative="1" as="geometry"/>
