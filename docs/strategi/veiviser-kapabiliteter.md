@@ -26,7 +26,6 @@
 | Bestilling | Nevnt i oversikten over grunnmur-/plattformevner. Ingen nærmere beskrivelse er gitt. | Ikke beskrevet. |
 | Planlegging | Nevnt i oversikten over grunnmur-/plattformevner og i en opplisting. Ingen nærmere beskrivelse er gitt. | Ikke beskrevet. |
 | Kvalitet og styring | Nevnt som en støtte-/plattformevne. Presentasjonen beskriver kvalitetssikring separat, men avklarer ikke om dette er samme eller en bredere evne. | Ikke beskrevet. |
-| Finansiering | Nevnt som støtte-/plattformevne og som et tema under juridisk modenhet. Ingen egen kapabilitetsbeskrivelse er gitt. | Ikke beskrevet som kapabilitet. |
 | Plattform | Inngår i betegnelsen «Orkestrering/plattform» i grunnmurillustrasjonen, uten egen avgrensning eller beskrivelse. | Ikke beskrevet. |
 
 ## Behandling
