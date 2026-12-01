@@ -6,6 +6,10 @@ Gjør en analyse av ulike kapabiliteter som må til for å svare ut behovene som
   * Nivå 1: Overordnede kjerneområder (f.eks. Pasientoppfølging, Klinisk dokumentasjon, Logistikk, Sikkerhet).
   * Nivå 2: Funksjonelle områder understøttet av helsepersonell eller systemer.
 
+## Hvordan finne kapabiliteter
+
+Et søk etter "kapabilitet" ordet vil bare finne et utsnitt av evnene vi er ute etter i denne oversikten. Den helhetlige kapabiltetsbeskrivelsen vi er ute etter her må beskrive de kapabilitetene som til sammen svarer ut behovene og målene som er beskrevet i kildene. Det betyr at der det er gap mellom målbildet som er beskrevet og behovene som skal dekkes i eksisterende og beskrevne kapabiltieter, så må disse gapene dekkes med kapabiliteter som ikke er beskrevet eller laget ennå.
+
 ## Input
 
 Bruk bare markdown konverterte dokumenter. Konsentrere om de kildene som er angitt i listen.

@@ -1,0 +1,203 @@
+# Tverrkildemodell for kapabiliteter
+
+## Formål og hovedfunn
+
+Kildene peker samlet mot en helse- og omsorgstjeneste der innbyggeren skal finne og få riktig hjelp tidligere, kunne mestre mer selv og følge egen og næres helse, samtidig som helsepersonell får bedre beslutningsgrunnlag, mer sammenhengende arbeidsflyt og mindre unødvendig administrasjon. Dette forutsetter at digitale tilbud inngår i ordinære pasientforløp og samspiller med helsepersonell, virksomheter og felles nasjonale tjenester.
+
+Modellen nedenfor er en syntese av **kapabiliteter som samlet må til for å møte mål og behov i kildene**. Den er ikke en opplisting av bare evner kildene allerede kaller «kapabiliteter». Den etablerte e-helsemodellen gir et viktig funksjonelt fundament, mens de øvrige kildene tilfører konkrete innbyggerbehov, mål for digitale tjenester og organisatoriske forutsetninger. Der helheten eller en nødvendig evne ikke er beskrevet som en sammenhengende kapasitet, er dette markert som et **utledet gap**.
+
+Modellen stopper ved nivå 1 og 2, i tråd med oppdraget. Nivå 2-navn er formulert som evner, ikke som produkter eller tekniske komponenter.
+
+## Hvordan lese modellen
+
+- **Nivå 1** samler et varig hovedområde der virksomheten må kunne skape verdi.
+- **Nivå 2** beskriver funksjonelle evner som helsepersonell, innbyggere, virksomheter eller fellestjenester må kunne utføre.
+- **Kildebeskrevet** betyr at evnen eller funksjonen omtales i en eller flere kilder. Det betyr ikke i seg selv at den er innført eller fungerer nasjonalt.
+- **Syntetisert** betyr at evnen er nødvendig for å få mål og behov til å henge sammen, men at den ikke er tydelig avgrenset som en egen, sammenhengende evne i kildene.
+- **Realisering ikke dokumentert** betyr at kildene beskriver behov, mål, forslag eller utprøving, men ikke gir grunnlag for å slå fast en etablert nasjonal kapabilitet.
+
+Kildekodene i tabellene viser til dokumenter og relevante deler i [kildelisten](#kilder). Flere koder på samme rad viser at samme funksjonelle behov går igjen på tvers av rapportene.
+
+## Kapabilitetsmodell
+
+### Oversikt over nivå 1-kapabiliteter
+
+#### Logikk bak inndelingen
+
+De 11 områdene er **ikke kopiert fra én kilde som en ferdig modell**. De er valgt ved å sammenstille:
+
+- e-helsekapabilitetene som et funksjonelt utgangspunkt for klinisk dokumentasjon, planlegging, innbyggertjenester, data og personvern [E];
+- målene for innbyggerinvolvering, enklere arbeidshverdag, helsedata, samhandling og gjennomføringskraft [G], utdypet i veikartene [J], [K];
+- de konkrete behovene for digital førstelinje, forebygging, mestring, digitale verktøy og behandling [A], [B], [C], [D], [L];
+- krav til sammenhengende tjenester, pasientsikkerhet, produktivitet, organisering og innføring [F], [H], [I].
+
+Inndelingen følger en praktisk verdikjede: **finne hjelp → forebygge og mestre → vurdere og behandle → koordinere forløpet → dokumentere og dele informasjon → sikre kvalitet og tillit → gjennomføre og lære**. Et eget hovedområde for sikkerhet synliggjør at personvern og informasjonssikkerhet må forvaltes aktivt, selv om de også gjelder på tvers av alle de andre områdene.
+
+De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: brede nok til å samle relaterte evner, men adskilte nok til å synliggjøre ulike verdier og ansvar. Det er en analytisk modell, ikke en påstand om at områdene er helt uavhengige eller den eneste mulige inndelingen. Grensene er særlig viktige her:
+
+- **Digital tilgang og dialog:** tilgang/navigasjon gjelder å finne og nå riktig tilbud; dialog og medvirkning gjelder samhandling og oppgaver når innbyggeren er i kontakt med tjenesten.
+- **Mestring og klinisk behandling:** mestring omfatter forebygging og egeninnsats; klinisk behandling omfatter vurdering og helsehjelp med faglig ansvar.
+- **Dokumentasjon og interoperabilitet:** dokumentasjon gjelder å registrere og hente kliniske opplysninger; interoperabilitet gjelder at opplysninger og begreper kan forstås og utveksles mellom aktører og systemer.
+- **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
+- **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
+
+#### Liste over nivå 1-kapabiliteter
+
+Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor.
+
+1. **Digital tilgang, navigasjon og inkludering** — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte.
+2. **Forebygging, mestring og digitale helsetilbud** — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.
+3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
+4. **Sammenhengende forløp og samhandling** — koordinere planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
+5. **Klinisk dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innsyn.
+6. **Dialog, medvirkning og innbyggertjenester** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.
+7. **Samhandling, interoperabilitet og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
+8. **Kvalitet, pasientsikkerhet og kunnskapsstyring** — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge.
+9. **Personvern, sikkerhet og tillit** — beskytte opplysninger og tjenester gjennom identitets- og tilgangsstyring, personvernvalg, sporbarhet og sikker drift.
+10. **Arbeidsflyt, kapasitet og gjennomføring** — understøtte helsepersonells arbeidsprosesser og ressurser, og sørge for at digitale tilbud kan innføres og forvaltes.
+11. **Innsikt, evaluering og kontinuerlig forbedring** — måle bruk, kvalitet, effekt og ressursbruk, analysere resultatene og bruke dem til å forbedre tjenestene.
+
+### Nivå 1: Digital tilgang, navigasjon og inkludering
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Finne informasjon, tjenester og verktøy | Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy. | Kildebeskrevet: [A], [B], [F], [G], [J], [K]. Realisering er fragmentert og ikke dokumentert som én samlet katalog og inngang. |
+| Avklare behov og hastegrad | Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
+| Veivise til riktig hjelp | Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre. | Kildebeskrevet: [B], [C], [D], [F], [I], [K]. **Syntetisert gap:** Kildene beskriver flere innganger og tiltak, men ikke en gjennomgående evne som holder sammen navigasjon, valg og trygg overlevering. |
+| Sikre likeverdig og tilgjengelig tilgang | Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [K]. Behovet er tydelig; helhetlig realisering på tvers av tilbud er ikke dokumentert. |
+
+### Nivå 1: Forebygging, mestring og digitale helsetilbud
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Formidle helseinformasjon og opplæring | Tilby oppdatert helseinformasjon, psykoedukasjon, lærings- og mestringsressurser som styrker helsekompetanse og informerte valg. | Kildebeskrevet: [A], [B], [E], [F], [G], [H], [I], [K]. |
+| Tilby kvalitetssikret digital selvhjelp | Gjøre egnede selvhjelpsverktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [J], [K], [L]. Kildene beskriver varierende kvalitet, bruk og tilgang. |
+| Levere veiledet digital behandling | Tilby internettveiledet behandling og digitale behandlingsforløp med riktig grad av oppfølging fra helsepersonell. | Kildebeskrevet: [B], [D], [E], [F], [H], [I], [L]. Må avgrenses fra selvhjelp uten helsehjelp og kobles til klinisk ansvar. |
+| Støtte egenregistrering og egenoppfølging | La innbygger registrere symptomer, målinger, erfaringer og fremdrift slik at informasjonen kan brukes i egenmestring og, når relevant, i helsehjelp. | Kildebeskrevet: [B], [E], [F], [G], [I], [J], [K]. **Realisering ikke dokumentert:** trygg og nyttig kobling fra verktøy til klinisk oppfølging varierer. |
+| Følge opp bruk og behov over tid | Oppdage endring eller manglende fremdrift, gi tilpasset støtte og koble inn helsepersonell når situasjonen tilsier det. | Kildebeskrevet: [B], [E], [F], [I]. **Syntetisert gap:** Kildene etterspør oppfølging, men beskriver ikke én samlet evne med ansvar, terskler og lukket oppfølgingssløyfe på tvers av tilbud. |
+
+### Nivå 1: Klinisk vurdering og behandling
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Kartlegge og vurdere helsetilstand | Samle relevant informasjon fra innbygger, helsepersonell og målinger; vurdere symptomer, behov og kontekst som grunnlag for helsehjelp. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. E-helsemodellen skiller datainnhenting fra vurdering og diagnostisering. |
+| Støtte kliniske beslutninger | Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. KI-støtte forutsetter kvalitet, risikostyring og menneskelig kontroll. |
+| Yte digital helsehjelp | Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
+| Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
+
+### Nivå 1: Sammenhengende forløp og samhandling
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Utforme og følge felles planer | Opprette, dele og oppdatere planer med mål, tiltak, tidslinje og ansvar på tvers av faggrupper og virksomheter. | Kildebeskrevet: [D], [E], [F], [H]. E-helsemodellen beskriver plan, oppgaveadministrasjon og fagfellestøtte; ungdomsutredningen konkretiserer behovet for felles plan og avklaringsteam. |
+| Koordinere oppgaver og ansvar | Gjøre tydelig hvem som har ansvar for neste oppgave, følge status og sikre at ansvar faktisk overtas ved overføring. | Kildebeskrevet: [D], [E], [F], [H], [K]. **Realisering ikke dokumentert:** Ansvar og informasjonsflyt er fortsatt beskrevet som fragmentert eller personavhengig. |
+| Håndtere henvisninger og overganger | Understøtte henvisning, vurdering, tilbakemelding, avslag/alternativt tilbud og oppfølging til mottakende tjeneste har overtatt eller behovet er avklart. | Kildebeskrevet: [D], [E], [F], [K]. **Syntetisert gap:** Lukket sløyfe fra henvisning til bekreftet oppstart eller alternativ hjelp er ikke dokumentert som en helhetlig nasjonal evne. |
+| Samarbeide tverrfaglig og på tvers av nivåer | Dele nødvendig informasjon og gjennomføre felles vurdering mellom kommunale tjenester, fastlege og spesialisthelsetjeneste, med relevant involvering av pasient og pårørende. | Kildebeskrevet: [B], [D], [E], [F], [G], [H], [I], [K]. For ungdomstjenesten beskrives også behov for tverrsektorielt samarbeid, men oppdragets avgrensning gir ikke grunnlag for å anta at slik samhandling er etablert. |
+
+### Nivå 1: Klinisk dokumentasjon og tilgang til helseopplysninger
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Dokumentere forløp og helsetilstand | Registrere kliniske vurderinger, tiltak, målinger og pasientrapporterte opplysninger strukturert og forståelig, med sporbar historikk. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. E-helsemodellen beskriver dokumentasjon fra personell, teknisk utstyr og innbyggere. |
+| Gjenbruke og sammenstille relevante opplysninger | Hente frem oppdatert og relevant informasjon fra journaler, prøvesvar, legemiddelopplysninger, måledata og andre kilder uten unødvendig dobbeltregistrering. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. Fragmentert tilgang og manuell innhenting omtales som vedvarende utfordringer. |
+| Gi innsyn og oversikt over eget forløp | Gjøre relevante helseopplysninger, avtaler, henvisningsstatus og forløpsinformasjon forståelig tilgjengelig for innbygger og autoriserte representanter. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. Tilgang, timing og eventuell forsinkelse må følge rettigheter og forsvarlighetsvurderinger. |
+
+### Nivå 1: Dialog, medvirkning og innbyggertjenester
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Kommunisere sikkert med helse- og omsorgstjenesten | Støtte digital dialog mellom innbygger, pårørende og helsepersonell før, under og etter konsultasjoner. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [J], [K]. |
+| Administrere avtaler og tjenestekontakt | Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp. | Kildebeskrevet: [C], [E], [F], [G], [J], [K]. |
+| Støtte medvirkning og representasjon | La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. **Realisering ikke dokumentert:** Kildene beskriver fortsatt begrensninger og behov for bedre fullmakts- og reservasjonsfunksjoner. |
+
+### Nivå 1: Samhandling, interoperabilitet og informasjonsforvaltning
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Dele og utveksle informasjon på tvers | Gjøre relevante helseopplysninger tilgjengelige mellom aktører og løsninger når de trengs i helsehjelpen. Omfatter datautveksling og integrasjon av digitale verktøy med Helsenorge og journal-/fagsystemer; API-er og andre grensesnitt er måter å realisere evnen på. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. Kildene beskriver både eksisterende meldingsutveksling og behov for bredere datadeling. Utveksling med tredjepartsapplikasjoner er et dokumentert realiseringsgap. |
+| Standardisere og forvalte helsedata | Vedlikeholde felles begreper, kodeverk, informasjonsmodeller, metadata og kvalitetsregler slik at data kan forstås og gjenbrukes. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. Manglende standardisering og semantikk omtales som gap i flere kilder. |
+| Forvalte kataloger og innhold | Publisere, kvalitetssikre, oppdatere og gjenbruke informasjon om tjenester, tilbud, kunnskapsinnhold og digitale verktøy med tydelig eierskap. | Kildebeskrevet: [A], [B], [E], [F], [G], [I], [J], [K], [L]. Forslag om forvaltningsmodell og kvalitetssikring finnes, men kildene viser også uavklarte roller og semantikk. |
+
+### Nivå 1: Kvalitet, pasientsikkerhet og kunnskapsstyring
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Vurdere kvalitet og egnethet | Vurdere dokumentert effekt, sikkerhet, personvern, brukskvalitet og målgruppeegnethet for digitale verktøy før anbefaling eller bruk. | Kildebeskrevet: [A], [B], [F], [G], [I], [J], [K], [L]. [L] beskriver flere mulige modeller, ikke et vedtatt nasjonalt rammeverk. |
+| Forvalte klinisk kunnskap og innhold | Sikre at råd, veiledning, behandlingsinnhold og beslutningsstøtte bygger på oppdatert og etterprøvbar kunnskap. | Kildebeskrevet: [A], [B], [E], [F], [G], [H], [I], [J], [L]. |
+| Styre klinisk risiko og følge opp avvik | Definere grenser, eskalering, menneskelig kontroll, varsling og håndtering av uønskede hendelser for råd, triage, KI og digitale behandlingstilbud. | Kildebeskrevet: [B], [E], [F], [G], [I], [L]. **Syntetisert gap:** Kildene peker på nødvendige sikkerhetstiltak, men ikke én samlet løpende styring fra før-innføring til overvåking og korrigering. |
+
+### Nivå 1: Personvern, sikkerhet og tillit
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Identifisere brukere og styre tilgang | Autentisere innbygger, representant og helsepersonell, og gi rolle- og formålsbasert tilgang til opplysninger og funksjoner. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. |
+| Forvalte samtykke, fullmakt og reservasjon | Registrere og håndheve innbyggerens valg om representasjon, deling, innsyn og bruk av opplysninger. | Kildebeskrevet: [E], [F], [G], [J], [K]. NOU-en peker på begrensninger i dagens løsninger og behov for bedre nasjonal støtte. |
+| Sikre sporbar og robust drift | Logge tilgang og handlinger, beskytte informasjon, håndtere sikkerhetshendelser og opprettholde tilgjengelighet og kontinuitet. | Kildebeskrevet: [E], [F], [G], [J], [K]. Sikkerhet og robusthet er forutsetninger for tillit, ikke bare tekniske egenskaper ved en enkelt løsning. |
+
+### Nivå 1: Arbeidsflyt, kapasitet og gjennomføring
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Understøtte klinisk arbeidsflyt | Integrere digitale oppgaver i journal- og arbeidsflater, redusere dobbeltregistrering og gjøre relevant støtte tilgjengelig der arbeidet utføres. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. |
+| Planlegge og disponere personell og ressurser | Planlegge kapasitet, kompetanse, bemanning og oppgaver slik at tilgjengelige ressurser brukes der behovet er størst. | Kildebeskrevet: [E], [F], [G], [H], [I]. KI og automatisering omtales som mulige virkemidler med krav til kvalitet, kompetanse og menneskelig kontroll. |
+| Anskaffe, innføre og forvalte digitale tilbud | Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [J], [K], [L]. **Syntetisert gap:** Kildene beskriver elementer og veivalg, men ikke en samlet livsløpskapabilitet med tydelig ansvar og finansiering. |
+| Utvikle kompetanse og endre praksis | Sikre ledelsesforankring, opplæring, medvirkning og endring av roller og arbeidsprosesser slik at digitale tiltak faktisk tas i bruk. | Kildebeskrevet: [A], [B], [D], [F], [G], [H], [I], [J], [K]. |
+
+### Nivå 1: Innsikt, evaluering og kontinuerlig forbedring
+
+| Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
+|---|---|---|
+| Måle kvalitet, bruk og resultater | Følge med på tilgang, bruk, pasient- og personellerfaring, kvalitet og relevante kliniske utfall for tjenester og digitale verktøy. | Kildebeskrevet: [A], [B], [D], [E], [F], [G], [H], [I], [J], [K], [L]. |
+| Analysere data for styring og forbedring | Bruke kvalitetssikrede data til å forstå behov, variasjon, ressursbruk, pasientforløp og forbedringsmuligheter, innenfor avklarte formål og tilganger. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. |
+| Evaluere og justere tiltak over tid | Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes. | Kildebeskrevet: [A], [B], [D], [F], [G], [H], [I], [J], [L]. **Syntetisert gap:** Kildene understreker behovet for evaluering, men beskriver ikke en felles tilbakemeldingssløyfe fra bruk til prioritering og forvaltning. |
+
+## Gap som bør behandles som egne kapabiliteter
+
+Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kildegrunnlaget. De betyr ikke at ingen aktør allerede utfører deler av arbeidet. De markerer evner som må avklares, eies og realiseres for at de samlede målene skal kunne nås.
+
+| Gap / nødvendig evne | Hvorfor den trengs | Hva kildene allerede dekker | Hva som fortsatt må avklares eller bygges |
+|---|---|---|---|
+| **Orkestrere en trygg, sammenhengende inngang til hjelp** | Innbyggeren skal gå fra informasjon og behovsavklaring til riktig tilbud, og videre til menneskelig helsehjelp når nødvendig. | Helsenorge som inngang, veiviser, symptomvurdering, nettlege og selvhjelpsverktøy omtales i [B], [C], [F], [I], [J], [K]. | Felles ansvar for navigasjon, beslutningsgrenser, overgang til tjeneste, eskalering og oppfølging på tvers av komponenter. |
+| **Lukke sløyfen i henvisning og ansvarsoverføring** | Forløpet må fortsette til mottaker har vurdert henvendelsen, overtatt ansvar eller pasienten har fått et reelt alternativ. | Henvisningsfunksjoner og status finnes i e-helsemodellen [E]; ungdomsutredningen beskriver oppfølging til nytt tilbud er etablert [D]. | Samlet digital støtte for status, ansvarlig aktør, frister, avslag/alternativ og bekreftet overtakelse. |
+| **Integrere digitale verktøy i ordinær behandling** | Verktøy skal velges ut fra behov, inngå i klinisk plan, følges opp og kunne endres ved manglende effekt eller økt risiko. | Kvalitetsrammeverk, verktøykatalog, veiledet behandling og verktøykasse omtales i [A], [B], [F], [I], [J], [L]. | En ende-til-ende-evne for anbefaling/ordinering, tilgang, klinisk oppfølging, finansiering og utfallsevaluering. |
+| **Koble pasientrapporterte data til helsehjelp** | Egenregistrering skaper verdi når data kan forstås, nå riktig behandler og utløse relevant oppfølging uten å overbelaste tjenesten. | Egenregistrering og måledata omtales i [E], [F], [G], [I], [J], [K]. | Standarder, samtykke, klinisk ansvar, terskler for varsling og arbeidsflyt for mottak og oppfølging. |
+| **Etablere felles styring av innhold og katalogdata** | Riktig og oppdatert informasjon om tjenestetilbud og verktøy må kunne publiseres og gjenbrukes på tvers av kanaler. | TB2024-46 anbefaler en forvaltningsmodell; veikartene omtaler innhold, katalog, API-er og kvalitet [A], [J], [K]. | Tydelig dataeier, felles beskrivelser/metadata, oppdateringsansvar, kvalitetskontroll og samspill mellom tjeneste- og verktøykataloger. |
+| **Lukke måle- og læringssløyfen** | Uten måling av faktisk bruk, effekt, sikkerhet og ressursbruk er det vanskelig å prioritere, forbedre eller avvikle tiltak. | Kildene omtaler indikatorer, evaluering, registerdata og effektmåling [B], [D], [E], [F], [G], [H], [I], [J], [L]. | Felles målemodell, dataansvar, baseline, oppfølgingsintervaller og mekanisme for å omsette funn i endringer. |
+| **Sikre livsløpsansvar og bærekraftig innføring** | Løsninger krever mer enn anskaffelse: finansiering, implementering, kompetanse, drift, videreutvikling og avvikling må henge sammen. | Anskaffelser, finansiering, Helseteknologiordningen, nasjonal kvalitetsvurdering og innføringsstøtte omtales i [A], [B], [F], [G], [H], [I], [J], [K], [L]. | Eierskap for hele livsløpet, rollefordeling mellom myndighet/tjeneste/leverandør, finansiering etter pilot og beslutningspunkter for skalering eller stopp. |
+
+## Tverrgående kildebilde
+
+| Kildetema | Kilder som omtaler det | Samlet betydning for modellen |
+|---|---|---|
+| Aktiv medvirkning, selvbetjening og mestring | [A], [B], [C], [E], [F], [G], [H], [I], [J], [K] | Kapabiliteter for å finne informasjon, forstå egne behov, bruke digitale tilbud, følge eget forløp og involvere pårørende. |
+| Tidlig hjelp og riktig nivå | [B], [C], [D], [F], [I] | Kapabiliteter for kartlegging, vurdering, triage, veivisning, digital konsultasjon og menneskelig eskalering. |
+| Kontinuitet og koordinering | [D], [E], [F], [G], [H], [I], [K] | Kapabiliteter for felles plan, oppgave- og ansvarsdeling, henvisning, informasjonsflyt og trygge overganger. |
+| Strukturert informasjon og datadeling | [A], [E], [F], [G], [H], [I], [J], [K] | Kapabiliteter for dokumentasjon, standardisering, integrasjon, innsyn og sekundærbruk av data. |
+| Kvalitet, sikkerhet og personvern | [A], [B], [E], [F], [G], [H], [I], [J], [K], [L] | Kvalitetsvurdering, klinisk risikostyring, tilgangskontroll, samtykke, sporbarhet og robust drift må være innebygd i tjenestene. |
+| Gjennomføring og bærekraft | [A], [B], [D], [F], [G], [H], [I], [J], [K], [L] | Ledelse, finansiering, kompetanse, anskaffelser, innføring og evaluering er nødvendige virksomhetsevner, ikke bare tekniske forutsetninger. |
+
+## Modellering og avgrensning
+
+- Kapabiliteter beskriver **hva virksomheten må kunne gjøre**, ikke hvilken applikasjon eller organisasjonsenhet som gjør det. Helsenorge, nettlege, KI, katalog og verktøykasse er mulige tjenester eller realiseringer av flere kapabiliteter.
+- «Kvalitetssikring» er delt i vurdering av verktøy, forvaltning av klinisk kunnskap og løpende risikostyring. De har ulike formål og bør ikke slås sammen til én uavgrenset evne.
+- «Veivisning» er skilt fra klinisk diagnostikk og fra koordinering av et påbegynt pasientforløp. Disse evnene har ulike ansvar, risiko og arbeidsflyt.
+- «Tjenestekatalog» og «verktøykatalog» kan gjenbruke katalogfunksjoner, men har ulike objekter, eiere og vurderingskriterier. De bør derfor ikke uten videre modelleres som én faglig kapabilitet.
+- Personvern og sikkerhet er synlige kapabilitetsområder her, men er også tverrgående krav til alle øvrige kapabiliteter.
+- Denne modellen beskriver målbildet og nødvendig evne. Den er ikke en modenhetsmåling, implementeringsplan eller beslutning om ansvarsplassering.
+
+## Kilder
+
+| Kode | Kilde og relevante deler |
+|---|---|
+| **A** | [Oppdragsbesvarelse TB2024-46 – Bedre tilgang til informasjon om frisklivs-, lærings- og mestringstilbud](../markdown/Oppdragsbesvarelse%20TB2024-46%20Bedre%20tilgang%20til%20informasjon%20om%20frisklivs-%2C%20l%C3%A6rings-%20og%20mestringstilbud.md), særlig sammendrag, kapittel 3 (målgruppenes behov), kapittel 4 (mål), kapittel 6 (løsning), kapittel 10 (anbefaling). |
+| **B** | [TB2025-18 – Økt bruk av kvalitetssikrede digitale løsninger innen psykisk helse og rus/avhengighet](../markdown/TB2025-18-%C3%98kt%20bruk%20av%20kvalitetssikrede%20digitale%20l%C3%B8sninger%20innen%20psykisk%20helse%20og%20rus%20og%20avhengighet_.md), særlig sammendrag og kapittel 3 om mål, problemer, tiltak, anbefalinger og gjennomføring. |
+| **C** | [Digital nettlege oppsummering](../markdown/Digital%20nettlege%20oppsummering.md), særlig beskrivelse av kommunal nettlege, digital inngang, videokonsultasjon og ønsket effekt. |
+| **D** | [Rapport – Utredning av en integrert ungdomstjeneste på ett nivå](../../background/annet/markdown/Rapport%20-%20Utredning%20av%20en%20integrert%20ungdomstjeneste%20p%C3%A5%20ett%20niv%C3%A5.md), særlig sammendrag, kapittel 4 (utfordringer), kapittel 6 (felles plan og avklaringsteam) og kapittel 8 (anbefaling og forutsetninger). |
+| **E** | [V3.1 E-helsekapabiliteter – Én innbygger – én journal](../../background/samhandling/markdown/V3.1%20E-helsekapabiliteter%20%C3%89n%20innbygger%20-%20%C3%A9n%20journal.md), kapittel 2.2–2.9 om dokumentasjon, administrasjon, planer, kunnskapsstøtte, data, innbyggertjenester, personvern og brukervennlighet. |
+| **F** | [NOU 2026:12 – Én helsetjeneste](../../background/annet/markdown/helsereformutvalget-nou202620260012000ddddocx.md), særlig kapittel 15 om digitalisering og utfordringsbildet, og kapittel 29 om digitale løsninger for samhandling og produktivitet. |
+| **G** | [Nasjonal e-helsestrategi versjon 1.0 (2025)](../../background/annet/markdown/Nasjonal%20e-helsestrategi%20versjon%201.0-2025.md), særlig de fem strategiske målene. |
+| **H** | [Nasjonal helse- og samhandlingsplan 2024–2027](../../background/annet/markdown/stm202320240009000ddddocx.md), særlig forebygging og mestring, gode pasientforløp, personell og kompetanse samt digitalisering og samhandling. |
+| **I** | [Helsepersonellplan 2040](../../background/annet/markdown/stm202520260011000ddddocx.md), særlig kapittel 7 om digitalisering og KI og kapittel 10 om gjennomføring og måloppnåelse. |
+| **J** | [Veikart for Helsenorge](../../background/annet/markdown/Vedlegg%201%20Helsenorge%20veikart.md), særlig innsyns- og samhandlingstjenester, støtteaktiviteter, datautveksling med eksterne applikasjoner og verktøykatalog. |
+| **K** | [Veikart for nasjonal e-helsestrategi 2025–2031, Q3 2026](../../background/annet/markdown/Veikart%20for%20nasjonal%20e-helsestrategi%20Q3%2020261.md), særlig delmål under mål 1–5. |
+| **L** | [Kvalitetsrammeverk for digitale selvhjelps- og behandlingsverktøy – vurdering av ulike tilnærminger, utkast 16.11.2026](../markdown/20261116%20utkast%20kvalitetssikring%20selvhjelps-%20og%20behandlingsverkt%C3%B8y.md), særlig kapittel 2–4 om kunnskapsgrunnlag, kvalitetsmodeller, nytte og gjennomføringsrisiko. |
