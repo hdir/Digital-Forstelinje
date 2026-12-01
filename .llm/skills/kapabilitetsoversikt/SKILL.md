@@ -12,6 +12,9 @@
 
 - Ha fokus på pasientsikkerhet, personvern (GDPR/Normen), samhandling (interoperabilitet) og klinisk arbeidsflyt.
 - Skill tydelig mellom kliniske kapabiliteter (pasientrettet) og administrative kapabiliteter (støttefunksjoner).
+* Pass på at de foreslåtte kapabilitetene har gode beskrivende navn som tydelig reflekterer funksjonen eller evnen de representerer.
+* Pass på at evnene ikke har for stort ovelapp.
+* Sørg for at kapabilitetene er konsistente med Archimate-modellering og Archimate 3.2-metamodellen.
 
 ## Format på svaret
 
