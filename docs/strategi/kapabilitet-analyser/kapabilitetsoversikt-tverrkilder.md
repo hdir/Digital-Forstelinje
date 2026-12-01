@@ -1,4 +1,4 @@
-# Tverrkildemodell for kapabiliteter
+# Kapabilitetsmodell bruttoliste
 
 ## Formål og hovedfunn
 
@@ -189,15 +189,15 @@ Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kilde
 
 | Kode | Kilde og relevante deler |
 |---|---|
-| **A** | [Oppdragsbesvarelse TB2024-46 – Bedre tilgang til informasjon om frisklivs-, lærings- og mestringstilbud](../markdown/Oppdragsbesvarelse%20TB2024-46%20Bedre%20tilgang%20til%20informasjon%20om%20frisklivs-%2C%20l%C3%A6rings-%20og%20mestringstilbud.md), særlig sammendrag, kapittel 3 (målgruppenes behov), kapittel 4 (mål), kapittel 6 (løsning), kapittel 10 (anbefaling). |
-| **B** | [TB2025-18 – Økt bruk av kvalitetssikrede digitale løsninger innen psykisk helse og rus/avhengighet](../markdown/TB2025-18-%C3%98kt%20bruk%20av%20kvalitetssikrede%20digitale%20l%C3%B8sninger%20innen%20psykisk%20helse%20og%20rus%20og%20avhengighet_.md), særlig sammendrag og kapittel 3 om mål, problemer, tiltak, anbefalinger og gjennomføring. |
-| **C** | [Digital nettlege oppsummering](../markdown/Digital%20nettlege%20oppsummering.md), særlig beskrivelse av kommunal nettlege, digital inngang, videokonsultasjon og ønsket effekt. |
-| **D** | [Rapport – Utredning av en integrert ungdomstjeneste på ett nivå](../../background/annet/markdown/Rapport%20-%20Utredning%20av%20en%20integrert%20ungdomstjeneste%20p%C3%A5%20ett%20niv%C3%A5.md), særlig sammendrag, kapittel 4 (utfordringer), kapittel 6 (felles plan og avklaringsteam) og kapittel 8 (anbefaling og forutsetninger). |
-| **E** | [V3.1 E-helsekapabiliteter – Én innbygger – én journal](../../background/samhandling/markdown/V3.1%20E-helsekapabiliteter%20%C3%89n%20innbygger%20-%20%C3%A9n%20journal.md), kapittel 2.2–2.9 om dokumentasjon, administrasjon, planer, kunnskapsstøtte, data, innbyggertjenester, personvern og brukervennlighet. |
-| **F** | [NOU 2026:12 – Én helsetjeneste](../../background/annet/markdown/helsereformutvalget-nou202620260012000ddddocx.md), særlig kapittel 15 om digitalisering og utfordringsbildet, og kapittel 29 om digitale løsninger for samhandling og produktivitet. |
-| **G** | [Nasjonal e-helsestrategi versjon 1.0 (2025)](../../background/annet/markdown/Nasjonal%20e-helsestrategi%20versjon%201.0-2025.md), særlig de fem strategiske målene. |
-| **H** | [Nasjonal helse- og samhandlingsplan 2024–2027](../../background/annet/markdown/stm202320240009000ddddocx.md), særlig forebygging og mestring, gode pasientforløp, personell og kompetanse samt digitalisering og samhandling. |
-| **I** | [Helsepersonellplan 2040](../../background/annet/markdown/stm202520260011000ddddocx.md), særlig kapittel 7 om digitalisering og KI og kapittel 10 om gjennomføring og måloppnåelse. |
-| **J** | [Veikart for Helsenorge](../../background/annet/markdown/Vedlegg%201%20Helsenorge%20veikart.md), særlig innsyns- og samhandlingstjenester, støtteaktiviteter, datautveksling med eksterne applikasjoner og verktøykatalog. |
-| **K** | [Veikart for nasjonal e-helsestrategi 2025–2031, Q3 2026](../../background/annet/markdown/Veikart%20for%20nasjonal%20e-helsestrategi%20Q3%2020261.md), særlig delmål under mål 1–5. |
-| **L** | [Kvalitetsrammeverk for digitale selvhjelps- og behandlingsverktøy – vurdering av ulike tilnærminger, utkast 16.11.2026](../markdown/20261116%20utkast%20kvalitetssikring%20selvhjelps-%20og%20behandlingsverkt%C3%B8y.md), særlig kapittel 2–4 om kunnskapsgrunnlag, kvalitetsmodeller, nytte og gjennomføringsrisiko. |
+| **A** | [Oppdragsbesvarelse TB2024-46 – Bedre tilgang til informasjon om frisklivs-, lærings- og mestringstilbud](../../../private/markdown/Oppdragsbesvarelse%20TB2024-46%20Bedre%20tilgang%20til%20informasjon%20om%20frisklivs-%2C%20l%C3%A6rings-%20og%20mestringstilbud.md), særlig sammendrag, kapittel 3 (målgruppenes behov), kapittel 4 (mål), kapittel 6 (løsning), kapittel 10 (anbefaling). |
+| **B** | [TB2025-18 – Økt bruk av kvalitetssikrede digitale løsninger innen psykisk helse og rus/avhengighet](../../../private/markdown/TB2025-18-%C3%98kt%20bruk%20av%20kvalitetssikrede%20digitale%20l%C3%B8sninger%20innen%20psykisk%20helse%20og%20rus%20og%20avhengighet_.md), særlig sammendrag og kapittel 3 om mål, problemer, tiltak, anbefalinger og gjennomføring. |
+| **C** | [Digital nettlege oppsummering](../../../private/markdown/Digital%20nettlege%20oppsummering.md), særlig beskrivelse av kommunal nettlege, digital inngang, videokonsultasjon og ønsket effekt. |
+| **D** | [Rapport – Utredning av en integrert ungdomstjeneste på ett nivå](../../../background/annet/markdown/Rapport%20-%20Utredning%20av%20en%20integrert%20ungdomstjeneste%20p%C3%A5%20ett%20niv%C3%A5.md), særlig sammendrag, kapittel 4 (utfordringer), kapittel 6 (felles plan og avklaringsteam) og kapittel 8 (anbefaling og forutsetninger). |
+| **E** | [V3.1 E-helsekapabiliteter – Én innbygger – én journal](../../../background/samhandling/markdown/V3.1%20E-helsekapabiliteter%20%C3%89n%20innbygger%20-%20%C3%A9n%20journal.md), kapittel 2.2–2.9 om dokumentasjon, administrasjon, planer, kunnskapsstøtte, data, innbyggertjenester, personvern og brukervennlighet. |
+| **F** | [NOU 2026:12 – Én helsetjeneste](../../../background/annet/markdown/helsereformutvalget-nou202620260012000ddddocx.md), særlig kapittel 15 om digitalisering og utfordringsbildet, og kapittel 29 om digitale løsninger for samhandling og produktivitet. |
+| **G** | [Nasjonal e-helsestrategi versjon 1.0 (2025)](../../../background/annet/markdown/Nasjonal%20e-helsestrategi%20versjon%201.0-2025.md), særlig de fem strategiske målene. |
+| **H** | [Nasjonal helse- og samhandlingsplan 2024–2027](../../../background/annet/markdown/stm202320240009000ddddocx.md), særlig forebygging og mestring, gode pasientforløp, personell og kompetanse samt digitalisering og samhandling. |
+| **I** | [Helsepersonellplan 2040](../../../background/annet/markdown/stm202520260011000ddddocx.md), særlig kapittel 7 om digitalisering og KI og kapittel 10 om gjennomføring og måloppnåelse. |
+| **J** | [Veikart for Helsenorge](../../../background/annet/markdown/Vedlegg%201%20Helsenorge%20veikart.md), særlig innsyns- og samhandlingstjenester, støtteaktiviteter, datautveksling med eksterne applikasjoner og verktøykatalog. |
+| **K** | [Veikart for nasjonal e-helsestrategi 2025–2031, Q3 2026](../../../background/annet/markdown/Veikart%20for%20nasjonal%20e-helsestrategi%20Q3%2020261.md), særlig delmål under mål 1–5. |
+| **L** | [Kvalitetsrammeverk for digitale selvhjelps- og behandlingsverktøy – vurdering av ulike tilnærminger, utkast 16.11.2026](../../../private/markdown/20261116%20utkast%20kvalitetssikring%20selvhjelps-%20og%20behandlingsverkt%C3%B8y.md), særlig kapittel 2–4 om kunnskapsgrunnlag, kvalitetsmodeller, nytte og gjennomføringsrisiko. |

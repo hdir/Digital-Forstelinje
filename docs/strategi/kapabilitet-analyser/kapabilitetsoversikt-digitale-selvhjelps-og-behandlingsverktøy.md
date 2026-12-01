@@ -4,8 +4,8 @@
 
 Oversikten beskriver kapasiteten som må til for at digitale selvhjelps- og behandlingsverktøy kan bli et integrert, trygt og varig tilbud i helse- og omsorgstjenesten. Modellen er begrenset til:
 
-- [Anbefalte tiltak for deloppdrag 2](../../private/markdown/DF%20deloppdrag%202,%20anbefalte%20tiltak.md)
-- [Økt bruk av digitale selvhjelps- og behandlingsverktøy](../../private/markdown/%C3%98kt%20bruk%20av%20digitale%20selvhjelps%20og%20behandlingsverkt%C3%B8y.md)
+- [Anbefalte tiltak for deloppdrag 2](../../../private/markdown/DF%20deloppdrag%202,%20anbefalte%20tiltak.md)
+- [Økt bruk av digitale selvhjelps- og behandlingsverktøy](../../../private/markdown/%C3%98kt%20bruk%20av%20digitale%20selvhjelps%20og%20behandlingsverkt%C3%B8y.md)
 
 Kildene omtaler evner som både er i bruk, foreslås etablert eller er nødvendig for å møte resultatmålene. Statusene nedenfor viser kildens dokumentasjon, ikke om en nasjonal realisering er bekreftet:
 
@@ -17,8 +17,8 @@ Kildene omtaler evner som både er i bruk, foreslås etablert eller er nødvendi
 
 | Kode | Kilde |
 |---|---|
-| A | [Anbefalte tiltak for deloppdrag 2](../../private/markdown/DF%20deloppdrag%202,%20anbefalte%20tiltak.md), særlig kapittel 1–4. |
-| B | [Økt bruk av digitale selvhjelps- og behandlingsverktøy](../../private/markdown/%C3%98kt%20bruk%20av%20digitale%20selvhjelps%20og%20behandlingsverkt%C3%B8y.md), særlig kapittel 3–4. |
+| A | [Anbefalte tiltak for deloppdrag 2](../../../private/markdown/DF%20deloppdrag%202,%20anbefalte%20tiltak.md), særlig kapittel 1–4. |
+| B | [Økt bruk av digitale selvhjelps- og behandlingsverktøy](../../../private/markdown/%C3%98kt%20bruk%20av%20digitale%20selvhjelps%20og%20behandlingsverkt%C3%B8y.md), særlig kapittel 3–4. |
 
 ## Nivå 1: Oversikt over kjerneområder
 
