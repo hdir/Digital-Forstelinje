@@ -2,6 +2,17 @@
 
 ## Formål og hovedfunn
 
+### Verdi av kapabilitetsmodell
+
+I arbeidet med digital førstelinje mener vi en overordnet modell over eksisterende og nødvendige kapabiliteter/evner kan gi oss mye verdi når vi skal bygge en digital førstelinje i årene som kommer. Den digitale førstelinjen vil bli resultatet av en stegvis utvikling som foregår i mange ulike prosjekter, oppdrag og initiativer fra myndighetene, helsevirksomhetene og leverandørindustrien. En kapabilitetsmodell vil en en slik virkelighet gi oss og delprosjektene verdi i form av:
+
+* Et verktøy for å løfte blikket, slik at arbeidet med koordinering ikke mister det overordnede målbilde av syne.  
+* Å vise hvilke tiltak som jobber med de samme problemstillingene, slik at disse kan koordineres og utfylle hverandre og det er mulig å hente ut synergieffekter istedenfor å gjøre dobbeltarbeid.  
+* Å vise gapene mellom målbildet og dagens situasjon, slik at vi sammen kan planlegge treffsikre tiltak.  
+* Vise sammenhenger og avhengigheter mellom evnene, slik at man realiserer evner i riktig rekkefølge.  
+
+### Ramme for kapabilitetene
+
 Kildene peker samlet mot en helse- og omsorgstjeneste der innbyggeren skal finne og få riktig hjelp tidligere, kunne mestre mer selv og følge egen og næres helse, samtidig som helsepersonell får bedre beslutningsgrunnlag, mer sammenhengende arbeidsflyt og mindre unødvendig administrasjon. Dette forutsetter at digitale tilbud inngår i ordinære pasientforløp og samspiller med helsepersonell, virksomheter og felles nasjonale tjenester.
 
 Modellen nedenfor er en syntese av **kapabiliteter som samlet må til for å møte mål og behov i kildene**. Den er ikke en opplisting av bare evner kildene allerede kaller «kapabiliteter». Den etablerte e-helsemodellen gir et viktig funksjonelt fundament, mens de øvrige kildene tilfører konkrete innbyggerbehov, mål for digitale tjenester og organisatoriske forutsetninger. Der helheten eller en nødvendig evne ikke er beskrevet som en sammenhengende kapasitet, er dette markert som et **utledet gap**.
@@ -10,11 +21,11 @@ Modellen stopper ved nivå 1 og 2, i tråd med oppdraget. Nivå 2-navn er formul
 
 ## Hvordan lese modellen
 
-- **Nivå 1** samler et varig hovedområde der virksomheten må kunne skape verdi.
-- **Nivå 2** beskriver funksjonelle evner som helsepersonell, innbyggere, virksomheter eller fellestjenester må kunne utføre.
-- **Kildebeskrevet** betyr at evnen eller funksjonen omtales i en eller flere kilder. Det betyr ikke i seg selv at den er innført eller fungerer nasjonalt.
-- **Syntetisert** betyr at evnen er nødvendig for å få mål og behov til å henge sammen, men at den ikke er tydelig avgrenset som en egen, sammenhengende evne i kildene.
-- **Realisering ikke dokumentert** betyr at kildene beskriver behov, mål, forslag eller utprøving, men ikke gir grunnlag for å slå fast en etablert nasjonal kapabilitet.
+* **Nivå 1** samler et varig hovedområde der virksomheten må kunne skape verdi.
+* **Nivå 2** beskriver funksjonelle evner som helsepersonell, innbyggere, virksomheter eller fellestjenester må kunne utføre.
+* **Kildebeskrevet** betyr at evnen eller funksjonen omtales i en eller flere kilder. Det betyr ikke i seg selv at den er innført eller fungerer nasjonalt.
+* **Syntetisert** betyr at evnen er nødvendig for å få mål og behov til å henge sammen, men at den ikke er tydelig avgrenset som en egen, sammenhengende evne i kildene.
+* **Realisering ikke dokumentert** betyr at kildene beskriver behov, mål, forslag eller utprøving, men ikke gir grunnlag for å slå fast en etablert nasjonal kapabilitet.
 
 Kildekodene i tabellene viser til dokumenter og relevante deler i [kildelisten](#kilder). Flere koder på samme rad viser at samme funksjonelle behov går igjen på tvers av rapportene.
 
