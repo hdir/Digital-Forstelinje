@@ -16,7 +16,7 @@ nav:
       - strategi/index.md
       - Verdikjede Innbygger: strategi/value-chain.md
       - Verdikjeder økosystem: strategi/value-chain-apper.md
-      - E-helse kapabiliteter: strategi/kapabilitet-analyser/kapabilitetsmodell-tverrkilde.md
+      - E-helse kapabiliteter: strategi/kapabilitet-analyser/kapabilitetsmodell-tverrkilder.md
       - Tiltak i programmet: strategi/tiltak-kapabiliteter.md
     - Forretningsarkitektur:
       - business/index.md

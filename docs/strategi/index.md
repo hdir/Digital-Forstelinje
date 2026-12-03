@@ -8,6 +8,6 @@ Inneholder beskrivelse av de viktigste kapabilitetene og tiltakene.
 
 [Verdikjede for leverandører](value-chain-apper.md)  
 
-[Bruttoliste e-helsekapabiliteter](kapabilietet-analyser/kapabilitetsoversikt-tverrkilder.md)
+[Bruttoliste e-helsekapabiliteter](kapabilitet-analyser/kapabilitetsoversikt-tverrkilder.md)
 
 [Tiltak og kapabiliteter i programmet](tiltak-kapabiliteter.md)  
