@@ -40,13 +40,15 @@ De 11 områdene er **ikke kopiert fra én kilde som en ferdig modell**. De er va
 - de konkrete behovene for digital førstelinje, forebygging, mestring, digitale verktøy og behandling [A], [B], [C], [D], [L];
 - krav til sammenhengende tjenester, pasientsikkerhet, produktivitet, organisering og innføring [F], [H], [I].
 
-Inndelingen følger en praktisk verdikjede: **finne hjelp → forebygge og mestre → vurdere og behandle → koordinere forløpet → dokumentere og dele informasjon → sikre kvalitet og tillit → gjennomføre og lære**. Et eget hovedområde for sikkerhet synliggjør at personvern og informasjonssikkerhet må forvaltes aktivt, selv om de også gjelder på tvers av alle de andre områdene.
+Inndelingen følger en praktisk verdikjede: **finne hjelp → forebygge og mestre → vurdere og behandle → koordinere forløpet → dokumentere → utveksle og gjenbruke informasjon → sikre kvalitet og tillit → gjennomføre og lære**. Et eget hovedområde for sikkerhet synliggjør at personvern og informasjonssikkerhet må forvaltes aktivt, selv om de også gjelder på tvers av alle de andre områdene.
 
 De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: brede nok til å samle relaterte evner, men adskilte nok til å synliggjøre ulike verdier og ansvar. Det er en analytisk modell, ikke en påstand om at områdene er helt uavhengige eller den eneste mulige inndelingen. Grensene er særlig viktige her:
 
 - **Digital tilgang og dialog:** tilgang/navigasjon gjelder å finne og nå riktig tilbud; dialog og medvirkning gjelder samhandling og oppgaver når innbyggeren er i kontakt med tjenesten.
 - **Mestring og klinisk behandling:** mestring omfatter forebygging og egeninnsats; klinisk behandling omfatter vurdering og helsehjelp med faglig ansvar.
-- **Dokumentasjon og interoperabilitet:** dokumentasjon gjelder å registrere og hente kliniske opplysninger; interoperabilitet gjelder at opplysninger og begreper kan forstås og utveksles mellom aktører og systemer.
+- **Dokumentasjon og tilgang:** gjelder å registrere, vedlikeholde og finne kliniske opplysninger for helsehjelp og innsyn.
+- **Informasjonsutveksling og informasjonsforvaltning:** gjelder å standardisere, forvalte og utveksle informasjon slik at den kan forstås og gjenbrukes på tvers av aktører og systemer.
+- **Koordinering av pasientforløp:** gjelder å samordne planer, oppgaver, ansvar og overganger. Informasjonsdeling er her en forutsetning for koordinering, ikke hovedformålet.
 - **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
 - **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
 
@@ -57,10 +59,10 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 1. **Digital tilgang og tilgjengeliggjøring** — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy.
 2. **Forebygging og mestring** — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.
 3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
-4. **Sammenhengende forløp og samhandling** — koordinere planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
-5. **Klinisk dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innsyn.
+4. **Koordinering av pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
+5. **Dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innsyn.
 6. **Dialog, medvirkning og innbyggertjenester** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.
-7. **Samhandling, interoperabilitet og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
+7. **Informasjonsutveksling og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
 8. **Kvalitet, pasientsikkerhet og kunnskapsstyring** — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge.
 9. **Personvern, sikkerhet og tillit** — beskytte opplysninger og tjenester gjennom identitets- og tilgangsstyring, personvernvalg, sporbarhet og sikker drift.
 10. **Arbeidsflyt, kapasitet og gjennomføring** — understøtte helsepersonells arbeidsprosesser og ressurser, og sørge for at digitale tilbud kan innføres og forvaltes.
@@ -96,16 +98,16 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Yte digital helsehjelp | Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
 | Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
-#### Sammenhengende forløp og samhandling
+#### Koordinering av pasientforløp
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
 | Utforme og følge felles planer | Opprette, dele og oppdatere planer med mål, tiltak, tidslinje og ansvar på tvers av faggrupper og virksomheter. | Kildebeskrevet: [D], [E], [F], [H]. E-helsemodellen beskriver plan, oppgaveadministrasjon og fagfellestøtte; ungdomsutredningen konkretiserer behovet for felles plan og avklaringsteam. |
 | Koordinere oppgaver og ansvar | Gjøre tydelig hvem som har ansvar for neste oppgave, følge status og sikre at ansvar faktisk overtas ved overføring. | Kildebeskrevet: [D], [E], [F], [H], [K]. **Realisering ikke dokumentert:** Ansvar og informasjonsflyt er fortsatt beskrevet som fragmentert eller personavhengig. |
 | Håndtere henvisninger og overganger | Understøtte henvisning, vurdering, tilbakemelding, avslag/alternativt tilbud og oppfølging til mottakende tjeneste har overtatt eller behovet er avklart. | Kildebeskrevet: [D], [E], [F], [K]. **Syntetisert gap:** Lukket sløyfe fra henvisning til bekreftet oppstart eller alternativ hjelp er ikke dokumentert som en helhetlig nasjonal evne. |
-| Samarbeide tverrfaglig og på tvers av nivåer | Dele nødvendig informasjon og gjennomføre felles vurdering mellom kommunale tjenester, fastlege og spesialisthelsetjeneste, med relevant involvering av pasient og pårørende. | Kildebeskrevet: [B], [D], [E], [F], [G], [H], [I], [K]. For ungdomstjenesten beskrives også behov for tverrsektorielt samarbeid, men oppdragets avgrensning gir ikke grunnlag for å anta at slik samhandling er etablert. |
+| Samordne tverrfaglige vurderinger og tiltak | Gjennomføre felles vurderinger og samordne tiltak mellom kommunale tjenester, fastlege og spesialisthelsetjeneste, med relevant involvering av pasient og pårørende. | Kildebeskrevet: [B], [D], [E], [F], [G], [H], [I], [K]. For ungdomstjenesten beskrives også behov for tverrsektorielt samarbeid, men oppdragets avgrensning gir ikke grunnlag for å anta at slikt samarbeid er etablert. |
 
-#### Klinisk dokumentasjon og tilgang til helseopplysninger
+#### Dokumentasjon og tilgang til helseopplysninger
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -113,7 +115,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Gjenbruke og sammenstille relevante opplysninger | Hente frem oppdatert og relevant informasjon fra journaler, prøvesvar, legemiddelopplysninger, måledata og andre kilder uten unødvendig dobbeltregistrering. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. Fragmentert tilgang og manuell innhenting omtales som vedvarende utfordringer. |
 | Gi innsyn og oversikt over eget forløp | Gjøre relevante helseopplysninger, avtaler, henvisningsstatus og forløpsinformasjon forståelig tilgjengelig for innbygger og autoriserte representanter. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. Tilgang, timing og eventuell forsinkelse må følge rettigheter og forsvarlighetsvurderinger. |
 
-#### Dialog, medvirkning og innbyggertjenester
+#### Innbyggers medvirkning og dialog med helsetjenesten
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -121,7 +123,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Administrere avtaler og tjenestekontakt | Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp. | Kildebeskrevet: [C], [E], [F], [G], [J], [K]. |
 | Støtte medvirkning og representasjon | La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. **Realisering ikke dokumentert:** Kildene beskriver fortsatt begrensninger og behov for bedre fullmakts- og reservasjonsfunksjoner. |
 
-#### Samhandling, interoperabilitet og informasjonsforvaltning
+#### Informasjonsutveksling og informasjonsforvaltning
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
