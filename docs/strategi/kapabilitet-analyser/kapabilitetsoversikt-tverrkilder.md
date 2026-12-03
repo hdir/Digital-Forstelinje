@@ -48,7 +48,7 @@ De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: bred
 - **Mestring og klinisk behandling:** mestring omfatter forebygging og egeninnsats; klinisk behandling omfatter vurdering og helsehjelp med faglig ansvar.
 - **Dokumentasjon og tilgang:** gjelder å registrere, vedlikeholde og finne kliniske opplysninger for helsehjelp og innsyn.
 - **Informasjonsutveksling og informasjonsforvaltning:** gjelder å standardisere, forvalte og utveksle informasjon slik at den kan forstås og gjenbrukes på tvers av aktører og systemer.
-- **Koordinering av pasientforløp:** gjelder å samordne planer, oppgaver, ansvar og overganger. Informasjonsdeling er her en forutsetning for koordinering, ikke hovedformålet.
+- **Koordinering av sammenhengende pasientforløp:** gjelder å samordne planer, oppgaver, ansvar og overganger. Informasjonsdeling er her en forutsetning for koordinering, ikke hovedformålet.
 - **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
 - **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
 
@@ -59,9 +59,9 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 1. **Digital tilgang og tilgjengeliggjøring** — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy.
 2. **Forebygging og mestring** — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.
 3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
-4. **Koordinering av pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
+4. **Koordinering av sammenhengende pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
 5. **Dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innsyn.
-6. **Dialog, medvirkning og innbyggertjenester** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.
+6. **Innbyggers medvirkning og dialog med helsetjenesten** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.
 7. **Informasjonsutveksling og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
 8. **Kvalitet, pasientsikkerhet og kunnskapsstyring** — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge.
 9. **Personvern, sikkerhet og tillit** — beskytte opplysninger og tjenester gjennom identitets- og tilgangsstyring, personvernvalg, sporbarhet og sikker drift.
@@ -98,7 +98,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Yte digital helsehjelp | Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
 | Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
-#### Koordinering av pasientforløp
+#### Koordinering av sammenhengende pasientforløp
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
