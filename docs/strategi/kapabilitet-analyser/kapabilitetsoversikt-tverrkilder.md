@@ -67,7 +67,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
 4. **Koordinering av sammenhengende pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
 5. **Dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innbygger.
-6. **Innbyggers medvirkning og dialog med helsetjenesten** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.
+6. **Innbyggers medvirkning og dialog med helsetjenesten** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, dele relevante opplysninger, medvirke og håndtere egne tjenestekontakter.
 7. **Informasjonsutveksling og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
 8. **Kvalitet, pasientsikkerhet og kunnskapsstyring** — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge.
 9. **Personvern, sikkerhet og tillit** — beskytte opplysninger og tjenester gjennom identitets- og tilgangsstyring, personvernvalg, sporbarhet og sikker drift.
@@ -91,7 +91,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 |---|---|---|
 | Formidle helseinformasjon og opplæring | Tilby oppdatert helseinformasjon, psykoedukasjon, lærings- og mestringsressurser som styrker helsekompetanse og informerte valg. | Kildebeskrevet: [A], [B], [E], [F], [G], [H], [I], [K]. |
 | Levere veiledet digital behandling | Tilby internettveiledet behandling og digitale behandlingsforløp med riktig grad av oppfølging fra helsepersonell. | Kildebeskrevet: [B], [D], [E], [F], [H], [I], [L]. Må avgrenses fra selvhjelp uten helsehjelp og kobles til klinisk ansvar. |
-| Støtte egenregistrering og egenoppfølging | La innbygger registrere symptomer, målinger, erfaringer og fremdrift slik at informasjonen kan brukes i egenmestring og, når relevant, i helsehjelp. | Kildebeskrevet: [B], [E], [F], [G], [I], [J], [K]. **Realisering ikke dokumentert:** trygg og nyttig kobling fra verktøy til klinisk oppfølging varierer. |
+| Egenoppfølging for mestring | Støtte innbyggeren i å følge egen helse, symptomer, målinger og fremdrift over tid og bruke informasjonen i egenmestring. Avgrenset fra pasientrapporterte opplysninger som innhentes til klinisk vurdering og behandling. | Kildebeskrevet: [B], [E], [F], [G], [I], [J], [K]. |
 | Følge opp bruk og behov over tid | Oppdage endring eller manglende fremdrift, gi tilpasset støtte og koble inn helsepersonell når situasjonen tilsier det. | Kildebeskrevet: [B], [E], [F], [I]. **Syntetisert gap:** Kildene etterspør oppfølging, men beskriver ikke én samlet evne med ansvar, terskler og lukket oppfølgingssløyfe på tvers av tilbud. |
 
 #### Klinisk vurdering og behandling
@@ -102,7 +102,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Støtte kliniske beslutninger | Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. KI-støtte forutsetter kvalitet, risikostyring og menneskelig kontroll. |
 | Avklare behov og hastegrad | Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
 | Yte digital helsehjelp | Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
-| Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
+| Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. Bruke pasientrapporterte mål, symptomer, funksjon, PROM-svar og opplevd nytte i vurdering, planlegging, justering og oppfølging av behandlingen, uavhengig av om den er digital eller fysisk. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
 #### Koordinering av sammenhengende pasientforløp
 
@@ -128,6 +128,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Kommunisere sikkert med helse- og omsorgstjenesten | Støtte digital dialog mellom innbygger, pårørende og helsepersonell før, under og etter konsultasjoner. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [J], [K]. |
 | Administrere avtaler og tjenestekontakt | Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp. | Kildebeskrevet: [C], [E], [F], [G], [J], [K]. |
 | Støtte medvirkning og representasjon | La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. **Realisering ikke dokumentert:** Kildene beskriver fortsatt begrensninger og behov for bedre fullmakts- og reservasjonsfunksjoner. |
+| Innhente pasientrapporterte opplysninger | La innbyggeren dele mål, symptomer, funksjon og PROM-svar gjennom både digitale og fysiske arbeidsformer. Opplysningene kan innhentes før, under eller mellom behandlingskontakter og gjøres tilgjengelige for relevant oppfølging. | Kildebeskrevet i DelMedMeg-beskrivelsen. **Syntetisert gap:** Kanal- og behandlingsuavhengig innhenting og viderebruk er ikke dokumentert som en samlet kapabilitet. |
 
 #### Informasjonsutveksling og informasjonsforvaltning
 
