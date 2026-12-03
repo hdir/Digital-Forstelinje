@@ -1,0 +1,1813 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Helsedirektoratet">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../logo/ehelse-hvit.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Kapabilitetsoversikt for digitale selvhjelps- og behandlingsverktøy - Arkitektur for digital førstelinje</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#kapabilitetsoversikt-for-digitale-selvhjelps-og-behandlingsverkty" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Arkitektur for digital førstelinje" class="md-header__button md-logo" aria-label="Arkitektur for digital førstelinje" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Arkitektur for digital førstelinje
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Kapabilitetsoversikt for digitale selvhjelps- og behandlingsverktøy
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/hdir/Digital-Forstelinje" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    hdir/Digital-Forstelinje
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Arkitektur for digital førstelinje" class="md-nav__button md-logo" aria-label="Arkitektur for digital førstelinje" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Arkitektur for digital førstelinje
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/hdir/Digital-Forstelinje" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    hdir/Digital-Forstelinje
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../.." class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arkitekturskisser
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Arkitekturskisser
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../interessent/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Målbilde og interessentanalyser
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Målbilde og interessentanalyser
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../interessent/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Målbilde
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../interessent/malbilde-analyse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Målbildeanalyse DF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../interessent/verdi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdiforslag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../interessent/concern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interesser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../interessent/helsereform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Innspill helsereformutvalget
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdikjede og strategi
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Verdikjede og strategi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../value-chain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdikjede Innbygger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../value-chain-apper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdikjeder økosystem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kapabilitetsmodell-tverrkilde.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E-helse kapabiliteter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tiltak-kapabiliteter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tiltak i programmet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../business/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forretningsarkitektur
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Forretningsarkitektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../business/oversikt-arkitekturlandskap-e-helsetjenester/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nasjonale e-helsetjenester
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../business/digital-forstelinje-veikart.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Veikart Digital førstelinje (TB2026-17)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../application/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applikasjonsarkitektur
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Applikasjonsarkitektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../why/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motivasjon for virksomhetsarkitektur
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Motivasjon for virksomhetsarkitektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#formal-og-avgrensning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formål og avgrensning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kilder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kilder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#niva-1-oversikt-over-kjerneomrader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nivå 1: Oversikt over kjerneområder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mapping-mot-tverrkildemodellen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mapping mot tverrkildemodellen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mapping mot tverrkildemodellen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tverrkilder-som-har-nye-niva-1-fellesomrader-i-denne-oversikten" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tverrkilder som har nye nivå 1-fellesområder i denne oversikten
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kapabilitetsmodell-niva-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kapabilitetsmodell nivå 1–2
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Kapabilitetsmodell nivå 1–2">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-digital-tilgang-og-tilgjengeliggjring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Digital tilgang og tilgjengeliggjøring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-forebygging-mestring-og-digital-behandling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Forebygging, mestring og digital behandling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-klinisk-vurdering-og-oppflging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Klinisk vurdering og oppfølging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-sammenhengende-forlp-og-samhandling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Sammenhengende forløp og samhandling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-kvalitet-nytte-og-kunnskapsstyring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Kvalitet, nytte og kunnskapsstyring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-informasjonsforvaltning-og-interoperabilitet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Informasjonsforvaltning og interoperabilitet
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-prioritering-styring-og-ansvar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Prioritering, styring og ansvar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-anskaffelse-finansiering-og-livslpsforvaltning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Anskaffelse, finansiering og livsløpsforvaltning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-kompetanse-implementering-og-endringsledelse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Kompetanse, implementering og endringsledelse
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-oppflging-maling-og-kontinuerlig-forbedring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Oppfølging, måling og kontinuerlig forbedring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-personvern-sikkerhet-og-likeverdig-tilgang" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Personvern, sikkerhet og likeverdig tilgang
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kryssreferanser-og-kapabiliteter-som-gar-igjen-i-begge-kildene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kryssreferanser og kapabiliteter som går igjen i begge kildene
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="kapabilitetsoversikt-for-digitale-selvhjelps-og-behandlingsverkty">Kapabilitetsoversikt for digitale selvhjelps- og behandlingsverktøy</h1>
+<h2 id="formal-og-avgrensning">Formål og avgrensning</h2>
+<p>Oversikten beskriver kapasiteten som må til for at digitale selvhjelps- og behandlingsverktøy kan bli et integrert, trygt og varig tilbud i helse- og omsorgstjenesten. Modellen er begrenset til:</p>
+<ul>
+<li><a href="../../../private/markdown/DF%20deloppdrag%202,%20anbefalte%20tiltak.md">Anbefalte tiltak for deloppdrag 2</a></li>
+<li><a href="../../../private/markdown/%C3%98kt%20bruk%20av%20digitale%20selvhjelps%20og%20behandlingsverkt%C3%B8y.md">Økt bruk av digitale selvhjelps- og behandlingsverktøy</a></li>
+</ul>
+<p>Kildene omtaler evner som både er i bruk, foreslås etablert eller er nødvendig for å møte resultatmålene. Statusene nedenfor viser kildens dokumentasjon, ikke om en nasjonal realisering er bekreftet:</p>
+<ul>
+<li><strong>Kildebeskrevet</strong>: Evnen omtales direkte i én eller begge kildene.</li>
+<li><strong>Foreslått etablering</strong>: Evnen inngår i anbefalt tiltak eller som ønsket fremtidig resultat.</li>
+<li><strong>Utledet gap</strong>: Evnen er nødvendig for å lukke gapet mellom målbildet og dagens fragmenterte situasjon, men beskrives ikke som en sammenhengende etablert kapabilitet.</li>
+</ul>
+<h2 id="kilder">Kilder</h2>
+<table>
+<thead>
+<tr>
+<th>Kode</th>
+<th>Kilde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><a href="../../../private/markdown/DF%20deloppdrag%202,%20anbefalte%20tiltak.md">Anbefalte tiltak for deloppdrag 2</a>, særlig kapittel 1–4.</td>
+</tr>
+<tr>
+<td>B</td>
+<td><a href="../../../private/markdown/%C3%98kt%20bruk%20av%20digitale%20selvhjelps%20og%20behandlingsverkt%C3%B8y.md">Økt bruk av digitale selvhjelps- og behandlingsverktøy</a>, særlig kapittel 3–4.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="niva-1-oversikt-over-kjerneomrader">Nivå 1: Oversikt over kjerneområder</h2>
+<ol>
+<li><strong>Digital tilgang og tilgjengeliggjøring</strong> — gjøre relevante og kvalitetsvurderte verktøy lette å finne og få tilgang til.</li>
+<li><strong>Forebygging, mestring og digital behandling</strong> — tilby og følge opp selvhjelp og digitale behandlingsforløp.</li>
+<li><strong>Klinisk vurdering og oppfølging</strong> — anvende verktøyene faglig trygt i pasientforløp og helsehjelp.</li>
+<li><strong>Sammenhengende forløp og samhandling</strong> — holde ansvar, oppgaver, overganger og samhandling sammen.</li>
+<li><strong>Kvalitet, nytte og kunnskapsstyring</strong> — vurdere dokumentert effekt, egnethet, sikkerhet og løpende klinisk kvalitet.</li>
+<li><strong>Informasjonsforvaltning og interoperabilitet</strong> — forvalte verktøykataloger og gjøre digitale tilbud samhandle med relevante systemer.</li>
+<li><strong>Prioritering, styring og ansvar</strong> — sørge for behovsstyrt prioritering og tydelige eiere og ansvarslinjer.</li>
+<li><strong>Anskaffelse, finansiering og livsløpsforvaltning</strong> — skaffe, finansiere, forvalte og videreføre verktøy over tid.</li>
+<li><strong>Kompetanse, implementering og endringsledelse</strong> — gjøre helsepersonell og virksomheter i stand til å endre arbeidsformer og ta verktøy i bruk.</li>
+<li><strong>Oppfølging, måling og kontinuerlig forbedring</strong> — måle bruk og nytte og bruke innsikten til styring og forbedring.</li>
+<li><strong>Personvern, sikkerhet og likeverdig tilgang</strong> — beskytte opplysninger, ivareta brukerrettigheter og sikre tilgang uavhengig av finansiering og bosted.</li>
+</ol>
+<h2 id="mapping-mot-tverrkildemodellen">Mapping mot tverrkildemodellen</h2>
+<p>Tabellen viser hvordan nivå 1-kapabilitetene i <a href="../kapabilitetsoversikt-tverrkilder/">tverrkildemodellen</a> er dekket av nivå 1-kapabilitetene i denne oversikten. Flere målområder kan være relevante for samme kapabilitet i tverrkildemodellen der ansvarsområdene overlapper.</p>
+<table>
+<thead>
+<tr>
+<th>Nivå 1 i tverrkildemodellen</th>
+<th>Motsvarende nivå 1 i denne oversikten</th>
+<th>Relasjon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digital tilgang, navigasjon og inkludering</td>
+<td>Digital tilgang og tilgjengeliggjøring</td>
+<td>Direkte</td>
+</tr>
+<tr>
+<td>Forebygging, mestring og digitale helsetilbud</td>
+<td>Forebygging, mestring og digital behandling</td>
+<td>Direkte</td>
+</tr>
+<tr>
+<td>Klinisk vurdering og behandling</td>
+<td>Klinisk vurdering og oppfølging</td>
+<td>Direkte</td>
+</tr>
+<tr>
+<td>Sammenhengende forløp og samhandling</td>
+<td>Sammenhengende forløp og samhandling</td>
+<td>Direkte</td>
+</tr>
+<tr>
+<td>Klinisk dokumentasjon og tilgang til helseopplysninger</td>
+<td>Sammenhengende forløp og samhandling; Informasjonsforvaltning og interoperabilitet</td>
+<td>Delt</td>
+</tr>
+<tr>
+<td>Dialog, medvirkning og innbyggertjenester</td>
+<td>Digital tilgang og tilgjengeliggjøring; Personvern, sikkerhet og likeverdig tilgang</td>
+<td>Delt</td>
+</tr>
+<tr>
+<td>Samhandling, interoperabilitet og informasjonsforvaltning</td>
+<td>Sammenhengende forløp og samhandling; Informasjonsforvaltning og interoperabilitet</td>
+<td>Delt</td>
+</tr>
+<tr>
+<td>Kvalitet, pasientsikkerhet og kunnskapsstyring</td>
+<td>Kvalitet, nytte og kunnskapsstyring</td>
+<td>Direkte</td>
+</tr>
+<tr>
+<td>Personvern, sikkerhet og tillit</td>
+<td>Personvern, sikkerhet og likeverdig tilgang</td>
+<td>Direkte</td>
+</tr>
+<tr>
+<td>Arbeidsflyt, kapasitet og gjennomføring</td>
+<td>Prioritering, styring og ansvar; Anskaffelse, finansiering og livsløpsforvaltning; Kompetanse, implementering og endringsledelse</td>
+<td>Delt</td>
+</tr>
+<tr>
+<td>Innsikt, evaluering og kontinuerlig forbedring</td>
+<td>Oppfølging, måling og kontinuerlig forbedring</td>
+<td>Direkte</td>
+</tr>
+</tbody>
+</table>
+<h3 id="tverrkilder-som-har-nye-niva-1-fellesomrader-i-denne-oversikten">Tverrkilder som har nye nivå 1-fellesområder i denne oversikten</h3>
+<p>Denne oversikten har tre områder som ikke har separate, likeverdig navngitte nivå 1-kapabiliteter i tverrkildemodellen, men som samler tydelige ansvars- og gjennomføringsbehov fra de to avgrensede kildene:</p>
+<ol>
+<li><strong>Prioritering, styring og ansvar</strong> — dekker fragmentert prioritering, uklare eierskaper og behovet for felles styring.</li>
+<li><strong>Anskaffelse, finansiering og livsløpsforvaltning</strong> — dekker finansieringsmodeller, langsiktige avtaler, driftsforvaltning og nasjonal spredning.</li>
+<li><strong>Kompetanse, implementering og endringsledelse</strong> — dekker kompetanse, ledelsesforankring, arbeidsprosessendring og implementeringsstøtte.</li>
+</ol>
+<p>De kan også spores til tverrkildemodellens nivå 1 for <strong>Arbeidsflyt, kapasitet og gjennomføring</strong>. Tverrkildemodellen har dermed bredere gjennomføringsdekning per område, mens denne oversikten deler den i mer operasjonelt avgrensede kjerneområder.</p>
+<h2 id="kapabilitetsmodell-niva-12">Kapabilitetsmodell nivå 1–2</h2>
+<h3 id="1-digital-tilgang-og-tilgjengeliggjring">1. Digital tilgang og tilgjengeliggjøring</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finne kvalitetssikrede verktøy</td>
+<td>Gi innbyggere og helsepersonell oversikt over relevante verktøy, målgruppe, bruksområde, kvalitet, dokumentert effekt og begrensninger.</td>
+<td><strong>Begge kilder:</strong> A, kap. 1; B, §§3.2.1–3.2.2 og 4.4. <strong>Foreslått etablering:</strong> videreutviklet Verktøykatalog og egen oversikt for helsepersonell.</td>
+</tr>
+<tr>
+<td>Tilby enkelt initiativtatt selvhjelp</td>
+<td>Gjøre selvhjelpsverktøy tilgjengelig på eget initiativ, uten at innbygger nødvendigvis må være i pasientforløp.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0 og 3.2.1; A, kap. 1. <strong>Utledet gap:</strong> nasjonal distribusjonskanal og sammenhengende publikasjon er ikke beskrevet som etablert helhet.</td>
+</tr>
+<tr>
+<td>Tilgjengeliggjøre ved anbefaling fra helsepersonell</td>
+<td>Gjøre verktøy gjenfinnelige og tilordningsbare når helsepersonell anbefaler eller tildele dem som del av helsehjelpen.</td>
+<td><strong>Begge kilder:</strong> A, kap. 1; B, §3.2.2. <strong>Foreslått etablering:</strong> helsepersonelloversikt og tilkoblet ordning.</td>
+</tr>
+<tr>
+<td>Disponere nasjonale distribusjonskanaler</td>
+<td>Kombinere kataloger, portaler og offentlige kanaler etter forretningsmodell, finansiering og brukerens behov.</td>
+<td><strong>Begge kilder:</strong> A, kap. 1 og koblingen til Helsenorge; B, §§3.2.1, 3.2.3 og 4.4. <strong>Utledet gap:</strong> rollen til ulike kanaler, Helsenorge og leverandører er ikke avklart.</td>
+</tr>
+<tr>
+<td>Sikre likeverdig og tilgjengelig tilgang</td>
+<td>Tilpasse språk, digital kompetanse, funksjonsevne og ikke-digitale alternativer, samtidig som egne utgifter ikke skaper utilsiktede forskjeller i tilgang.</td>
+<td><strong>Begge kilder:</strong> A, kap. 1 og kap. 2; B, §§3.1.1, 3.2.1 og 4.7. <strong>Foreslått/utledet:</strong> likeverdige muligheter er mål, men kapasiteten må omfatte universell utforming og alternative kontaktformer.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-forebygging-mestring-og-digital-behandling">2. Forebygging, mestring og digital behandling</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tilby forebyggende og mestringsstøttende innhold</td>
+<td>Støtte innbyggere med informasjon, opplæring, symptomhåndtering, livsstilsstøtte og tilbakefallsforebygging.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0 og 3.1.1; A, kap. 3 (relevante områder). <strong>Kildebeskrevet.</strong></td>
+</tr>
+<tr>
+<td>Levere veiledet digital behandling</td>
+<td>Tilby behandlingsprogram med relevant grad av helsepersonelloppfølging, når dokumentert nytte og klinisk egnethet er vurdert.</td>
+<td><strong>Begge kilder:</strong> B, §§2.1.1, 3.0 og 3.2.2; A, kap. 1 og 3. <strong>Kildebeskrevet.</strong></td>
+</tr>
+<tr>
+<td>Tilordne relevant verktøy</td>
+<td>Velge og gi innbygger adgang til et verktøy som passer målgruppe, behov, fase i forløpet og tilgjengelig oppfølging.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.2 og 4.3; A, kap. 1 og 3. <strong>Utledet gap:</strong> en felles klinisk tilordningsevne er ikke beskrevet som etablert.</td>
+</tr>
+<tr>
+<td>Kombinere digitale og andre behandlingsformer</td>
+<td>Tilpasse intensitet og innhold i kombinasjoner av selvhjelp, digital behandling, fysisk konsultasjon og helsepersonelloppfølging.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0, 3.1.2 og 3.2.2; A, kap. 3. <strong>Kildebeskrevet som resultatmål og utledet som praksisprosess.</strong></td>
+</tr>
+<tr>
+<td>Følge opp egen helse og behandlingsforløp over tid</td>
+<td>Støtte selvregistrering, monitorering, fremdrift, tilpassede varsler, økt eller redusert oppfølging og tilbakefallsforebygging.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0 og 3.2.2; A, kap. 4. <strong>Utledet gap:</strong> oppfølgingssløyfer og terskler for eskalering må håndheves på tvers av tilbud.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-klinisk-vurdering-og-oppflging">3. Klinisk vurdering og oppfølging</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kartlegge behov og egnethet</td>
+<td>Vurdere målgruppe, helsetilstand, behov, preferanser, risiko og hvilket verktøy som kan være hensiktsmessig å bruke.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2 og 4.3; A, kap. 1 og 3. <strong>Utledet gap:</strong> evnen er nødvendig i ordinær praksis, men ikke beskrevet som ensartet arbeidsprosess.</td>
+</tr>
+<tr>
+<td>Støtte kliniske beslutninger</td>
+<td>Gi helsepersonell relevant kunnskap og pasientopplysninger som grunnlag for anbefaling, prioritering og valg av tiltak.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2 og 4.2; A, kap. 1 og 3. <strong>Utledet gap:</strong> digitalt verktøy må kobles til klinisk ansvar og arbeidsflyt.</td>
+</tr>
+<tr>
+<td>Tilordne og håndtere behandlingsansvar</td>
+<td>Avklare hvem som anbefaler, tilordner, følger opp, håndterer avvik og overtar ansvar ved endret behov.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.1 og 4.2; A, kap. 1, 3 og 4. <strong>Utledet gap:</strong> ansvarslinjer omtales som barriere og må etableres.</td>
+</tr>
+<tr>
+<td>Vurdere behov for eskalering eller overføring</td>
+<td>Gjenkjenne endringer eller faresignaler og sikre trygg veiledning til annen eller mer intensiv helsehjelp.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0, 4.2 og 4.3; A, kap. 1. <strong>Utledet gap:</strong> lukket oppfølgingssløyfe er ikke beskrevet som etablert evne.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="4-sammenhengende-forlp-og-samhandling">4. Sammenhengende forløp og samhandling</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integrere verktøy i pasientforløp</td>
+<td>Bruke verktøy i kartlegging, behandling, oppfølging og tilbakefallsforebygging, ikke som separate prosjekter utenfor ordinær helsehjelp.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0 og 3.2.2; A, kap. 3. <strong>Foreslått/utledet:</strong> både prioritering og integrasjon i ordinære arbeidsprosesser mangler i dag.</td>
+</tr>
+<tr>
+<td>Samordne overganger mellom tilbud</td>
+<td>Sikre tydelig overtakelse, oppfølgingsplan og varsling ved overgang mellom selvhjelp, digital behandling og annen helsehjelp.</td>
+<td><strong>Begge kilder:</strong> B, §§3.0, 3.2.2 og 4.2; A, kap. 1 og 3. <strong>Utledet gap.</strong></td>
+</tr>
+<tr>
+<td>Samarbeide på tvers av virksomheter</td>
+<td>Gjøre vurderinger, erfaringer og nødvendig informasjon tilgjengelig mellom kommuner, helseforetak, fastlege og andre aktører.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.3, 4.6 og 4.8; A, kap. 4. <strong>Foreslått:</strong> erfaringsdeling og kontraktsformer på tvers av kommuner og helseforetak.</td>
+</tr>
+<tr>
+<td>Dele innbyggerelevante opplysninger hensiktsmessig</td>
+<td>Gi relevante verktøy og helsepersonell tilgang til nødvendige opplysninger innenfor gjeldende rettigheter og samtykke.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.1–3.2.2 og 4.2; A, kap. 1. <strong>Utledet gap:</strong> tredjepartstjenester og journalsystemer omtales som integrasjonsbehov, men ikke som gjennomførte samhandlingstjenester.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="5-kvalitet-nytte-og-kunnskapsstyring">5. Kvalitet, nytte og kunnskapsstyring</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vurdere kvalitet og dokumentert effekt</td>
+<td>Vurdere klinisk nytte, sikkerhet, personvern, brukskvalitet, målgruppeegnethet og dokumentert effekt før anbefaling eller anskaffelse.</td>
+<td><strong>Begge kilder:</strong> A, kap. 1–3; B, §§3.2.1–3.2.3, 4.3 og 4.4. <strong>Foreslått etablering:</strong> nasjonalt kvalitetsrammeverk og merking i Verktøykatalogen.</td>
+</tr>
+<tr>
+<td>Vedlikeholde klinisk innhold og kunnskapsgrunnlag</td>
+<td>Oppdatere behandlingsinnhold, råd, målgrupper, begrensninger og anbefalinger etter ny kunnskap og regulatoriske krav.</td>
+<td><strong>Begge kilder:</strong> B, §§2.1.1, 4.3 og 4.6; A, kap. 1 og 3. <strong>Foreslått/utledet:</strong> forvaltning må inngå i kontrakter og driftsansvar.</td>
+</tr>
+<tr>
+<td>Styre sikkerhet og medisinsk-utstyrskrav</td>
+<td>Håndtere samsvarsvurdering, CE-merking der aktuelt, kvalitetssystemer, avvik, tilbakekalling og løpende oppfølging av teknologi og terapeutisk innhold.</td>
+<td><strong>Begge kilder:</strong> B, §4.3 og §4.6; A, kap. 1 og 3. <strong>Utledet gap:</strong> løpende regulatorisk kontroll er nødvendig, men ikke beskrevet som en nasjonal samlet evne.</td>
+</tr>
+<tr>
+<td>Vurdere gevinster og kostnadseffektivitet</td>
+<td>Sammenligne kliniske, personlige, organisatoriske og økonomiske gevinster med kostnader for riktig finansierer og brukergruppe.</td>
+<td><strong>Begge kilder:</strong> B, §§3.1.2, 3.2.2 og 4.7; A, kap. 2. <strong>Foreslått:</strong> utredning av modeller knyttet til dokumentert effekt og kostnadsstyring.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="6-informasjonsforvaltning-og-interoperabilitet">6. Informasjonsforvaltning og interoperabilitet</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Samhandle med journalsystemer og relevante tjenester</td>
+<td>Gjøre digitale behandlingsverktøy tilgjengelige i arbeidsprosesser og dele nødvendig informasjon med journal- og fagsystemer.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.2 og 4.6; A, kap. 1 og 3. <strong>Utledet gap:</strong> standardisert samhandling er ønsket, men beskrives som begrenset i praksis.</td>
+</tr>
+<tr>
+<td>Forvalte kataloger, metadata og kvalitetssikkerhet</td>
+<td>Registrere, publisere, oppdatere, merke og avregistrere verktøy med tydelig eierskap, status og publiseringsansvar.</td>
+<td><strong>Begge kilder:</strong> A, kap. 1; B, §§3.2.1–3.2.3 og 4.4. <strong>Foreslått etablering.</strong></td>
+</tr>
+<tr>
+<td>Standardisere begreper, grensesnitt og dokumentasjon</td>
+<td>Sikre felles informasjon om bruksområde, målgruppe, kvalitet, finansiering, status og sikkerhet, samt tekniske grensesnitt for samhandling.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.3, 4.2 og 4.6; A, kap. 1–2. <strong>Utledet gap:</strong> standardiseringsbehovet er tydelig i målene og fragmenteringen, men løsningsomfanget er ikke etablert.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="7-prioritering-styring-og-ansvar">7. Prioritering, styring og ansvar</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prioritere behovsstyrt utvikling og spredning</td>
+<td>Prioritere verktøy med bred og dokumentert relevans, særlig der behovet er stort og løsningen kan gi oppskalert nytte.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.3, 4.1 og 4.6; A, kap. 3. <strong>Foreslått:</strong> målrettet porteføljestyring innen psykisk helse, rus og levevaner.</td>
+</tr>
+<tr>
+<td>Fordele ansvar for portefølje og livsløp</td>
+<td>Avklare hvem som eier prioritering, kvalitet, drift, forvaltning, videreføring og avvikling.</td>
+<td><strong>Begge kilder:</strong> B, §§4.1, 4.6 og 4.8; A, kap. 3–4. <strong>Utledet gap:</strong> denne styringskapabiliteten løser den manglende ansvarsklarheten.</td>
+</tr>
+<tr>
+<td>Samordne aktører og felles arbeidsprosesser</td>
+<td>Hindre parallelle vurderinger, anskaffelser og forvaltning gjennom felles arenaer, standardprosesser og samarbeid mellom virksomheter.</td>
+<td><strong>Begge kilder:</strong> B, §§4.6 og 4.8; A, kap. 4. <strong>Foreslått:</strong> bruke eksisterende nettverk og møteplasser i stedet for nye strukturer.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="8-anskaffelse-finansiering-og-livslpsforvaltning">8. Anskaffelse, finansiering og livsløpsforvaltning</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anskaffe og inngå langsiktige avtaler</td>
+<td>Velge ferdige løsninger og bruke kontraktsformer som sikrer bruksrett, kontinuitet, langsiktig drift og videreføring ved leverandørforandringer.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.3 og 4.6; A, kap. 3. <strong>Foreslått etablering:</strong> relasjonskontrakter og langsiktige lisensavtaler.</td>
+</tr>
+<tr>
+<td>Finansiere anskaffelse, innføring og drift</td>
+<td>Sikre finansiering av lisens, implementering, helsepersonelltid, forvaltning, kvalitetssikring og videreutvikling før innføring.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.7 og 4.8; A, kap. 2–3. <strong>Foreslått etablering/utredning.</strong></td>
+</tr>
+<tr>
+<td>Vurdere finansierings- og betalingsmodeller</td>
+<td>Belyse takster, refusjon, betaling per forløp, brukerbetaling, egenandeler, betalingsplikt og prisregulering opp mot lik tilgang og dokumentert effekt.</td>
+<td><strong>Begge kilder:</strong> A, kap. 2; B, §4.7. <strong>Utredningskapabilitet, ikke etablert nasjonal modell.</strong></td>
+</tr>
+<tr>
+<td>Fordele kostnader og gevinster mellom aktører</td>
+<td>Avklare hvem som betaler, hvem som oppnår gevinst og hvordan gevinster på et annet nivå eller senere tidspunkt tas hensyn til.</td>
+<td><strong>Begge kilder:</strong> A, kap. 2; B, §4.7. <strong>Utredningskapabilitet og utledet gap.</strong></td>
+</tr>
+<tr>
+<td>Forvalte, videreføre og avvikle digitale tilbud</td>
+<td>Sikre drift, innholdsoppdatering, kvalitetssikring, teknisk oppfølging, overtakelse ved kontraktsslutt og kontroller avvikling.</td>
+<td><strong>Begge kilder:</strong> B, §§4.3, 4.6 og 4.7; A, kap. 3. <strong>Utledet gap:</strong> eksplisitt forvaltning er nødvendig, men fragmentert ansvar hindrer varig bruk.</td>
+</tr>
+<tr>
+<td>Spre løsninger på tvers av virksomheter</td>
+<td>Gjøre dokumenterte og kvalitetssikrede løsninger tilgjengelige for flere kommuner, helseforetak og tjenestenivåer uten parallelle anskaffelser.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.3, 4.6 og 4.8; A, kap. 3–4. <strong>Foreslått/utledet gap.</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="9-kompetanse-implementering-og-endringsledelse">9. Kompetanse, implementering og endringsledelse</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Utvikle klinisk og digital kompetanse</td>
+<td>Styrke helsepersonells kunnskap om relevante verktøy, målgruppeegnethet, dokumentert effekt, anbefaling og oppfølging.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 3.2.4 og 4.5; A, kap. 4. <strong>Foreslått:</strong> kompetanse, opplæring og erfaringsdeling.</td>
+</tr>
+<tr>
+<td>Ledelse og endre arbeidsprosesser</td>
+<td>Sikre ledelsesforankring, avsatt tid, tydelige roller, endret praksis og integrasjon i eksisterende arbeidsflyt.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.5 og 4.8; A, kap. 3–4. <strong>Utledet gap:</strong> digitalt verktøy som et tillegg uten arbeidsendring gir ikke forventet gevinst.</td>
+</tr>
+<tr>
+<td>Gjennomføre og støtte implementering</td>
+<td>Planlegge innføring, opplæring, praksisnære veiledere, piloter, praktisk støtte og oppfølging av bruk og problemer.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.5 og 4.8; A, kap. 3–4. <strong>Foreslått etablering.</strong></td>
+</tr>
+<tr>
+<td>Spre erfaringer og etablerte arbeidsmåter</td>
+<td>Samle og dele erfaringer om bruk, implementering, kontrakter, gevinster og utfordringer gjennom eksisterende nettverk og møteplasser.</td>
+<td><strong>Begge kilder:</strong> A, kap. 4; B, §§4.5, 4.6 og 4.8. <strong>Foreslått etablering.</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="10-oppflging-maling-og-kontinuerlig-forbedring">10. Oppfølging, måling og kontinuerlig forbedring</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Måle bruk, effekt og gevinster</td>
+<td>Følge tilgang, faktisk bruk, klinisk nytte, pasienterfaring, helsepersonellerfaring, kapasitet og ressursbruk.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 3.2.3 og 4.5; A, kap. 4. <strong>Foreslått:</strong> felles indikatorer for bruk og nytte.</td>
+</tr>
+<tr>
+<td>Analysere resultat og variasjon</td>
+<td>Sammenligne avdelinger, målgrupper, kommuner og tjenestenivåer for å forstå hvor tilgang, bruk og nytte varierer.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2 og 4.5–4.8; A, kap. 4. <strong>Utledet gap:</strong> systematisk analyse og styringsbruk mangler.</td>
+</tr>
+<tr>
+<td>Prioritere videreføring og forbedring</td>
+<td>Beslutte videre drift, videreutvikling, avvikling eller mer målrettet innsats på grunnlag av målte resultater og erfaringer.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.2, 4.5–4.6 og 4.8; A, kap. 2–4. <strong>Utledet gap.</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="11-personvern-sikkerhet-og-likeverdig-tilgang">11. Personvern, sikkerhet og likeverdig tilgang</h3>
+<table>
+<thead>
+<tr>
+<th>Nivå 2-kapabilitet</th>
+<th>Omfang</th>
+<th>Kildehenvisning og status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Informere og gi kontroll over helseopplysninger</td>
+<td>Gi innbygger forståelig informasjon om databehandling og kontroll over innsyn og relevant deling innenfor gjeldende regelverk.</td>
+<td><strong>Begge kilder:</strong> B, §3.2.1; A, kap. 1–2. <strong>Kildebeskrevet som resultatmål i B og som likeverdig/juridisk hensyn i A.</strong></td>
+</tr>
+<tr>
+<td>Forvalte identitet, tilganger og samtykke</td>
+<td>Sikre trygg tilgang for innbyggere og helsepersonell, med rollebasert tilgang, autorisasjon, samtykke og sporbarhet der verktøy og opplysninger deles.</td>
+<td><strong>Begge kilder:</strong> B, §§3.2.1–3.2.2, 4.2 og 4.3; A, kap. 1–2. <strong>Utledet gap:</strong> personvern og informasjonssikkerhet må ivaretas ved nasjonal distribusjon og integrasjon.</td>
+</tr>
+<tr>
+<td>Sikre kvalitet i personvern og informasjonssikkerhet</td>
+<td>Håndtere leverandørvurderinger, teknisk og organisatorisk sikkerhet, avvik, tilgang, logging og robusthet gjennom anskaffelse og drift.</td>
+<td><strong>Begge kilder:</strong> B, §§4.3 og 4.6; A, kap. 1–2. <strong>Utledet gap:</strong> evnen må støtte tillit til anbefalte og distribuert verktøy.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kryssreferanser-og-kapabiliteter-som-gar-igjen-i-begge-kildene">Kryssreferanser og kapabiliteter som går igjen i begge kildene</h2>
+<p>Følgende nivå 2-kapabiliteter har tydelig støtte i begge rapportene og bør betraktes som særlig sentrale:</p>
+<ul>
+<li><strong>Finne kvalitetssikrede verktøy</strong>: oversikt er både et anbefalt tiltak og et eksplisitt resultatmål.</li>
+<li><strong>Kvalitets- og nyttevurdere verktøy</strong>: begge kildene ser usikkerhet om kvalitet og effekt som en sentral barriere.</li>
+<li><strong>Gjøre verktøy tilgjengelige på tvers av kanaler</strong>: katalog, Helsenorge og nasjonal distribusjon omtales i både anbefalingen og målbildet.</li>
+<li><strong>Integrere verktøy i ordinære forløp</strong>: rapport 1 anbefaler bruk i ordinær praksis, mens rapport 2 identifiserer manglende integrasjon som barriere.</li>
+<li><strong>Anskaffe og forvalte langsiktig</strong>: begge kildene peker på relasjonskontrakter, langsiktig drift, livsløpsansvar og nasjonal spredning.</li>
+<li><strong>Etablere finansieringsmodeller</strong>: rapport 1 utreder konkrete modeller, mens rapport 2 beskriver finansiering som en av hovedbarrierene.</li>
+<li><strong>Utvikle kompetanse og implementering</strong>: begge kildene behandler dette som nødvendig for faktisk bruk, ikke bare tilgjengelighet.</li>
+<li><strong>Måle bruk, effekt og gevinster</strong>: begge foreslår felles indikatorer eller systematisk oppfølging.</li>
+<li><strong>Sikre likeverdig og personvernmessig forsvarlig tilgang</strong>: begge kildene trekker inn likeverdig tilgang, brukerbetaling, personvern og tillit.</li>
+</ul>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-datetime" title="December 1, 2026 14:04:46 UTC">December 1, 2026 14:04:46</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["content.code.annotate", "content.tooltips", "navigation.indexes", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

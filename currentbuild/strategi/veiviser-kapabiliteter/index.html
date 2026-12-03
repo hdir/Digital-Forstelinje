@@ -1,0 +1,1363 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Helsedirektoratet">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../logo/ehelse-hvit.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Veiviser kapabiliteter - Arkitektur for digital førstelinje</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#veivisning-og-grunnleggende-kapabiliteter-for-digital-frstelinje" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Arkitektur for digital førstelinje" class="md-header__button md-logo" aria-label="Arkitektur for digital førstelinje" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Arkitektur for digital førstelinje
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Veiviser kapabiliteter
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/hdir/Digital-Forstelinje" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    hdir/Digital-Forstelinje
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Arkitektur for digital førstelinje" class="md-nav__button md-logo" aria-label="Arkitektur for digital førstelinje" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Arkitektur for digital førstelinje
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/hdir/Digital-Forstelinje" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    hdir/Digital-Forstelinje
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../.." class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arkitekturskisser
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Arkitekturskisser
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../interessent/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Målbilde og interessentanalyser
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Målbilde og interessentanalyser
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interessent/goals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Målbilde
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interessent/malbilde-analyse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Målbildeanalyse DF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interessent/verdi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdiforslag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interessent/concern/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interesser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../interessent/helsereform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Innspill helsereformutvalget
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdikjede og strategi
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Verdikjede og strategi
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../value-chain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdikjede Innbygger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../value-chain-apper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verdikjeder økosystem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kapabilitet-analyser/kapabilitetsmodell-tverrkilde.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    E-helse kapabiliteter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tiltak-kapabiliteter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tiltak i programmet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../business/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forretningsarkitektur
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Forretningsarkitektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../business/oversikt-arkitekturlandskap-e-helsetjenester/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nasjonale e-helsetjenester
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../business/digital-forstelinje-veikart.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Veikart Digital førstelinje (TB2026-17)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../application/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applikasjonsarkitektur
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Applikasjonsarkitektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../why/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Motivasjon for virksomhetsarkitektur
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Motivasjon for virksomhetsarkitektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#veivisning-og-grunnleggende-kapabiliteter-for-digital-frstelinje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Veivisning og grunnleggende kapabiliteter for Digital førstelinje
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grunnmur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grunnmur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#behandling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Behandling
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kilder-for-forslagene" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kilder for forslagene
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+  <h1>Veiviser kapabiliteter</h1>
+
+<h2 id="veivisning-og-grunnleggende-kapabiliteter-for-digital-frstelinje">Veivisning og grunnleggende kapabiliteter for Digital førstelinje</h2>
+<p>Tekst merket <strong>Forslag</strong> er ikke hentet fra presentasjonen. Den er et utkast til beskrivelse, verdi eller modenhet basert på andre kilder, angitt med kode i hakeparentes (se <a href="#kilder-for-forslagene">Kilder for forslagene</a>). Forslagene er ikke kvalitetssikret eller forankret. Modenhet er gjengitt slik kildene omtaler den, ikke vurdert på nytt.</p>
+<table>
+<thead>
+<tr>
+<th>Kapabilitet</th>
+<th>Beskrivelse i presentasjonen (så langt)</th>
+<th>Modenhet slik den er omtalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kartlegging</td>
+<td>Evne til å innhente og forstå tilstrekkelig relevant informasjon om symptomer, varighet, utvikling og situasjon – uten unødvendige spørsmål. Verdien er å gi grunnlag for trygg og relevant veivisning og triagering.</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Uavklart. Kartlegging behandler individuelle opplysninger, og rettslig grunnlag for KI-tjenesten er under utredning [TB]. <strong>Forretningsmessig:</strong> Digital kartlegging er i TB2025-18 plassert blant de senere virkemidlene (trinn 3) [2b]. <strong>Teknisk/semantisk:</strong> Skjema og strukturert datafangst finnes som tjenestegruppe på Helsenorge [LA]. Tolkning av funn og symptomer er ikke dekket som informasjonstjeneste [BA].</td>
+</tr>
+<tr>
+<td>Triagering</td>
+<td>Evne til å sortere etter alvorlighet og hastegrad, fange opp faresignaler og avgjøre om personen kan håndtere situasjonen selv eller bør søke helsehjelp, hvor raskt og på hvilket nivå. Dette er ikke det samme som å stille diagnose. Verdien er å fastsette hastegrad, prioritere dem som trenger hjelp mest og gi tillit til videre kartlegging og veivisning til selvhjelp og egenbehandling.</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Trolig samme usikkerhet som for veivisning: grensen mellom selvhjelp og helsehjelp og mot MDR er et åpent veivalg [MB]. <strong>Forretningsmessig:</strong> Triagering utføres i dag av legevakt og legevaktsentral. Det finnes lite digital støtte til innbygger om anbefalt neste steg [BA]. Menneskelig eskalering er pekt på som forutsetning [HP]. <strong>Teknisk/semantisk:</strong> Ikke omtalt i kildene.</td>
+</tr>
+<tr>
+<td>Veivisning</td>
+<td>Evne til å hjelpe personen videre til riktig neste steg eller relevant tilbud – digitalt eller fysisk – som selvhjelp eller digital og fysisk behandling. Verdien er riktig hjelp på lavest mulig tjenestenivå, avlasting av tjenesten og beslutningsstøtte for helsepersonell.</td>
+<td><strong>Juridisk:</strong> Relativt umodent; grensen mot MDR-godkjenning, finansiering og juridisk ansvar er uavklart. <strong>Forretningsmessig:</strong> Kortsiktige behov er relativt godt forstått, men veikart og omforent målbilde mangler; samhandling med lokale deltjenester og roller for forvaltning, drift og eierskap er uavklart. <strong>Teknisk/semantisk:</strong> Løsninger finnes lokalt og for enkelte områder, blant annet psykisk helse og rus, men felles semantisk modell mangler.</td>
+</tr>
+<tr>
+<td>Målrettede helseråd / helserådgivning</td>
+<td>Evne til å gi forståelige og handlingsrettede råd tilpasset personens situasjon, for eksempel om egenomsorg, hva man bør følge med på, og når situasjonen bør vurderes på nytt.<br><strong>Forslag – verdi:</strong> Innbyggere får trygge råd basert på evidensbasert kunnskap, økt helsekompetanse og bedre evne til å ta vare på egen helse. Tjenesten kan få redusert eller utsatt etterspørsel og mer rettidig bruk [MA].</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Umodent. Behovet for lovendring vurderes, med utgangspunkt i en ny bestemmelse i pasientjournalloven [TB]. <strong>Forretningsmessig:</strong> Konseptfase. Begrepet skal avklares i 2026, og nasjonalt forvaltningsansvar og medisinsk ansvar skal defineres og forankres [MA]. <strong>Teknisk/semantisk:</strong> Proof of concept og første versjon av KI-kvalitetsrammeverk er resultatmål for 2026 [MA]. Første versjon av KI-tjeneste for generell helseinformasjon er bestilt fra Norsk helsenett [TB].</td>
+</tr>
+<tr>
+<td>Søking</td>
+<td>Nevnt i oversikten over grunnleggende evner og vist koblet til dirigering/orkestrering. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å finne relevant innhold og tilbud på tvers av kvalitetssikrede kunnskapskilder ut fra innbyggerens egne ord, uten at innbyggeren må vite hvilken kilde som har svaret.<br><strong>Forslag – verdi:</strong> Innbygger og helsepersonell slipper å lete i mange kilder. Gir inngang til helseinformasjon, helseråd og veivisning.</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Relativt modent så lenge søket ikke bruker personidentifiserbare data [BA]. <strong>Forretningsmessig:</strong> Behovet er kjent: brukere må i dag søke i mange kilder [BA]. Kvalitetssikrede kilder skal identifiseres i 2026 [TB]. <strong>Teknisk/semantisk:</strong> Første versjon av KI-tjeneste for generell helseinformasjon er bestilt, og «Enklere tilgang til informasjon» viser søk på tvers av kilder i praksis [TB]. Kildene har lav grad av strukturering [BA].</td>
+</tr>
+<tr>
+<td>Egenmestring</td>
+<td>Nevnt som en førstelinjeevne og som del av behandlingsforløpet. Ingen egen kapabilitetsbeskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å støtte innbyggeren i å forebygge, mestre og følge opp egen helse med kvalitetssikrede verktøy, på egen hånd eller med støtte fra helsepersonell. Gjelder innbyggerens egen innsats, uavhengig av behandlingsform (se Selvhjelp).<br><strong>Forslag – verdi:</strong> Økt egenmestring og bedre helse, tidlig og tilpasset støtte, og frigjort kapasitet til dem som trenger mest hjelp [MA], [MB].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Grensen mellom selvhjelp og helsehjelp er et åpent veivalg [MB]. <strong>Forretningsmessig:</strong> Helsedirektoratet har nasjonale lisenser for enkelte verktøy, men finansieringen har ikke dekket drift og videreutvikling, og verktøy avvikles [2b]. Samlet oversikt for helsepersonell mangler [2b]. <strong>Teknisk/semantisk:</strong> Helseverktøy er i bruk på Helsenorge [VK].</td>
+</tr>
+<tr>
+<td>Egen-rapportering</td>
+<td>Nevnt som en førstelinjeevne. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til at innbyggeren registrerer egne observasjoner, målinger og skjemasvar og deler dem slik at de kan brukes i egen mestring og i oppfølging fra helsepersonell.<br><strong>Forslag – verdi:</strong> Helsepersonell får oppdatert beslutningsgrunnlag, og det innbyggeren gjør selv henger sammen med oppfølgingen [MB]. Uten dette blir selvhjelpsverktøy en blindvei [BA].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Samtykke, dataansvar og rettslig grunnlag for deling må avklares per verktøytype [2b]. <strong>Forretningsmessig:</strong> Plassert som mellomlang sikt i behovsanalysen [BA]. Hvem som vurderer og følger opp innrapporterte data, er uavklart [BP]. <strong>Teknisk/semantisk:</strong> Pasientens måledata er under utprøving med begrenset omfang [LA], [BP]. Om standardiserte grensesnitt mellom verktøy og fagsystem skal være obligatoriske, er et åpent veivalg [MB].</td>
+</tr>
+<tr>
+<td>Måling og evaluering / måling</td>
+<td>Nevnt som en førstelinjeevne; «måling» forekommer også i en senere opplisting. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å måle bruk, utfall og effekt og føre kunnskapen tilbake, på tre nivåer: for den enkelte pasient mot behandlingsmålene, for det enkelte verktøy, og på tvers av pasienter [2b].<br><strong>Forslag – verdi:</strong> Behandling og verktøybruk kan justeres underveis. Tiltak som virker kan utvides, og tiltak uten effekt kan avsluttes. Gir grunnlag for prioritering, ny kvalitetsvurdering og finansiering.</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Gjenbruk av utfallsdata til evaluering krever avklart dataansvar og rettslig grunnlag [2b]. <strong>Forretningsmessig:</strong> Ikke etablert. Rollen som effekt- og forbedringsansvarlig er et forslag, og nullpunkt er ikke fastsatt [2b]. <strong>Teknisk/semantisk:</strong> Felles format for utfallsdata mangler. I første fase dekkes behovet av verktøyenes egne behandlerflater [2b].</td>
+</tr>
+<tr>
+<td>Behandlingsplan</td>
+<td>Nevnt som en førstelinjeevne. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til at innbygger og helsepersonell sammen oppretter og vedlikeholder en plan med problemstilling, mål, tiltak, verktøy og oppfølging, og til å dele planen med involverte aktører [BP].<br><strong>Forslag – verdi:</strong> Oversikt, motivasjon og struktur i oppfølgingen, tydelig ansvar mellom aktører, og en ramme som binder egenmestring og helsehjelp sammen [BP], [2b].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Dataansvar og rettslig grunnlag må avklares for valgt løsning [BP]. <strong>Forretningsmessig:</strong> Enkel oppfølging mellom fastlege og pasient er best utprøvd. Samhandling mellom flere behandlere, ansvar, finansiering og varig forvaltning er uavklart [BP]. <strong>Teknisk/semantisk:</strong> Pasientens planer er under utprøving fra høsten 2026, uten bekreftet kobling til Helsenorge [LA]. Journalintegrasjon, varsling og felles planmaler mangler [BP].</td>
+</tr>
+<tr>
+<td>Helseinformasjon</td>
+<td>Nevnt i en opplisting uten nærmere avgrensning eller beskrivelse.<br><strong>Forslag – beskrivelse:</strong> Evne til å tilby kvalitetssikret og forståelig generell helseinformasjon som ikke er tilpasset den enkeltes helseopplysninger. Skiller seg fra målrettede helseråd ved at den ikke kombinerer kunnskap med individuelle opplysninger [BA].<br><strong>Forslag – verdi:</strong> Økt helsekompetanse og et felles kunnskapsgrunnlag for søking, helseråd og veivisning.</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Relativt modent. Krever ikke persondata [BA]. <strong>Forretningsmessig:</strong> Rollefordeling og forvaltningsmodell for helsefaglig innhold på Helsenorge skal beskrives i 2026 [TB]. <strong>Teknisk/semantisk:</strong> Helsenorge er i drift [LA]. Innholdet ligger i mange kilder med ulike eiere og har lav grad av strukturering [BA].</td>
+</tr>
+<tr>
+<td>Administrering</td>
+<td>Nevnt med spørsmålstegn i oversikten over evner som kobles til dirigering/orkestrering. Begrepet og avgrensningen er uavklart.<br><strong>Forslag – beskrivelse:</strong> Evne til at innbyggeren administrerer egen helsehjelp: timer, fullmakter, samtykker, reservasjoner og søknader. Behovsanalysen anbefaler at Digital førstelinje bruker denne evnen, men ikke eier den [BA]. Vurder om den bør utgå herfra eller slås sammen med Bestilling.<br><strong>Forslag – verdi:</strong> Innbyggeren kan fullføre det veivisningen peker på, og pårørende kan handle på vegne av andre.</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Samtykke, reservasjon og fullmakt er forutsetninger for persontilpassede tjenester [BA]. Nasjonal fullmakts- og reservasjonsordning er ikke på plass [2b]. <strong>Forretningsmessig:</strong> Eies av Helsenorge og tilgrensende oppdrag [BA]. <strong>Teknisk/semantisk:</strong> Timeavtaler, personverninnstillinger og representasjon er i drift på Helsenorge [LA].</td>
+</tr>
+<tr>
+<td>Orkestrering / dirigering</td>
+<td>Nevnt som en grunnleggende evne koblet til søking, kartlegging, triagering, administrering, veivisning og helserådgivning. Presentasjonen peker på behovet dersom funksjonene bygges som separate tjenester, men spør også om evnen skal inngå.<br><strong>Forslag – beskrivelse:</strong> Evne til å forstå innbyggerens behov, velge riktig deltjeneste og kunnskapskilde, holde sammenhengen mellom stegene og sikre trygg overlevering når saken krever helsehjelp. Bør holdes atskilt fra orkestrering av pasientforløp mellom virksomheter, som er omtalt i landskapsbeskrivelsen [LA].<br><strong>Forslag – verdi:</strong> Én vei inn. Innbyggeren slipper å vite hvilken tjeneste som passer, og svarene blir konsistente på tvers av deltjenester.</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Ansvaret for kvalitet i kilder og svar er uavklart (reist som spørsmål i presentasjonen). <strong>Forretningsmessig:</strong> Valget mellom én dirigent og flere deltjenester er ikke tatt. Organiseringen av en nasjonal KI-tjeneste skal anbefales i 2026 og ses i sammenheng med digital førstelinje [TB]. <strong>Teknisk/semantisk:</strong> Ikke etablert.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="grunnmur">Grunnmur</h2>
+<table>
+<thead>
+<tr>
+<th>Kapabilitet</th>
+<th>Beskrivelse i presentasjonen (så langt)</th>
+<th>Modenhet slik den er omtalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tjenestekatalog / katalogtjenester</td>
+<td>Holde en samlet, oppdatert oversikt over kvalitetssikrede verktøy og relevante helsetilbud. Katalogen skal gjøre det mulig for innbyggere og helsepersonell å finne, vurdere og få tilgang til relevante digitale og fysiske tilbud.</td>
+<td><strong>Juridisk:</strong> Relativt modent område uten utfordring knyttet til MDR; dataansvar og personvern for deltjenester må avklares. <strong>Forretningsmessig:</strong> Behov, prosess, funksjon og roller for forvaltning, drift og eierskap er uavklart. <strong>Teknisk/semantisk:</strong> Digitale tilbud har en umoden katalog; katalog over fysiske tilbud mangler, selv om noe finnes i OKT og muligens kan hentes fra RESH. Felles semantisk modell mangler.</td>
+</tr>
+<tr>
+<td>Kvalitetssikring</td>
+<td>Utforme og forvalte felles kriterier og prosesser for å vurdere faglig kvalitet, dokumentasjon av effekt og nytte, personvern, informasjonssikkerhet, CE-merking, universell utforming og egnethet for målgrupper og formål. Gjøre vurderingene forståelige og tilgjengelige, og oppdatere dem når ny kunnskap om bruk og effekt foreligger.<br><strong>Forslag – verdi:</strong> Innbyggere og helsepersonell kan stole på verktøyene, innkjøpere slipper gjentatte vurderinger, og leverandører får en forutsigbar vei inn i markedet [2b], [MB].</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Regulatorisk godkjenning (CE/MDR) er etablert og må holdes atskilt fra nasjonal kvalitetsvurdering. Markedstilsyn med selvhjelpsapplikasjoner kommer med helsedataforordningen fra 26.03.2027 [2b]. Hvor bindende kravene skal være, er et åpent veivalg [MB]. <strong>Forretningsmessig:</strong> Veilednings- og godkjenningsordningen finnes, men modellvalget for kvalitetsvurdering av verktøy er åpent [2b]. <strong>Teknisk/semantisk:</strong> ISO/TS 82304-2 er aktuell som grunnlag, men mandatet er ikke avklart [2b].</td>
+</tr>
+<tr>
+<td>Informasjonsforvaltning</td>
+<td>Forvalte faglig innhold og tilhørende informasjon over tid. Dette reduserer risikoen for utdatert eller uklart innhold.</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Ikke omtalt i kildene. <strong>Forretningsmessig:</strong> Plasseringen av nasjonalt ansvar for kunnskaps- og informasjonsforvaltning skal anbefales i 2026 [TB]. <strong>Teknisk/semantisk:</strong> Felles semantisk modell mangler (jf. veivisning og tjenestekatalog). Strategi for kodesystemer og standarder er eget oppdrag [TB]. Kunnskapsinnholdet har lav grad av strukturering [BA].</td>
+</tr>
+<tr>
+<td>Samhandling</td>
+<td>Utveksle relevant informasjon og koordinere mellom innbygger, helsepersonell, virksomheter og tjenestenivåer. Presentasjonen viser en kobling til informasjonsforvaltning; øvrige relasjoner er mindre tydelige.<br><strong>Forslag – verdi:</strong> Relevante data følger innbyggeren mellom verktøy og tjenestens fagsystemer, helsepersonell får oppdatert beslutningsgrunnlag, og overganger mellom egenmestring og helsehjelp blir sammenhengende [MB].</td>
+<td>Ikke nærmere beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Deling mellom verktøy og fagsystem krever avklart samtykke og dataansvar [2b]. <strong>Forretningsmessig:</strong> Hvem som skal varsles og har ansvar gjennom et forløp, er ikke løst av dagens samhandlingsformer [LA]. <strong>Teknisk/semantisk:</strong> Meldingsutveksling og dokumentdeling er modne og i drift. Datadeling har varierende modenhet, med flere tjenester under utprøving, og støtter varsling og hendelser dårlig [LA].</td>
+</tr>
+<tr>
+<td>Bestilling</td>
+<td>Nevnt i oversikten over grunnmur-/plattformevner. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å bestille eller anmode om en tjeneste, en time eller tilgang til et verktøy direkte fra der tilbudet er funnet [BA].<br><strong>Forslag – verdi:</strong> Veivisningen ender i en handling, ikke bare i et råd. Færre henvendelser må gå via telefon eller oppmøte.</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Ikke omtalt i kildene. <strong>Forretningsmessig:</strong> Henvisningsmodul for digitale tilbud er plassert blant de senere virkemidlene i TB2025-18 [2b]. <strong>Teknisk/semantisk:</strong> Timeavtaler er i drift på Helsenorge [LA]. Digital henvisning, ombooking og ny timeavtaleløsning er under innføring i et tilgrensende oppdrag [TB]. Tildeling av verktøy fra journalsystem kommer senere [2b].</td>
+</tr>
+<tr>
+<td>Planlegging</td>
+<td>Nevnt i oversikten over grunnmur-/plattformevner og i en opplisting. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Felles evne til å forvalte og dele planer, oppgaver og ansvar på tvers av løsninger og virksomheter, som den kliniske evnen Behandlingsplan bygger på. Forholdet mellom de to bør avklares; alternativet er å slå dem sammen.<br><strong>Forslag – verdi:</strong> Trygg ansvars- og oppgaveoverføring uten brudd i tjenesten [LA].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Forretningsmessig:</strong> Beskrevet som e-helsekapabilitet (plan, oppgaveadministrasjon og fagfellestøtte), men ansvar på tvers av behandlere er uavklart [LA], [2b]. <strong>Teknisk/semantisk:</strong> Se Behandlingsplan.</td>
+</tr>
+<tr>
+<td>Kvalitet og styring</td>
+<td>Nevnt som en støtte-/plattformevne. Presentasjonen beskriver kvalitetssikring separat, men avklarer ikke om dette er samme eller en bredere evne.<br><strong>Forslag – beskrivelse:</strong> Behandles som en bredere evne: å gi strategisk retning, fastsette krav og standarder og følge opp at økosystemet virker etter hensikten. Kvalitetssikring og Måling og evaluering inngår som deler [2b].<br><strong>Forslag – verdi:</strong> Samordnet utvikling uten dobbeltarbeid og udekkede ansvarsområder, og forutsigbarhet for tjenesten og leverandørene [MB].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Forretningsmessig:</strong> Roller og ansvar er foreslått, ikke besluttet. Graden av nasjonal styring og Helsedirektoratets rolle er åpne veivalg [MB], [2b].</td>
+</tr>
+<tr>
+<td>Plattform</td>
+<td>Inngår i betegnelsen «Orkestrering/plattform» i grunnmurillustrasjonen, uten egen avgrensning eller beskrivelse.<br><strong>Forslag – beskrivelse:</strong> Bør ikke modelleres som kapabilitet. Plattformen er det som realiserer flere av evnene (felles innlogging, samtykke, integrasjon, distribusjon og innbyggerflater), og hører hjemme som ressurs eller i applikasjonslaget.<br><strong>Forslag – verdi:</strong> Leverandører og tjenester kan gjenbruke felles tjenester i stedet for å bygge egne.</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Forretningsmessig:</strong> Helsenorges rolle som informasjonskanal, distribusjonsplattform eller nasjonal inngang er et åpent veivalg [MB]. <strong>Teknisk/semantisk:</strong> Helsenorge er i drift. Dagens verktøykatalog har et annet formål og en annen målgruppe [2b].</td>
+</tr>
+</tbody>
+</table>
+<h2 id="behandling">Behandling</h2>
+<table>
+<thead>
+<tr>
+<th>Kapabilitet</th>
+<th>Beskrivelse i presentasjonen (så langt)</th>
+<th>Modenhet slik den er omtalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Behandling</td>
+<td>Vist som en hovedkategori med selvhjelp, digital behandling og fysisk behandling under seg. Presentasjonen gir ingen egen kapabilitetsbeskrivelse.<br><strong>Forslag – beskrivelse:</strong> Samlebetegnelse for evnen til å gi innbyggeren virksom hjelp på riktig nivå, fra selvhjelp til fysisk behandling, med mulighet for å gå mellom formene uten brudd i forløpet.<br><strong>Forslag – verdi:</strong> Hjelp på lavest effektive nivå, og personellressurser til dem med størst behov [MB].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> Se de tre behandlingsformene. Overgangene mellom dem er det som ifølge målbildet svikter i dag [MB].</td>
+</tr>
+<tr>
+<td>Selvhjelp</td>
+<td>Nevnt som behandlingsform og i forløpsoversikten. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å tilby kvalitetssikrede digitale verktøy og læringsressurser som innbyggeren bruker på egen hånd, uten individuell oppfølging fra helsepersonell [2b].<br><strong>Forslag – verdi:</strong> Tidlig hjelp uavhengig av åpningstid og bosted, likere tilgang, og avlastning av tjenesten [MB].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Markedstilsyn med selvhjelpsapplikasjoner kommer fra 26.03.2027. Uten helsepersonell er kvalitetsinformasjon det viktigste vernet [2b]. <strong>Forretningsmessig:</strong> Hvem som kjøper og finansierer er ikke avklart. Dagens tilgang er preget av tilfeldigheter og delvis egenbetaling [2b]. <strong>Teknisk/semantisk:</strong> Helseverktøy er i bruk på Helsenorge [VK].</td>
+</tr>
+<tr>
+<td>Digital behandling</td>
+<td>Nevnt som behandlingsform. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å gi helsehjelp der digitale kartleggings- og behandlingsverktøy inngår, med vurdering, tildeling og oppfølging fra helsepersonell. Omfatter blant annet veiledet internettbehandling [2b].<br><strong>Forslag – verdi:</strong> Bedre tilgang til virksom behandling, mer fleksibel og tilpasset oppfølging, og bedre utnyttelse av personellets tid [MA].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Juridisk:</strong> Virksomheten som yter helsehjelpen har behandlingsansvaret. Dataansvar og ansvar ved tildeling må avklares [2b]. <strong>Forretningsmessig:</strong> Finansiering av helsepersonellets tid og om verktøyene skal metodevurderes, er uavklart [2b]. <strong>Teknisk/semantisk:</strong> Veiledet internettbehandling for depresjon, sosial angst og panikklidelse er tilgjengelig ved alle sykehus, og kommunalt gjennom Rask psykisk helsehjelp. Tilbud i somatikken er under utvikling [VK].</td>
+</tr>
+<tr>
+<td>Fysisk behandling</td>
+<td>Nevnt som behandlingsform. Ingen nærmere beskrivelse er gitt.<br><strong>Forslag – beskrivelse:</strong> Evne til å gi helsehjelp ved oppmøte hos fastlege, legevakt, kommunale tjenester eller spesialisthelsetjenesten. I denne modellen er det overleveringen fra digital førstelinje som er relevant, ikke behandlingen i seg selv.<br><strong>Forslag – verdi:</strong> Innbyggere som trenger det, kommer til riktig nivå med relevant informasjon tilgjengelig. Menneskelig når det trengs [MB].</td>
+<td>Ikke beskrevet.<br><strong>Forslag:</strong> <strong>Forretningsmessig:</strong> Tjenestene er etablert, men overgangen fra egenmestring til oppfølging hos helsepersonell svikter i dag [MB]. <strong>Teknisk/semantisk:</strong> Digital overlevering fra førstelinjen er ikke etablert. Se Samhandling og Bestilling.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kilder-for-forslagene">Kilder for forslagene</h2>
+<table>
+<thead>
+<tr>
+<th>Kode</th>
+<th>Kilde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>[2b]</td>
+<td><a href="../../business/marked-roller-ansvar-2b/">Aktører, modeller og tiltak for et levende marked</a></td>
+</tr>
+<tr>
+<td>[MA]</td>
+<td><a href="../../interessent/malbilde-analyse/">Målbildeanalyse – TB2026-17 Digital førstelinje</a></td>
+</tr>
+<tr>
+<td>[LA]</td>
+<td><a href="../../business/oversikt-arkitekturlandskap-e-helsetjenester/">Arkitekturlandskap for nasjonale e-helsetjenester</a></td>
+</tr>
+<tr>
+<td>[HP]</td>
+<td><a href="../../business/helsepersonellplan-2040-digitale-kapabiliteter/">Helsepersonellplan 2040: digitale kapabiliteter</a></td>
+</tr>
+<tr>
+<td>[VK]</td>
+<td><a href="../../business/digital-forstelinje-veikart.html">Veikart Digital førstelinje (TB2026-17)</a></td>
+</tr>
+<tr>
+<td>[MB]</td>
+<td><a href="https://github.com/hdir/Digital-Forstelinje/blob/main/background/df/markdown/Målbilde%20for%20et%20sammenhengende%20økosystem%20av%20digitale%20selvhjelps-%20og%20behandlingsverktøy.md">Målbilde for et sammenhengende økosystem av digitale selvhjelps- og behandlingsverktøy</a></td>
+</tr>
+<tr>
+<td>[BA]</td>
+<td><a href="https://github.com/hdir/Digital-Forstelinje/blob/main/background/df/results/behovsanalyse-og-akson-kapabiliteter.md">Behovsanalyse for Digital førstelinje – med Akson-kapabiliteter</a></td>
+</tr>
+<tr>
+<td>[BP]</td>
+<td><a href="https://github.com/hdir/Digital-Forstelinje/blob/main/background/samhandling/output/kapabilitetsmodell-digital-behandlingsplan.md">Kapabilitetsmodell for digitale behandlings- og egenbehandlingsplaner</a></td>
+</tr>
+<tr>
+<td>[TB]</td>
+<td><a href="https://github.com/hdir/Digital-Forstelinje/blob/main/background/annet/analyser/claude-relationships-df.md">TB2026-17 Digital førstelinje – innhold og relaterte oppdrag</a> (tildelingsbrev, supplerende tildelingsbrev og oppdragsdokument til Norsk helsenett)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-datetime" title="November 30, 2026 13:06:29 UTC">November 30, 2026 13:06:29</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.annotate", "content.tooltips", "navigation.indexes", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
