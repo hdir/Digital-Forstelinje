@@ -1,15 +1,19 @@
-# Kapabilitetsmodell bruttoliste
+# Kapabilitetsmodell e-helse
 
 ## Formål og hovedfunn
 
+Kapabilitetsmodellen beskriver evner som skal til for å oppnå målene i [Nasjonal e-helsestrategi](https://www.helsedirektoratet.no/digitalisering-og-e-helse/nasjonal-e-helsestrategi-maloppnaelse-veikart/nasjonal-e-helsestrategi-for-helse-og-omsorgssektoren).  
+
 ### Verdi av kapabilitetsmodell
 
-I arbeidet med digital førstelinje mener vi en overordnet modell over eksisterende og nødvendige kapabiliteter/evner kan gi oss mye verdi når vi skal bygge en digital førstelinje i årene som kommer. Den digitale førstelinjen vil bli resultatet av en stegvis utvikling som foregår i mange ulike prosjekter, oppdrag og initiativer fra myndighetene, helsevirksomhetene og leverandørindustrien. En kapabilitetsmodell vil en en slik virkelighet gi oss og delprosjektene verdi i form av:
+I arbeidet med digital førstelinje mener vi en overordnet modell over eksisterende og nødvendige kapabiliteter/evner kan gi oss mye verdi når vi skal bygge en digital førstelinje, som ivaretar målene i nasjonal e-helsestrategi, i årene som kommer. Den digitale førstelinjen vil bli resultatet av en stegvis utvikling som foregår i mange ulike prosjekter, oppdrag og initiativer fra myndighetene, helsevirksomhetene og leverandørindustrien. En kapabilitetsmodell vil en en slik virkelighet gi oss og delprosjektene verdi i form av:
 
+* Fungere som et bindeledd mellom det overordnede målbildet i strategien og de konkrete tiltakene som utføres i oppdrag og prosjekt, slik at det er enklere å se sammenhengen mellom mål og tiltak.  
 * Et verktøy for å løfte blikket, slik at arbeidet med koordinering ikke mister det overordnede målbilde av syne.  
 * Å vise hvilke tiltak som jobber med de samme problemstillingene, slik at disse kan koordineres og utfylle hverandre og det er mulig å hente ut synergieffekter istedenfor å gjøre dobbeltarbeid.  
 * Å vise gapene mellom målbildet og dagens situasjon, slik at vi sammen kan planlegge treffsikre tiltak.  
 * Vise sammenhenger og avhengigheter mellom evnene, slik at man realiserer evner i riktig rekkefølge.  
+* Vise muligheter som ligger i teknologiske og organisatoriske endringer, slik at man prioriterer tiltak som gir høy gevinst for lav kostnad.  
 
 ### Ramme for kapabilitetene
 
@@ -60,7 +64,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 2. **Forebygging og mestring** — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.
 3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
 4. **Koordinering av sammenhengende pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
-5. **Dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innsyn.
+5. **Dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innbygger.
 6. **Innbyggers medvirkning og dialog med helsetjenesten** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.
 7. **Informasjonsutveksling og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
 8. **Kvalitet, pasientsikkerhet og kunnskapsstyring** — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge.
