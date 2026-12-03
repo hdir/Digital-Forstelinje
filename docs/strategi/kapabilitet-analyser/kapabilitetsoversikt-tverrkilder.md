@@ -56,6 +56,8 @@ De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: bred
 - **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
 - **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
 
+![Kapabilitetsoversikt](kapabilitetsmodell-e-helse.drawio)
+
 ### Oppsummering av kapabiliteter på **nivå 1**
 
 Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor.
