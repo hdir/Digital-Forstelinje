@@ -1,194 +1,321 @@
-<?xml version="1.0" encoding="utf-8"?>
-<mxfile host="app.diagrams.net" version="24.7.17" type="device">
-  <diagram id="capability-map" name="Kapabilitetsoversikt">
-    <mxGraphModel fold="1" pageWidth="1700" dx="1700" tooltips="1" guides="1" connect="1" grid="1" shadow="0" math="0" pageHeight="1290" dy="1290" gridSize="10" pageScale="1" page="1" arrows="1">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" value="Kapabilitetsmodell for digital førstelinje og e-helse" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#263238;" vertex="1">
-          <mxGeometry x="30" y="20" width="1500" height="38" as="geometry" />
-        </mxCell>
-        <mxCell id="legend" parent="1" value="Nivå 1 = kapabilitetsområde  |  Nivå 2 = kapabilitet  |  Grønne linjer = tydelige samspill, ikke et uttømmende relasjonskart" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#455A64;" vertex="1">
-          <mxGeometry x="30" y="62" width="1600" height="28" as="geometry" />
-        </mxCell>
-        <mxCell id="group-01" parent="1" value="01 | Digital tilgang og tilgjengeliggjøring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Digital tilgang og tilgjengeliggjøring — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy.">
-          <mxGeometry x="30" y="110" width="520" height="275" as="geometry" />
-        </mxCell>
-        <mxCell id="group-02" parent="1" value="02 | Forebygging og mestring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Forebygging og mestring — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.">
-          <mxGeometry x="590" y="110" width="520" height="275" as="geometry" />
-        </mxCell>
-        <mxCell id="group-03" parent="1" value="03 | Klinisk vurdering og behandling" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Klinisk vurdering og behandling — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.">
-          <mxGeometry x="1150" y="110" width="520" height="328" as="geometry" />
-        </mxCell>
-        <mxCell id="group-04" parent="1" value="04 | Koordinering av sammenhengende pasientforløp" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Koordinering av sammenhengende pasientforløp — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.">
-          <mxGeometry x="30" y="450" width="520" height="275" as="geometry" />
-        </mxCell>
-        <mxCell id="group-05" parent="1" value="05 | Dokumentasjon og tilgang til helseopplysninger" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Dokumentasjon og tilgang til helseopplysninger — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innbygger.">
-          <mxGeometry x="590" y="450" width="520" height="222" as="geometry" />
-        </mxCell>
-        <mxCell id="group-06" parent="1" value="06 | Innbyggers medvirkning og dialog med helsetjenesten" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Innbyggers medvirkning og dialog med helsetjenesten — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, medvirke og håndtere egne tjenestekontakter.">
-          <mxGeometry x="1150" y="450" width="520" height="222" as="geometry" />
-        </mxCell>
-        <mxCell id="group-07" parent="1" value="07 | Informasjonsutveksling og informasjonsforvaltning" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Informasjonsutveksling og informasjonsforvaltning — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.">
-          <mxGeometry x="30" y="740" width="520" height="222" as="geometry" />
-        </mxCell>
-        <mxCell id="group-08" parent="1" value="08 | Kvalitet, pasientsikkerhet og kunnskapsstyring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Kvalitet, pasientsikkerhet og kunnskapsstyring — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge.">
-          <mxGeometry x="1150" y="740" width="520" height="222" as="geometry" />
-        </mxCell>
-        <mxCell id="group-09" parent="1" value="09 | Personvern, sikkerhet og tillit" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Personvern, sikkerhet og tillit — beskytte opplysninger og tjenester gjennom identitets- og tilgangsstyring, personvernvalg, sporbarhet og sikker drift.">
-          <mxGeometry x="590" y="740" width="520" height="222" as="geometry" />
-        </mxCell>
-        <mxCell id="group-10" parent="1" value="10 | Arbeidsflyt, kapasitet og gjennomføring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Arbeidsflyt, kapasitet og gjennomføring — understøtte helsepersonells arbeidsprosesser og ressurser, og sørge for at digitale tilbud kan innføres og forvaltes.">
-          <mxGeometry x="590" y="990" width="520" height="275" as="geometry" />
-        </mxCell>
-        <mxCell id="group-11" parent="1" value="11 | Innsikt, evaluering og kontinuerlig forbedring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1" tooltip="Innsikt, evaluering og kontinuerlig forbedring — måle bruk, kvalitet, effekt og ressursbruk, analysere resultatene og bruke dem til å forbedre tjenestene.">
-          <mxGeometry x="1150" y="990" width="520" height="222" as="geometry" />
-        </mxCell>
-        <mxCell id="l-tools-treatment" parent="1" source="cap-01-04" target="cap-02-02" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy ↔ Levere veiledet digital behandling — Tilgang til egnede digitale verktøy gjør det mulig å tilby veiledet digital behandling som del av mestring og oppfølging.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-followup-record" parent="1" source="cap-02-04" target="cap-05-01" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Følge opp bruk og behov over tid ↔ Dokumentere forløp og helsetilstand — Endringer i bruk, symptomer og behov kan inngå i den dokumenterte oppfølgingen og bidra til at riktig hjelp kobles inn.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-secure-dialog-care" parent="1" source="cap-06-01" target="cap-03-01" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Kommunisere sikkert med helse- og omsorgstjenesten ↔ Kartlegge og vurdere helsetilstand — Sikker dialog gjør det mulig å innhente relevante opplysninger fra innbyggeren som grunnlag for klinisk vurdering.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-reuse-exchange" parent="1" source="cap-05-03" target="cap-07-01" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Gi innsyn og oversikt over eget forløp ↔ Dele og utveksle informasjon på tvers — Innsyn og samlet forløpsoversikt forutsetter at relevante opplysninger kan gjøres tilgjengelige mellom aktører og løsninger.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-access-exchange" parent="1" source="cap-09-01" target="cap-07-01" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Identifisere brukere og styre tilgang ↔ Dele og utveksle informasjon på tvers — Identitets- og tilgangsstyring bidrar til at helseopplysninger deles med riktige brukere og aktører.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-documentation-plans" parent="1" source="cap-05-01" target="cap-04-01" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Dokumentere forløp og helsetilstand ↔ Utforme og følge felles planer — Felles planer bygger på dokumenterte vurderinger, tiltak og opplysninger om pasientforløpet.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-security-lifecycle" parent="1" source="cap-09-03" target="cap-10-03" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Sikre sporbar og robust drift ↔ Anskaffe, innføre og forvalte digitale tilbud — Sikkerhet, sporbarhet og tilgjengelighet må ivaretas gjennom innføring og forvaltning av digitale tilbud.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-quality-evaluation" parent="1" source="cap-08-03" target="cap-11-01" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Styre klinisk risiko og følge opp avvik ↔ Måle kvalitet, bruk og resultater — Måling av kvalitet og resultater gir grunnlag for å oppdage risiko og følge opp avvik i faktisk bruk.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="l-implementation-evaluation" parent="1" source="cap-10-03" target="cap-11-03" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;" tooltip="Anskaffe, innføre og forvalte digitale tilbud ↔ Evaluere og justere tiltak over tid — Evaluering av tiltak i faktisk bruk gir grunnlag for å forbedre, videreføre, skalere eller avslutte digitale tilbud.">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-01-01" parent="group-01" value="Finne informasjon, tjenester og verktøy" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Finne informasjon, tjenester og verktøy — Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-01-02" parent="group-01" value="Veivise til riktig hjelp" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Veivise til riktig hjelp — Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-01-03" parent="group-01" value="Sikre likeverdig og tilgjengelig tilgang" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Sikre likeverdig og tilgjengelig tilgang — Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-01-04" parent="group-01" value="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy — Gjøre egnede selvhjelpsverktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger.">
-          <mxGeometry x="16" y="217" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-02-01" parent="group-02" value="Formidle helseinformasjon og opplæring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Formidle helseinformasjon og opplæring — Tilby oppdatert helseinformasjon, psykoedukasjon, lærings- og mestringsressurser som styrker helsekompetanse og informerte valg.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-02-02" parent="group-02" value="Levere veiledet digital behandling" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Levere veiledet digital behandling — Tilby internettveiledet behandling og digitale behandlingsforløp med riktig grad av oppfølging fra helsepersonell.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-02-03" parent="group-02" value="Støtte egenregistrering og egenoppfølging" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Støtte egenregistrering og egenoppfølging — La innbygger registrere symptomer, målinger, erfaringer og fremdrift slik at informasjonen kan brukes i egenmestring og, når relevant, i helsehjelp.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-02-04" parent="group-02" value="Følge opp bruk og behov over tid" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Følge opp bruk og behov over tid — Oppdage endring eller manglende fremdrift, gi tilpasset støtte og koble inn helsepersonell når situasjonen tilsier det.">
-          <mxGeometry x="16" y="217" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-03-01" parent="group-03" value="Kartlegge og vurdere helsetilstand" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Kartlegge og vurdere helsetilstand — Samle relevant informasjon fra innbygger, helsepersonell og målinger; vurdere symptomer, behov og kontekst som grunnlag for helsehjelp.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-03-02" parent="group-03" value="Støtte kliniske beslutninger" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Støtte kliniske beslutninger — Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-03-03" parent="group-03" value="Avklare behov og hastegrad" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Avklare behov og hastegrad — Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-03-04" parent="group-03" value="Yte digital helsehjelp" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Yte digital helsehjelp — Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp.">
-          <mxGeometry x="16" y="217" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-03-05" parent="group-03" value="Tilpasse behandling til behov og preferanser" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Tilpasse behandling til behov og preferanser — Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon.">
-          <mxGeometry x="16" y="270" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-04-01" parent="group-04" value="Utforme og følge felles planer" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Utforme og følge felles planer — Opprette, dele og oppdatere planer med mål, tiltak, tidslinje og ansvar på tvers av faggrupper og virksomheter.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-04-02" parent="group-04" value="Koordinere oppgaver og ansvar" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Koordinere oppgaver og ansvar — Gjøre tydelig hvem som har ansvar for neste oppgave, følge status og sikre at ansvar faktisk overtas ved overføring.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-04-03" parent="group-04" value="Håndtere henvisninger og overganger" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Håndtere henvisninger og overganger — Understøtte henvisning, vurdering, tilbakemelding, avslag/alternativt tilbud og oppfølging til mottakende tjeneste har overtatt eller behovet er avklart.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-04-04" parent="group-04" value="Samordne tverrfaglige vurderinger og tiltak" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Samordne tverrfaglige vurderinger og tiltak — Gjennomføre felles vurderinger og samordne tiltak mellom kommunale tjenester, fastlege og spesialisthelsetjeneste, med relevant involvering av pasient og pårørende.">
-          <mxGeometry x="16" y="217" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-05-01" parent="group-05" value="Dokumentere forløp og helsetilstand" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Dokumentere forløp og helsetilstand — Registrere kliniske vurderinger, tiltak, målinger og pasientrapporterte opplysninger strukturert og forståelig, med sporbar historikk.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-05-02" parent="group-05" value="Gjenbruke og sammenstille relevante opplysninger" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Gjenbruke og sammenstille relevante opplysninger — Hente frem oppdatert og relevant informasjon fra journaler, prøvesvar, legemiddelopplysninger, måledata og andre kilder uten unødvendig dobbeltregistrering.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-05-03" parent="group-05" value="Gi innsyn og oversikt over eget forløp" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Gi innsyn og oversikt over eget forløp — Gjøre relevante helseopplysninger, avtaler, henvisningsstatus og forløpsinformasjon forståelig tilgjengelig for innbygger og autoriserte representanter.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-06-01" parent="group-06" value="Kommunisere sikkert med helse- og omsorgstjenesten" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Kommunisere sikkert med helse- og omsorgstjenesten — Støtte digital dialog mellom innbygger, pårørende og helsepersonell før, under og etter konsultasjoner.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-06-02" parent="group-06" value="Administrere avtaler og tjenestekontakt" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Administrere avtaler og tjenestekontakt — Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-06-03" parent="group-06" value="Støtte medvirkning og representasjon" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Støtte medvirkning og representasjon — La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-07-01" parent="group-07" value="Dele og utveksle informasjon på tvers" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Dele og utveksle informasjon på tvers — Gjøre relevante helseopplysninger tilgjengelige mellom aktører og løsninger når de trengs i helsehjelpen. Omfatter datautveksling og integrasjon av digitale verktøy med Helsenorge og journal-/fagsystemer; API-er og andre grensesnitt er måter å realisere evnen på.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-07-02" parent="group-07" value="Standardisere og forvalte helsedata" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Standardisere og forvalte helsedata — Vedlikeholde felles begreper, kodeverk, informasjonsmodeller, metadata og kvalitetsregler slik at data kan forstås og gjenbrukes.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-07-03" parent="group-07" value="Forvalte kataloger og innhold" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Forvalte kataloger og innhold — Publisere, kvalitetssikre, oppdatere og gjenbruke informasjon om tjenester, tilbud, kunnskapsinnhold og digitale verktøy med tydelig eierskap.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-08-01" parent="group-08" value="Vurdere kvalitet og egnethet" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Vurdere kvalitet og egnethet — Vurdere dokumentert effekt, sikkerhet, personvern, brukskvalitet og målgruppeegnethet for digitale verktøy før anbefaling eller bruk.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-08-02" parent="group-08" value="Forvalte klinisk kunnskap og innhold" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Forvalte klinisk kunnskap og innhold — Sikre at råd, veiledning, behandlingsinnhold og beslutningsstøtte bygger på oppdatert og etterprøvbar kunnskap.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-08-03" parent="group-08" value="Styre klinisk risiko og følge opp avvik" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Styre klinisk risiko og følge opp avvik — Definere grenser, eskalering, menneskelig kontroll, varsling og håndtering av uønskede hendelser for råd, triage, KI og digitale behandlingstilbud.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-09-01" parent="group-09" value="Identifisere brukere og styre tilgang" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Identifisere brukere og styre tilgang — Autentisere innbygger, representant og helsepersonell, og gi rolle- og formålsbasert tilgang til opplysninger og funksjoner.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-09-02" parent="group-09" value="Forvalte samtykke, fullmakt og reservasjon" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Forvalte samtykke, fullmakt og reservasjon — Registrere og håndheve innbyggerens valg om representasjon, deling, innsyn og bruk av opplysninger.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-09-03" parent="group-09" value="Sikre sporbar og robust drift" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Sikre sporbar og robust drift — Logge tilgang og handlinger, beskytte informasjon, håndtere sikkerhetshendelser og opprettholde tilgjengelighet og kontinuitet.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-10-01" parent="group-10" value="Understøtte klinisk arbeidsflyt" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Understøtte klinisk arbeidsflyt — Integrere digitale oppgaver i journal- og arbeidsflater, redusere dobbeltregistrering og gjøre relevant støtte tilgjengelig der arbeidet utføres.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-10-02" parent="group-10" value="Planlegge og disponere personell og ressurser" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Planlegge og disponere personell og ressurser — Planlegge kapasitet, kompetanse, bemanning og oppgaver slik at tilgjengelige ressurser brukes der behovet er størst.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-10-03" parent="group-10" value="Anskaffe, innføre og forvalte digitale tilbud" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Anskaffe, innføre og forvalte digitale tilbud — Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-10-04" parent="group-10" value="Utvikle kompetanse og endre praksis" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Utvikle kompetanse og endre praksis — Sikre ledelsesforankring, opplæring, medvirkning og endring av roller og arbeidsprosesser slik at digitale tiltak faktisk tas i bruk.">
-          <mxGeometry x="16" y="217" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-11-01" parent="group-11" value="Måle kvalitet, bruk og resultater" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Måle kvalitet, bruk og resultater — Følge med på tilgang, bruk, pasient- og personellerfaring, kvalitet og relevante kliniske utfall for tjenester og digitale verktøy.">
-          <mxGeometry x="16" y="58" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-11-02" parent="group-11" value="Analysere data for styring og forbedring" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Analysere data for styring og forbedring — Bruke kvalitetssikrede data til å forstå behov, variasjon, ressursbruk, pasientforløp og forbedringsmuligheter, innenfor avklarte formål og tilganger.">
-          <mxGeometry x="16" y="111" width="488" height="46" as="geometry" />
-        </mxCell>
-        <mxCell id="cap-11-03" parent="group-11" value="Evaluere og justere tiltak over tid" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1" tooltip="Evaluere og justere tiltak over tid — Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes.">
-          <mxGeometry x="16" y="164" width="488" height="46" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
+<mxfile host="65bd71144e">
+    <diagram id="capability-map" name="Kapabilitetsoversikt">
+        <mxGraphModel dx="1526" dy="1147" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#263238;" value="Kapabilitetsmodell for digital førstelinje og e-helse" vertex="1">
+                    <mxGeometry height="38" width="910" x="30" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#455A64;" value="Nivå 1 = kapabilitetsområde  |  Nivå 2 = kapabilitet  |  Grønne linjer = tydelige samspill, ikke et uttømmende relasjonskart" vertex="1">
+                    <mxGeometry height="28" width="820" x="30" y="62" as="geometry"/>
+                </mxCell>
+                <object label="01 | Digital tilgang og tilgjengeliggjøring" tooltip="Digital tilgang og tilgjengeliggjøring — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy." id="group-01">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="30" y="110" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Finne informasjon, tjenester og verktøy" tooltip="Finne informasjon, tjenester og verktøy — Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy." id="cap-01-01">
+                    <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Veivise til riktig hjelp" tooltip="Veivise til riktig hjelp — Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre." id="cap-01-02">
+                    <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Sikre likeverdig og tilgjengelig tilgang" tooltip="Sikre likeverdig og tilgjengelig tilgang — Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer." id="cap-01-03">
+                    <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy" tooltip="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy — Gjøre egnede selvhjelpsverktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger." id="cap-01-04">
+                    <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="02 | Forebygging og mestring" tooltip="Forebygging og mestring — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud." id="group-02">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="590" y="110" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Formidle helseinformasjon og opplæring" tooltip="Formidle helseinformasjon og opplæring — Tilby oppdatert helseinformasjon, psykoedukasjon, lærings- og mestringsressurser som styrker helsekompetanse og informerte valg." id="cap-02-01">
+                    <mxCell parent="group-02" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Levere veiledet digital behandling" tooltip="Levere veiledet digital behandling — Tilby internettveiledet behandling og digitale behandlingsforløp med riktig grad av oppfølging fra helsepersonell." id="cap-02-02">
+                    <mxCell parent="group-02" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Egenoppfølging for mestring" tooltip="Egenoppfølging for mestring — Støtte innbyggeren i å følge egen helse, symptomer, målinger og fremdrift over tid og bruke informasjonen i egenmestring. Avgrenset fra pasientrapporterte opplysninger som innhentes til klinisk vurdering og behandling." id="cap-02-03">
+                    <mxCell parent="group-02" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Følge opp bruk og behov over tid" tooltip="Følge opp bruk og behov over tid — Oppdage endring eller manglende fremdrift, gi tilpasset støtte og koble inn helsepersonell når situasjonen tilsier det." id="cap-02-04">
+                    <mxCell parent="group-02" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="03 | Klinisk vurdering og behandling" tooltip="Klinisk vurdering og behandling — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk." id="group-03">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="276" width="520" x="1150" y="110" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Kartlegge og vurdere helsetilstand" tooltip="Kartlegge og vurdere helsetilstand — Samle relevant informasjon fra innbygger, helsepersonell og målinger; vurdere symptomer, behov og kontekst som grunnlag for helsehjelp." id="cap-03-01">
+                    <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Støtte kliniske beslutninger" tooltip="Støtte kliniske beslutninger — Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves." id="cap-03-02">
+                    <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Avklare behov og hastegrad" tooltip="Avklare behov og hastegrad — Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose." id="cap-03-03">
+                    <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Yte digital helsehjelp" tooltip="Yte digital helsehjelp — Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp." id="cap-03-04">
+                    <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Tilpasse behandling til behov og preferanser" tooltip="Tilpasse behandling til behov og preferanser — Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. Bruke pasientrapporterte mål, symptomer, funksjon, PROM-svar og opplevd nytte i vurdering, planlegging, justering og oppfølging av behandlingen, uavhengig av om den er digital eller fysisk." id="cap-03-05">
+                    <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="198" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="04 | Koordinering av sammenhengende pasientforløp" tooltip="Koordinering av sammenhengende pasientforløp — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov." id="group-04">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="30" y="410" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Utforme og følge felles planer" tooltip="Utforme og følge felles planer — Opprette, dele og oppdatere planer med mål, tiltak, tidslinje og ansvar på tvers av faggrupper og virksomheter." id="cap-04-01">
+                    <mxCell parent="group-04" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Koordinere oppgaver og ansvar" tooltip="Koordinere oppgaver og ansvar — Gjøre tydelig hvem som har ansvar for neste oppgave, følge status og sikre at ansvar faktisk overtas ved overføring." id="cap-04-02">
+                    <mxCell parent="group-04" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Håndtere henvisninger og overganger" tooltip="Håndtere henvisninger og overganger — Understøtte henvisning, vurdering, tilbakemelding, avslag/alternativt tilbud og oppfølging til mottakende tjeneste har overtatt eller behovet er avklart." id="cap-04-03">
+                    <mxCell parent="group-04" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Samordne tverrfaglige vurderinger og tiltak" tooltip="Samordne tverrfaglige vurderinger og tiltak — Gjennomføre felles vurderinger og samordne tiltak mellom kommunale tjenester, fastlege og spesialisthelsetjeneste, med relevant involvering av pasient og pårørende." id="cap-04-04">
+                    <mxCell parent="group-04" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="05 | Dokumentasjon og tilgang til helseopplysninger" tooltip="Dokumentasjon og tilgang til helseopplysninger — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innbygger." id="group-05">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="590" y="410" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Dokumentere forløp og helsetilstand" tooltip="Dokumentere forløp og helsetilstand — Registrere kliniske vurderinger, tiltak, målinger og pasientrapporterte opplysninger strukturert og forståelig, med sporbar historikk." id="cap-05-01">
+                    <mxCell parent="group-05" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Gjenbruke og sammenstille relevante opplysninger" tooltip="Gjenbruke og sammenstille relevante opplysninger — Hente frem oppdatert og relevant informasjon fra journaler, prøvesvar, legemiddelopplysninger, måledata og andre kilder uten unødvendig dobbeltregistrering." id="cap-05-02">
+                    <mxCell parent="group-05" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Gi innsyn og oversikt over eget forløp" tooltip="Gi innsyn og oversikt over eget forløp — Gjøre relevante helseopplysninger, avtaler, henvisningsstatus og forløpsinformasjon forståelig tilgjengelig for innbygger og autoriserte representanter." id="cap-05-03">
+                    <mxCell parent="group-05" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="06 | Innbyggers medvirkning og dialog med helsetjenesten" tooltip="Innbyggers medvirkning og dialog med helsetjenesten — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, dele relevante opplysninger, medvirke og håndtere egne tjenestekontakter." id="group-06">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="1150" y="410" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Kommunisere sikkert med helse- og omsorgstjenesten" tooltip="Kommunisere sikkert med helse- og omsorgstjenesten — Støtte digital dialog mellom innbygger, pårørende og helsepersonell før, under og etter konsultasjoner." id="cap-06-01">
+                    <mxCell parent="group-06" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Administrere avtaler og tjenestekontakt" tooltip="Administrere avtaler og tjenestekontakt — Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp." id="cap-06-02">
+                    <mxCell parent="group-06" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Støtte medvirkning og representasjon" tooltip="Støtte medvirkning og representasjon — La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det." id="cap-06-03">
+                    <mxCell parent="group-06" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Innhente pasientrapporterte opplysninger" tooltip="Innhente pasientrapporterte opplysninger — La innbyggeren dele mål, symptomer, funksjon og PROM-svar gjennom både digitale og fysiske arbeidsformer. Opplysningene kan innhentes før, under eller mellom behandlingskontakter og gjøres tilgjengelige for relevant oppfølging." id="cap-06-04">
+                    <mxCell parent="group-06" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="07 | Informasjonsutveksling og informasjonsforvaltning" tooltip="Informasjonsutveksling og informasjonsforvaltning — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører." id="group-07">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="30" y="638" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Dele og utveksle informasjon på tvers" tooltip="Dele og utveksle informasjon på tvers — Gjøre relevante helseopplysninger tilgjengelige mellom aktører og løsninger når de trengs i helsehjelpen. Omfatter datautveksling og integrasjon av digitale verktøy med Helsenorge og journal-/fagsystemer; API-er og andre grensesnitt er måter å realisere evnen på." id="cap-07-01">
+                    <mxCell parent="group-07" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Standardisere og forvalte helsedata" tooltip="Standardisere og forvalte helsedata — Vedlikeholde felles begreper, kodeverk, informasjonsmodeller, metadata og kvalitetsregler slik at data kan forstås og gjenbrukes." id="cap-07-02">
+                    <mxCell parent="group-07" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Forvalte kataloger og innhold" tooltip="Forvalte kataloger og innhold — Publisere, kvalitetssikre, oppdatere og gjenbruke informasjon om tjenester, tilbud, kunnskapsinnhold og digitale verktøy med tydelig eierskap." id="cap-07-03">
+                    <mxCell parent="group-07" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="08 | Kvalitet, pasientsikkerhet og kunnskapsstyring" tooltip="Kvalitet, pasientsikkerhet og kunnskapsstyring — sikre at klinisk innhold, verktøy og arbeidsmåter er kunnskapsbaserte, egnede og trygge." id="group-08">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="1150" y="638" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Vurdere kvalitet og egnethet" tooltip="Vurdere kvalitet og egnethet — Vurdere dokumentert effekt, sikkerhet, personvern, brukskvalitet og målgruppeegnethet for digitale verktøy før anbefaling eller bruk." id="cap-08-01">
+                    <mxCell parent="group-08" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Forvalte klinisk kunnskap og innhold" tooltip="Forvalte klinisk kunnskap og innhold — Sikre at råd, veiledning, behandlingsinnhold og beslutningsstøtte bygger på oppdatert og etterprøvbar kunnskap." id="cap-08-02">
+                    <mxCell parent="group-08" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Styre klinisk risiko og følge opp avvik" tooltip="Styre klinisk risiko og følge opp avvik — Definere grenser, eskalering, menneskelig kontroll, varsling og håndtering av uønskede hendelser for råd, triage, KI og digitale behandlingstilbud." id="cap-08-03">
+                    <mxCell parent="group-08" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="09 | Personvern, sikkerhet og tillit" tooltip="Personvern, sikkerhet og tillit — beskytte opplysninger og tjenester gjennom identitets- og tilgangsstyring, personvernvalg, sporbarhet og sikker drift." id="group-09">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="590" y="638" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Identifisere brukere og styre tilgang" tooltip="Identifisere brukere og styre tilgang — Autentisere innbygger, representant og helsepersonell, og gi rolle- og formålsbasert tilgang til opplysninger og funksjoner." id="cap-09-01">
+                    <mxCell parent="group-09" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Forvalte samtykke, fullmakt og reservasjon" tooltip="Forvalte samtykke, fullmakt og reservasjon — Registrere og håndheve innbyggerens valg om representasjon, deling, innsyn og bruk av opplysninger." id="cap-09-02">
+                    <mxCell parent="group-09" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Sikre sporbar og robust drift" tooltip="Sikre sporbar og robust drift — Logge tilgang og handlinger, beskytte informasjon, håndtere sikkerhetshendelser og opprettholde tilgjengelighet og kontinuitet." id="cap-09-03">
+                    <mxCell parent="group-09" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="10 | Arbeidsflyt, kapasitet og gjennomføring" tooltip="Arbeidsflyt, kapasitet og gjennomføring — understøtte helsepersonells arbeidsprosesser og ressurser, og sørge for at digitale tilbud kan innføres og forvaltes." id="group-10">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="590" y="866" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Understøtte klinisk arbeidsflyt" tooltip="Understøtte klinisk arbeidsflyt — Integrere digitale oppgaver i journal- og arbeidsflater, redusere dobbeltregistrering og gjøre relevant støtte tilgjengelig der arbeidet utføres." id="cap-10-01">
+                    <mxCell parent="group-10" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Planlegge og disponere personell og ressurser" tooltip="Planlegge og disponere personell og ressurser — Planlegge kapasitet, kompetanse, bemanning og oppgaver slik at tilgjengelige ressurser brukes der behovet er størst." id="cap-10-02">
+                    <mxCell parent="group-10" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Anskaffe, innføre og forvalte digitale tilbud" tooltip="Anskaffe, innføre og forvalte digitale tilbud — Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester." id="cap-10-03">
+                    <mxCell parent="group-10" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Utvikle kompetanse og endre praksis" tooltip="Utvikle kompetanse og endre praksis — Sikre ledelsesforankring, opplæring, medvirkning og endring av roller og arbeidsprosesser slik at digitale tiltak faktisk tas i bruk." id="cap-10-04">
+                    <mxCell parent="group-10" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="11 | Innsikt, evaluering og kontinuerlig forbedring" tooltip="Innsikt, evaluering og kontinuerlig forbedring — måle bruk, kvalitet, effekt og ressursbruk, analysere resultatene og bruke dem til å forbedre tjenestene." id="group-11">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
+                        <mxGeometry height="204" width="520" x="1150" y="866" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Måle kvalitet, bruk og resultater" tooltip="Måle kvalitet, bruk og resultater — Følge med på tilgang, bruk, pasient- og personellerfaring, kvalitet og relevante kliniske utfall for tjenester og digitale verktøy." id="cap-11-01">
+                    <mxCell parent="group-11" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Analysere data for styring og forbedring" tooltip="Analysere data for styring og forbedring — Bruke kvalitetssikrede data til å forstå behov, variasjon, ressursbruk, pasientforløp og forbedringsmuligheter, innenfor avklarte formål og tilganger." id="cap-11-02">
+                    <mxCell parent="group-11" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Evaluere og justere tiltak over tid" tooltip="Evaluere og justere tiltak over tid — Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes." id="cap-11-03">
+                    <mxCell parent="group-11" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
+                        <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy ↔ Levere veiledet digital behandling — Tilgang til egnede digitale verktøy gjør det mulig å tilby veiledet digital behandling som del av mestring og oppfølging." id="l-tools-treatment">
+                    <mxCell edge="1" parent="1" source="cap-01-04" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-02-02">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Følge opp bruk og behov over tid ↔ Dokumentere forløp og helsetilstand — Dokumentasjon gjør endringer og oppfølging over tid sporbare når informasjonen har betydning for videre helsehjelp." id="l-followup-record">
+                    <mxCell edge="1" parent="1" source="cap-02-04" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-05-01">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Kommunisere sikkert med helse- og omsorgstjenesten ↔ Kartlegge og vurdere helsetilstand — Sikker dialog gjør det mulig å innhente relevante opplysninger fra innbyggeren som grunnlag for klinisk vurdering." id="l-secure-dialog-care">
+                    <mxCell edge="1" parent="1" source="cap-06-04" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-03-01">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Gi innsyn og oversikt over eget forløp ↔ Dele og utveksle informasjon på tvers — Innsyn og samlet forløpsoversikt forutsetter at relevante opplysninger kan gjøres tilgjengelige mellom aktører og løsninger." id="l-reuse-exchange">
+                    <mxCell edge="1" parent="1" source="cap-05-03" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-07-01">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Identifisere brukere og styre tilgang ↔ Dele og utveksle informasjon på tvers — Identitets- og tilgangsstyring bidrar til at helseopplysninger deles med riktige brukere og aktører." id="l-access-exchange">
+                    <mxCell edge="1" parent="1" source="cap-09-01" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-07-01">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Dokumentere forløp og helsetilstand ↔ Utforme og følge felles planer — Felles planer bygger på dokumenterte vurderinger, tiltak og opplysninger om pasientforløpet." id="l-documentation-plans">
+                    <mxCell edge="1" parent="1" source="cap-05-01" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-04-01">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Sikre sporbar og robust drift ↔ Anskaffe, innføre og forvalte digitale tilbud — Sikkerhet, sporbarhet og tilgjengelighet må ivaretas gjennom innføring og forvaltning av digitale tilbud." id="l-security-lifecycle">
+                    <mxCell edge="1" parent="1" source="cap-09-03" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-10-03">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Styre klinisk risiko og følge opp avvik ↔ Måle kvalitet, bruk og resultater — Måling av kvalitet og resultater gir grunnlag for å oppdage risiko og følge opp avvik i faktisk bruk." id="l-quality-evaluation">
+                    <mxCell edge="1" parent="1" source="cap-08-03" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-11-01">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Anskaffe, innføre og forvalte digitale tilbud ↔ Evaluere og justere tiltak over tid — Evaluering av tiltak i faktisk bruk gir grunnlag for å forbedre, videreføre, skalere eller avslutte digitale tilbud." id="l-implementation-evaluation">
+                    <mxCell edge="1" parent="1" source="cap-10-03" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-11-03">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Innhente pasientrapporterte opplysninger ↔ Tilpasse behandling til behov og preferanser — Pasientrapporterte mål, symptomer, funksjon og PROM-svar gir grunnlag for å vurdere og tilpasse behandlingen sammen med innbyggeren, uavhengig av behandlingsform." id="l-reported-outcomes-treatment">
+                    <mxCell edge="1" parent="1" source="cap-06-04" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-03-05">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+            </root>
+        </mxGraphModel>
+    </diagram>
 </mxfile>
