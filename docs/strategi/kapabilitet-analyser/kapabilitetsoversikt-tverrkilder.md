@@ -31,9 +31,7 @@ Kildekodene i tabellene viser til dokumenter og relevante deler i [kildelisten](
 
 ## Kapabilitetsmodell
 
-### Oversikt over nivå 1-kapabiliteter
-
-#### Logikk bak inndelingen
+### Logikk bak inndelingen
 
 De 11 områdene er **ikke kopiert fra én kilde som en ferdig modell**. De er valgt ved å sammenstille:
 
@@ -52,7 +50,7 @@ De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: bred
 - **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
 - **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
 
-#### Liste over nivå 1-kapabiliteter
+### Oppsummering av kapabiliteter på **nivå 1**
 
 Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor.
 
@@ -68,17 +66,18 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 10. **Arbeidsflyt, kapasitet og gjennomføring** — understøtte helsepersonells arbeidsprosesser og ressurser, og sørge for at digitale tilbud kan innføres og forvaltes.
 11. **Innsikt, evaluering og kontinuerlig forbedring** — måle bruk, kvalitet, effekt og ressursbruk, analysere resultatene og bruke dem til å forbedre tjenestene.
 
-### Nivå 1: Digital tilgang og tilgjengeliggjøring
+### Nivå 1 kapabiliteter
+
+#### Digital tilgang og tilgjengeliggjøring
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
 | Finne informasjon, tjenester og verktøy | Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy. | Kildebeskrevet: [A], [B], [F], [G], [J], [K]. Realisering er fragmentert og ikke dokumentert som én samlet katalog og inngang. |
-| Avklare behov og hastegrad | Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
 | Veivise til riktig hjelp | Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre. | Kildebeskrevet: [B], [C], [D], [F], [I], [K]. **Syntetisert gap:** Kildene beskriver flere innganger og tiltak, men ikke en gjennomgående evne som holder sammen navigasjon, valg og trygg overlevering. |
 | Sikre likeverdig og tilgjengelig tilgang | Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [K]. Behovet er tydelig; helhetlig realisering på tvers av tilbud er ikke dokumentert. |
 | Tilgjengeliggjøre selvhjelps og behandlingsvertkøy | Gjøre egnede selvhjelpsverktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [J], [K], [L]. Kildene beskriver varierende kvalitet, bruk og tilgang. |
 
-### Nivå 1: Forebygging og mestring
+#### Forebygging og mestring
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -87,16 +86,17 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Støtte egenregistrering og egenoppfølging | La innbygger registrere symptomer, målinger, erfaringer og fremdrift slik at informasjonen kan brukes i egenmestring og, når relevant, i helsehjelp. | Kildebeskrevet: [B], [E], [F], [G], [I], [J], [K]. **Realisering ikke dokumentert:** trygg og nyttig kobling fra verktøy til klinisk oppfølging varierer. |
 | Følge opp bruk og behov over tid | Oppdage endring eller manglende fremdrift, gi tilpasset støtte og koble inn helsepersonell når situasjonen tilsier det. | Kildebeskrevet: [B], [E], [F], [I]. **Syntetisert gap:** Kildene etterspør oppfølging, men beskriver ikke én samlet evne med ansvar, terskler og lukket oppfølgingssløyfe på tvers av tilbud. |
 
-### Nivå 1: Klinisk vurdering og behandling
+#### Klinisk vurdering og behandling
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
 | Kartlegge og vurdere helsetilstand | Samle relevant informasjon fra innbygger, helsepersonell og målinger; vurdere symptomer, behov og kontekst som grunnlag for helsehjelp. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. E-helsemodellen skiller datainnhenting fra vurdering og diagnostisering. |
 | Støtte kliniske beslutninger | Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. KI-støtte forutsetter kvalitet, risikostyring og menneskelig kontroll. |
+| Avklare behov og hastegrad | Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
 | Yte digital helsehjelp | Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
 | Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
-### Nivå 1: Sammenhengende forløp og samhandling
+#### Sammenhengende forløp og samhandling
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -105,7 +105,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Håndtere henvisninger og overganger | Understøtte henvisning, vurdering, tilbakemelding, avslag/alternativt tilbud og oppfølging til mottakende tjeneste har overtatt eller behovet er avklart. | Kildebeskrevet: [D], [E], [F], [K]. **Syntetisert gap:** Lukket sløyfe fra henvisning til bekreftet oppstart eller alternativ hjelp er ikke dokumentert som en helhetlig nasjonal evne. |
 | Samarbeide tverrfaglig og på tvers av nivåer | Dele nødvendig informasjon og gjennomføre felles vurdering mellom kommunale tjenester, fastlege og spesialisthelsetjeneste, med relevant involvering av pasient og pårørende. | Kildebeskrevet: [B], [D], [E], [F], [G], [H], [I], [K]. For ungdomstjenesten beskrives også behov for tverrsektorielt samarbeid, men oppdragets avgrensning gir ikke grunnlag for å anta at slik samhandling er etablert. |
 
-### Nivå 1: Klinisk dokumentasjon og tilgang til helseopplysninger
+#### Klinisk dokumentasjon og tilgang til helseopplysninger
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -113,7 +113,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Gjenbruke og sammenstille relevante opplysninger | Hente frem oppdatert og relevant informasjon fra journaler, prøvesvar, legemiddelopplysninger, måledata og andre kilder uten unødvendig dobbeltregistrering. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. Fragmentert tilgang og manuell innhenting omtales som vedvarende utfordringer. |
 | Gi innsyn og oversikt over eget forløp | Gjøre relevante helseopplysninger, avtaler, henvisningsstatus og forløpsinformasjon forståelig tilgjengelig for innbygger og autoriserte representanter. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. Tilgang, timing og eventuell forsinkelse må følge rettigheter og forsvarlighetsvurderinger. |
 
-### Nivå 1: Dialog, medvirkning og innbyggertjenester
+#### Dialog, medvirkning og innbyggertjenester
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -121,7 +121,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Administrere avtaler og tjenestekontakt | Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp. | Kildebeskrevet: [C], [E], [F], [G], [J], [K]. |
 | Støtte medvirkning og representasjon | La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det. | Kildebeskrevet: [A], [E], [F], [G], [H], [J], [K]. **Realisering ikke dokumentert:** Kildene beskriver fortsatt begrensninger og behov for bedre fullmakts- og reservasjonsfunksjoner. |
 
-### Nivå 1: Samhandling, interoperabilitet og informasjonsforvaltning
+#### Samhandling, interoperabilitet og informasjonsforvaltning
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -129,7 +129,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Standardisere og forvalte helsedata | Vedlikeholde felles begreper, kodeverk, informasjonsmodeller, metadata og kvalitetsregler slik at data kan forstås og gjenbrukes. | Kildebeskrevet: [E], [F], [G], [H], [I], [J], [K]. Manglende standardisering og semantikk omtales som gap i flere kilder. |
 | Forvalte kataloger og innhold | Publisere, kvalitetssikre, oppdatere og gjenbruke informasjon om tjenester, tilbud, kunnskapsinnhold og digitale verktøy med tydelig eierskap. | Kildebeskrevet: [A], [B], [E], [F], [G], [I], [J], [K], [L]. Forslag om forvaltningsmodell og kvalitetssikring finnes, men kildene viser også uavklarte roller og semantikk. |
 
-### Nivå 1: Kvalitet, pasientsikkerhet og kunnskapsstyring
+#### Kvalitet, pasientsikkerhet og kunnskapsstyring
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -137,7 +137,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Forvalte klinisk kunnskap og innhold | Sikre at råd, veiledning, behandlingsinnhold og beslutningsstøtte bygger på oppdatert og etterprøvbar kunnskap. | Kildebeskrevet: [A], [B], [E], [F], [G], [H], [I], [J], [L]. |
 | Styre klinisk risiko og følge opp avvik | Definere grenser, eskalering, menneskelig kontroll, varsling og håndtering av uønskede hendelser for råd, triage, KI og digitale behandlingstilbud. | Kildebeskrevet: [B], [E], [F], [G], [I], [L]. **Syntetisert gap:** Kildene peker på nødvendige sikkerhetstiltak, men ikke én samlet løpende styring fra før-innføring til overvåking og korrigering. |
 
-### Nivå 1: Personvern, sikkerhet og tillit
+#### Personvern, sikkerhet og tillit
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -145,7 +145,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Forvalte samtykke, fullmakt og reservasjon | Registrere og håndheve innbyggerens valg om representasjon, deling, innsyn og bruk av opplysninger. | Kildebeskrevet: [E], [F], [G], [J], [K]. NOU-en peker på begrensninger i dagens løsninger og behov for bedre nasjonal støtte. |
 | Sikre sporbar og robust drift | Logge tilgang og handlinger, beskytte informasjon, håndtere sikkerhetshendelser og opprettholde tilgjengelighet og kontinuitet. | Kildebeskrevet: [E], [F], [G], [J], [K]. Sikkerhet og robusthet er forutsetninger for tillit, ikke bare tekniske egenskaper ved en enkelt løsning. |
 
-### Nivå 1: Arbeidsflyt, kapasitet og gjennomføring
+#### Arbeidsflyt, kapasitet og gjennomføring
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
@@ -154,7 +154,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Anskaffe, innføre og forvalte digitale tilbud | Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [J], [K], [L]. **Syntetisert gap:** Kildene beskriver elementer og veivalg, men ikke en samlet livsløpskapabilitet med tydelig ansvar og finansiering. |
 | Utvikle kompetanse og endre praksis | Sikre ledelsesforankring, opplæring, medvirkning og endring av roller og arbeidsprosesser slik at digitale tiltak faktisk tas i bruk. | Kildebeskrevet: [A], [B], [D], [F], [G], [H], [I], [J], [K]. |
 
-### Nivå 1: Innsikt, evaluering og kontinuerlig forbedring
+#### Innsikt, evaluering og kontinuerlig forbedring
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
