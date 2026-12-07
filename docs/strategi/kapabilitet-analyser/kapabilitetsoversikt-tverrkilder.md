@@ -4,14 +4,14 @@
 
 Kapabilitetsmodellen beskriver evner som skal til for å oppnå målene i [Nasjonal e-helsestrategi](https://www.helsedirektoratet.no/digitalisering-og-e-helse/nasjonal-e-helsestrategi-maloppnaelse-veikart/nasjonal-e-helsestrategi-for-helse-og-omsorgssektoren).  
 
-### Verdi av kapabilitetsmodell
+### Verdi av en kapabilitetsmodell
 
-I arbeidet med digital førstelinje mener vi en overordnet modell over eksisterende og nødvendige kapabiliteter/evner kan gi oss mye verdi når vi skal bygge en digital førstelinje, som ivaretar målene i nasjonal e-helsestrategi, i årene som kommer. Den digitale førstelinjen vil bli resultatet av en stegvis utvikling som foregår i mange ulike prosjekter, oppdrag og initiativer fra myndighetene, helsevirksomhetene og leverandørindustrien. En kapabilitetsmodell vil en en slik virkelighet gi oss og delprosjektene verdi i form av:
+I arbeidet med digital førstelinje mener vi en overordnet modell over eksisterende og nødvendige kapabiliteter/evner kan gi oss mye verdi når det skal iverksettes tiltak for å nå målene i nasjonal e-helsestrategi i årene som kommer. Den digitale førstelinjen vil bli resultatet av en stegvis utvikling som foregår i mange ulike prosjekter, oppdrag og initiativer som involverer hele helsesektoren inkludert myndighetene, helsevirksomhetene og leverandørindustrien. En kapabilitetsmodell vil i en en slik virkelighet digital førstelinje og delprosjektene verdi i form av:
 
 * Fungere som et bindeledd mellom det overordnede målbildet i strategien og de konkrete tiltakene som utføres i oppdrag og prosjekt, slik at det er enklere å se sammenhengen mellom mål og tiltak.  
 * Et verktøy for å løfte blikket, slik at arbeidet med koordinering ikke mister det overordnede målbilde av syne.  
 * Å vise hvilke tiltak som jobber med de samme problemstillingene, slik at disse kan koordineres og utfylle hverandre og det er mulig å hente ut synergieffekter istedenfor å gjøre dobbeltarbeid.  
-* Å vise gapene mellom målbildet og dagens situasjon, slik at vi sammen kan planlegge treffsikre tiltak.  
+* Å vise gapene mellom målbildet og dagens situasjon, slik at sektoren kan planlegge målrettede tiltak sammen.  
 * Vise sammenhenger og avhengigheter mellom evnene, slik at man realiserer evner i riktig rekkefølge.  
 * Vise muligheter som ligger i teknologiske og organisatoriske endringer, slik at man prioriterer tiltak som gir høy gevinst for lav kostnad.  
 
@@ -19,9 +19,18 @@ I arbeidet med digital førstelinje mener vi en overordnet modell over eksistere
 
 Kildene peker samlet mot en helse- og omsorgstjeneste der innbyggeren skal finne og få riktig hjelp tidligere, kunne mestre mer selv og følge egen og næres helse, samtidig som helsepersonell får bedre beslutningsgrunnlag, mer sammenhengende arbeidsflyt og mindre unødvendig administrasjon. Dette forutsetter at digitale tilbud inngår i ordinære pasientforløp og samspiller med helsepersonell, virksomheter og felles nasjonale tjenester.
 
-Modellen nedenfor er en syntese av **kapabiliteter som samlet må til for å møte mål og behov i kildene**. Den er ikke en opplisting av bare evner kildene allerede kaller «kapabiliteter». Den etablerte e-helsemodellen gir et viktig funksjonelt fundament, mens de øvrige kildene tilfører konkrete innbyggerbehov, mål for digitale tjenester og organisatoriske forutsetninger. Der helheten eller en nødvendig evne ikke er beskrevet som en sammenhengende kapasitet, er dette markert som et **utledet gap**.
+Modellen nedenfor er en syntese av **kapabiliteter som samlet må til for å møte mål og behov i kildene**. Den er ikke en opplisting av bare evner kildene allerede kaller «kapabiliteter». Den etablerte e-helsemodellen gir et viktig funksjonelt fundament, mens de øvrige kildene tilfører konkrete innbyggerbehov, mål for digitale tjenester og organisatoriske forutsetninger. Der helheten eller en nødvendig evne ikke er beskrevet som en sammenhengende evne, er dette markert som et **utledet gap**.
 
-Modellen stopper ved nivå 1 og 2, i tråd med oppdraget. Nivå 2-navn er formulert som evner, ikke som produkter eller tekniske komponenter.
+Modellen viser de overodnede kapabilitetene og mer konkrete evner som nærmer seg faktiske tjenester og prosesser er ikke beskrevet men kan i det videre arbeidet beskrives for spesielt utvalgte/prioriterte områder.
+
+### Kapabiliteter og avgrensning
+
+* Kapabiliteter beskriver **hva virksomheten må kunne gjøre**, ikke hvilken applikasjon eller organisasjonsenhet som gjør det. Helsenorge, nettlege, KI, katalog og verktøykasse er mulige tjenester eller realiseringer av flere kapabiliteter.
+* «Kvalitetssikring» er delt i vurdering av verktøy, forvaltning av klinisk kunnskap og løpende risikostyring. De har ulike formål og bør ikke slås sammen til én uavgrenset evne.
+* «Veivisning» er skilt fra klinisk diagnostikk og fra koordinering av et påbegynt pasientforløp. Disse evnene har ulike ansvar, risiko og arbeidsflyt.
+* «Tjenestekatalog» og «verktøykatalog» kan gjenbruke katalogfunksjoner, men har ulike objekter, eiere og vurderingskriterier. De bør derfor ikke uten videre modelleres som én faglig kapabilitet.
+* Personvern og sikkerhet er synlige kapabilitetsområder her, men er også tverrgående krav til alle øvrige kapabiliteter.
+* Denne modellen beskriver målbildet og nødvendig evne. Den er ikke en modenhetsmåling, implementeringsplan eller beslutning om ansvarsplassering.
 
 ## Hvordan lese modellen
 
@@ -39,22 +48,40 @@ Kildekodene i tabellene viser til dokumenter og relevante deler i [kildelisten](
 
 De 11 områdene er **ikke kopiert fra én kilde som en ferdig modell**. De er valgt ved å sammenstille:
 
-- e-helsekapabilitetene som et funksjonelt utgangspunkt for klinisk dokumentasjon, planlegging, innbyggertjenester, data og personvern [E];
-- målene for innbyggerinvolvering, enklere arbeidshverdag, helsedata, samhandling og gjennomføringskraft [G], utdypet i veikartene [J], [K];
-- de konkrete behovene for digital førstelinje, forebygging, mestring, digitale verktøy og behandling [A], [B], [C], [D], [L];
-- krav til sammenhengende tjenester, pasientsikkerhet, produktivitet, organisering og innføring [F], [H], [I].
+* e-helsekapabilitetene som et funksjonelt utgangspunkt for klinisk dokumentasjon, planlegging, innbyggertjenester, data og personvern [E];
+* målene for innbyggerinvolvering, enklere arbeidshverdag, helsedata, samhandling og gjennomføringskraft [G], utdypet i veikartene [J], [K];
+* de konkrete behovene for digital førstelinje, forebygging, mestring, digitale verktøy og behandling [A], [B], [C], [D], [L];
+* krav til sammenhengende tjenester, pasientsikkerhet, produktivitet, organisering og innføring [F], [H], [I].
 
-Inndelingen følger en praktisk verdikjede: **finne hjelp → forebygge og mestre → vurdere og behandle → koordinere forløpet → dokumentere → utveksle og gjenbruke informasjon → sikre kvalitet og tillit → gjennomføre og lære**. Et eget hovedområde for sikkerhet synliggjør at personvern og informasjonssikkerhet må forvaltes aktivt, selv om de også gjelder på tvers av alle de andre områdene.
+Kapabilitetene kan ses i sammenheng med to verdikjeder:
+
+#### Sammenhengende forløp for innbygger og helsepersonell
+
+**Forstå behov og symptomer → Veiledning til rett tjeneste → Behandling → Oppfølging og tilpassing → Avslutte behandling**
+
+![Verdikjede innbygger](kapabilitetsmodell-e-helse.drawio)
+
+Verdikjeden følger digital førstelinjes forenklede forløp. Kapabilitetene utdyper hva innbyggeren og helsepersonellet trenger i de ulike stegene, for eksempel behovsavklaring, veivisning, behandling, oppfølging og egenmestring. Ikke alle følger alle stegene: Noen får tilstrekkelig hjelp gjennom informasjon og selvhjelp, noen går tilbake til et tidligere steg, og andre har behov for langvarig oppfølging.
+
+#### Styring og forvaltning av tjenester
+
+**Forstå behov → prioritere og anskaffe → utvikle og innføre → drifte og forvalte → evaluere og forbedre**
+
+![Verdikjede forvaltning](kapabilitetsmodell-e-helse.drawio)
+
+Denne verdikjeden beskriver virksomhetenes arbeid med å etablere og videreutvikle tilbudene som understøtter innbyggerens forløp. Den omfatter blant annet kompetanse, finansiering, leverandøroppfølging, kvalitetssikring og risikostyring. Læring og forbedring skjer løpende, ikke bare til slutt.
+
+Dokumentasjon, informasjonsdeling, kvalitet og sikkerhet er ikke egne steg i innbyggerens forløp. De er kapabiliteter som brukes ved behov gjennom hele forløpet. Et eget hovedområde for sikkerhet synliggjør at personvern og informasjonssikkerhet må forvaltes aktivt, selv om de også gjelder på tvers av alle de andre områdene.
 
 De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: brede nok til å samle relaterte evner, men adskilte nok til å synliggjøre ulike verdier og ansvar. Det er en analytisk modell, ikke en påstand om at områdene er helt uavhengige eller den eneste mulige inndelingen. Grensene er særlig viktige her:
 
-- **Digital tilgang og dialog:** tilgang/navigasjon gjelder å finne og nå riktig tilbud; dialog og medvirkning gjelder samhandling og oppgaver når innbyggeren er i kontakt med tjenesten.
-- **Mestring og klinisk behandling:** mestring omfatter forebygging og egeninnsats; klinisk behandling omfatter vurdering og helsehjelp med faglig ansvar.
-- **Dokumentasjon og tilgang:** gjelder å registrere, vedlikeholde og finne kliniske opplysninger for helsehjelp og innsyn.
-- **Informasjonsutveksling og informasjonsforvaltning:** gjelder å standardisere, forvalte og utveksle informasjon slik at den kan forstås og gjenbrukes på tvers av aktører og systemer.
-- **Koordinering av sammenhengende pasientforløp:** gjelder å samordne planer, oppgaver, ansvar og overganger. Informasjonsdeling er her en forutsetning for koordinering, ikke hovedformålet.
-- **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
-- **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
+* **Digital tilgang og dialog:** tilgang/navigasjon gjelder å finne og nå riktig tilbud; dialog og medvirkning gjelder samhandling og oppgaver når innbyggeren er i kontakt med tjenesten.
+* **Mestring og klinisk behandling:** mestring omfatter forebygging og egeninnsats; klinisk behandling omfatter vurdering og helsehjelp med faglig ansvar.
+* **Dokumentasjon og tilgang:** gjelder å registrere, vedlikeholde og finne kliniske opplysninger for helsehjelp og innsyn.
+* **Informasjonsutveksling og informasjonsforvaltning:** gjelder å standardisere, forvalte og utveksle informasjon slik at den kan forstås og gjenbrukes på tvers av aktører og systemer.
+* **Koordinering av sammenhengende pasientforløp:** gjelder å samordne planer, oppgaver, ansvar og overganger. Informasjonsdeling er her en forutsetning for koordinering, ikke hovedformålet.
+* **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
+* **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
 
 ![Kapabilitetsoversikt](kapabilitetsmodell-e-helse.drawio)
 
@@ -195,15 +222,6 @@ Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kilde
 | Strukturert informasjon og datadeling | [A], [E], [F], [G], [H], [I], [J], [K] | Kapabiliteter for dokumentasjon, standardisering, integrasjon, innsyn og sekundærbruk av data. |
 | Kvalitet, sikkerhet og personvern | [A], [B], [E], [F], [G], [H], [I], [J], [K], [L] | Kvalitetsvurdering, klinisk risikostyring, tilgangskontroll, samtykke, sporbarhet og robust drift må være innebygd i tjenestene. |
 | Gjennomføring og bærekraft | [A], [B], [D], [F], [G], [H], [I], [J], [K], [L] | Ledelse, finansiering, kompetanse, anskaffelser, innføring og evaluering er nødvendige virksomhetsevner, ikke bare tekniske forutsetninger. |
-
-## Modellering og avgrensning
-
-- Kapabiliteter beskriver **hva virksomheten må kunne gjøre**, ikke hvilken applikasjon eller organisasjonsenhet som gjør det. Helsenorge, nettlege, KI, katalog og verktøykasse er mulige tjenester eller realiseringer av flere kapabiliteter.
-- «Kvalitetssikring» er delt i vurdering av verktøy, forvaltning av klinisk kunnskap og løpende risikostyring. De har ulike formål og bør ikke slås sammen til én uavgrenset evne.
-- «Veivisning» er skilt fra klinisk diagnostikk og fra koordinering av et påbegynt pasientforløp. Disse evnene har ulike ansvar, risiko og arbeidsflyt.
-- «Tjenestekatalog» og «verktøykatalog» kan gjenbruke katalogfunksjoner, men har ulike objekter, eiere og vurderingskriterier. De bør derfor ikke uten videre modelleres som én faglig kapabilitet.
-- Personvern og sikkerhet er synlige kapabilitetsområder her, men er også tverrgående krav til alle øvrige kapabiliteter.
-- Denne modellen beskriver målbildet og nødvendig evne. Den er ikke en modenhetsmåling, implementeringsplan eller beslutning om ansvarsplassering.
 
 ## Kilder
 
