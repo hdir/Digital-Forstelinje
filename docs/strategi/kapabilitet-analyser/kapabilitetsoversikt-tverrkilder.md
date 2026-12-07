@@ -89,7 +89,7 @@ De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: bred
 
 Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor.
 
-1. **Digital tilgang og tilgjengeliggjøring** — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy.
+1. **Tilgang og tilgjengeliggjøring** — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy.
 2. **Forebygging og mestring** — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.
 3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
 4. **Koordinering av sammenhengende pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
@@ -103,7 +103,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 
 ### Nivå 1 kapabiliteter
 
-#### Digital tilgang og tilgjengeliggjøring
+#### Tilgang og tilgjengeliggjøring
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
