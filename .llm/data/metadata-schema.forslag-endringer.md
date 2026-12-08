@@ -1,67 +1,54 @@
-# Viktigste endringer i forslaget til nytt metadataskjema
+# Forslag til Dublin Core-basert metadataskjema
 
-## Note to self
+Dette notatet beskriver [metadata-schema.forslag.json](metadata-schema.forslag.json), både for brukere av [Digital førstelinjes eksisterende skjema](metadata-schema.json) og for brukere av [architecture-collectors skjema](https://github.com/xivind/architecture-collector/blob/main/konfigurasjon/metadata-schema.json).
 
-Legge metadataprofilen for Digital førstelinje tettere opp til dublin core modellen.
+Forslaget er en lokal applikasjonsprofil: det bruker navn og betydninger fra [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) der de passer, men beholder lokale krav, kodeverdier og utvidelser. Det er ikke JSON-LD eller RDF; navnene alene gir ikke en maskinlesbar RDF-mapping.
 
-## Om dette notater
+## Fra Digital førstelinje
 
-Dette notatet beskriver [metadata-schema.forslag.json](metadata-schema.forslag.json), sett fra de to skjemaene det kan erstatte:
+De fleste feltene og reglene er beholdt, men flere feltnavn er endret til DCMI-termer. Eksisterende metadata må derfor migreres; gamle feltnavn avvises av skjemaet.
 
-- skjemaet i architecture-collector (`konfigurasjon/metadata-schema.json` med `konfigurasjon/vocabularies.yaml`)
-- dagens skjema i Digital førstelinje, [metadata-schema.json](metadata-schema.json)
-
-Forslaget er dagens Digital førstelinje-skjema med én utvidelse: en valgfri modul `hdir` med feltene `kj-domain` og `eif-dimension`. Feltkoblingene fra architecture-collector nedenfor er en anbefalt overgang. De er ikke kodet inn i skjemaet.
-
-## Hvis du kommer fra architecture-collector
-
-Overgangen er stor. Du bytter feltnavn, går fra ID-er til objekter for aktører, og får flere påkrevde felt.
-
-### Feltene dine i det nye skjemaet
-
-| architecture-collector | Nytt skjema | Hva som endres |
+| Eksisterende felt | Forslag | DCMI-term og merknad |
 | --- | --- | --- |
-| `title` | `title` | Uendret. |
-| `description` | `summary` | Nytt navn. Feltet er valgfritt, ikke påkrevd. |
-| `type` | `document_type` | Nytt navn. Verdiene er 13 engelske koder i en lukket liste i skjemaet, ikke begreper fra `ressurstype`. Flere begreper slås sammen, se under. |
-| `domain` | `hdir.kj-domain` | Nytt navn, flyttet inn i `hdir`-modulen, og valgfritt i stedet for påkrevd. Verdiene er de samme ID-ene. |
-| `dimension` | `hdir.eif-dimension` | Nytt navn og flyttet inn i `hdir`-modulen. Verdiene er de samme: `juridisk`, `organisatorisk`, `semantisk`, `teknisk`. |
-| `subject` | `topics` | Frie tekststrenger. Du kan fortsatt skrive `standard/ihe-xds`, men skjemaet sjekker verken fasett eller ID. |
-| `wasAttributedTo` | `publisher`, `creator` | Utgiver og opphav er to felt. `creator` er påkrevd. Aktører er objekter med `name` og `agent_type`, ikke ID-er. Aktør-ID-en kan stå i `identifier`. |
-| `issued` | `publication_date` | Nytt navn, samme betydning. |
-| `hadPrimarySource` | `source.url` | Må være en `http`- eller `https`-URL. Fritekst om opphav må stå i `source.source_name` eller `notes`. |
-| `generatedAtTime` | `source.retrieved_date` | Ingen felt på toppnivå. For hentede kilder brukes `source.retrieved_date` eller `original_document.retrieved_date`. For filer du har laget selv er nærmeste felt `provenance[].occurred`. |
-| `wasDerivedFrom` | `related_documents`, `provenance[].entity` | Ingen direkte motpart. `related_documents` inneholder ID-er, ikke lenker. En kilde kan også registreres som `entity` med `role: source`. |
-| `wasRevisionOf` | `related_documents`, `provenance[].entity` | Ingen direkte motpart. Kan registreres som `entity` med `role: revision`. |
-| `invalidatedAtTime` | `status: superseded` | Bare status, ingen dato. |
+| `id` | `identifier` | `dcterms:identifier`; samme stabile lokale ID. |
+| `alternative_title` | `alternative` | `dcterms:alternative`. |
+| `document_type` | `type` | `dcterms:type`; de lokale dokumenttypekodene er beholdt, ikke DCMI Type Vocabulary. |
+| `summary` | `abstract` | `dcterms:abstract`; kort, nøytral oppsummering. |
+| `topics` | `subject` | `dcterms:subject`; fortsatt frie eller kontrollerte emneord. |
+| `publication_date` | `issued` | `dcterms:issued`; første publiserings- eller utstedelsesdato slik den eksisterende modellen definerer det. |
+| `modified_date` | `modified` | `dcterms:modified`; siste faglige eller redaksjonelle endring. |
+| `access_level` | `accessRights` | `dcterms:accessRights`; samme lokale verdier og regel mot `web_published`. |
+| `related_documents` | `relation` | `dcterms:relation`; fortsatt en liste med ID-er uten angitt relasjonstype. |
 
-### Nye påkrevde felt
+`title`, `creator`, `contributor`, `publisher` og `language` beholder navn og typer. `creator` er fortsatt en påkrevd liste med agentobjekter; `publisher` er fortsatt ett valgfritt agentobjekt. `source` er fortsatt et lokalt, strukturert objekt: `source.url` eller `source.source_identifier` kan identifisere en `dcterms:source`, men hele objektet er ikke i seg selv en direkte RDF-representasjon av termen.
 
-Disse finnes ikke i architecture-collector og må fylles ut for hver fil:
+Feltene `information_categories`, `web_published`, `original_document`, `normative_level`, `status`, `version`, `metadata_confidence` og `notes` er lokale utvidelser. `provenance` er fortsatt den lokale FHIR-inspirerte aktivitetsmodellen, ikke `dcterms:provenance`. Agent- og proveniensstrukturene, kodeverdiene og de øvrige begrensningene er uendret.
 
-- `id`: stabil lokal identifikator
-- `information_categories`: minst én verdi fra en lukket liste
-- `creator`: minst én aktør
-- `language`
-- `access_level` og `web_published`
-- `normative_level`
-- `status`
-- `metadata_confidence`
+## Fra architecture-collector
 
-### Andre forskjeller
+Flere feltnavn er nå like, men verdier, påkrevdhet og detaljer i betydningen er fortsatt forskjellige. Tabellen er en overgangsveiledning, ikke en implementert konvertering.
 
-- **Dokumenttyper slås sammen.** `nasjonal-veileder`, `nasjonal-faglig-retningslinje` og `nasjonale-faglige-råd` blir alle `guidance`. Forskjellen mellom anbefalt og obligatorisk standard uttrykkes i `normative_level` (`recommended_standard`, `mandatory_standard`), ikke i typen. Lov og forskrift har ingen egen dokumenttype; bindende regelverk markeres med `normative_level: legal_or_regulatory`.
-- **Ingen deling i `kilde` og `egen`.** Det er ett skjema. Modellen er laget for kildedokumenter i Markdown, så egne notater, rapporter og visualiseringer er ikke et uttalt bruksområde.
-- **Vokabularene ligger i skjemaet.** De fleste lovlige verdier er lukkede lister i JSON-skjemaet, ikke begreper i `vocabularies.yaml`. Unntaket er `kj-domain`, der skjemaet bare sjekker ID-formatet. At ID-en finnes i begrepssystemet `domene`, må fortsatt sjekkes mot `vocabularies.yaml`.
-- **Ukjente felt avvises.** De gamle feltnavnene, for eksempel `domain` og `wasAttributedTo`, gir valideringsfeil.
+| architecture-collector | Forslag | Overgang |
+| --- | --- | --- |
+| `title` | `title` | Samme felt. |
+| `description` | `abstract` | Begge beskriver innholdet, men collector krever også relevans og norsk tekst. Vurder innholdet; `abstract` er valgfritt og er en kort, nøytral oppsummering. |
+| `type` | `type` | Samme navn, men ulike lukkede vokabularer. Begrepene må mappes med vurdering; en entydig mapping for alle verdier er ikke gitt. |
+| `domain` | `hdir.kj-domain` | Valgfri liste med samme form for begreps-ID-er. Medlemskap i collectores `domene` må sjekkes separat. |
+| `dimension` | `hdir.eif-dimension` | Valgfri liste; de fire EIF-verdiene er de samme. Tom liste må utelates. |
+| `subject` | `subject` | Samme navn, men forslaget tillater frie strenger og sjekker ikke fasett eller ID mot collectores vokabular. |
+| `wasAttributedTo` | `publisher`, eventuelt `creator` | Collector bruker vanligvis utgiver; ikke anta at utgiver også er forfatter. Agentobjekter krever `name` og `agent_type`; ID kan bevares i `identifier`. `creator` er påkrevd og må vurderes separat. |
+| `issued` | `issued` | Begge gjelder utstedelse, men collector angir datoen for den aktuelle versjonen, mens forslaget beholder første publiseringsdato. Kontroller kilden før overføring. |
+| `hadPrimarySource` | `source` | En URL kan lagres i `source.url`. Fritekst om opphav kan bevares i `notes`; ingen direkte feltmapping er garantert. |
+| `generatedAtTime` | Ingen direkte motpart | `source.retrieved_date` eller `original_document.retrieved_date` kan brukes når det faktisk er en hentedato. En kjent aktivitet kan dokumenteres i `provenance` med identifisert agent; ikke anta at en dato alene oppfyller kravene. |
+| `wasDerivedFrom` | `relation`, eventuelt `provenance` | `relation` bevarer en relasjon, men ikke dens type. Proveniens krever en kjent aktivitet og agent; en referanse alene er ikke nok. |
+| `wasRevisionOf` | `relation`, eventuelt `provenance` | `relation` bevarer ikke at relasjonen gjelder revisjon. En proveniensentitet med `role: revision` krever en kjent aktivitet og agent. |
+| `invalidatedAtTime` | Ingen direkte motpart | Datoen kan bevares i `notes`; `status: superseded` angir status, ikke dato. |
 
-## Hvis du kommer fra Digital førstelinje
+Forslaget krever dessuten `identifier`, `information_categories`, `creator`, `language`, `accessRights`, `web_published`, `normative_level`, `status` og `metadata_confidence`. Disse kan ikke generelt utledes fra collector-feltene. Skjemaet har heller ingen separate profiler for `kilde` og `egen`; det er avgrenset til kildedokumenter i Markdown.
 
-Overgangen er liten. Eksisterende metadata er gyldige uten endringer.
+De lokale dokumenttypene er grovere enn collectores vokabular. For eksempel kan nasjonale veiledere og faglige retningslinjer ofte klassifiseres som `guidance`, men opprinnelig type går da tapt med mindre den bevares, for eksempel i `notes`. Normerende status uttrykkes separat i `normative_level` og må vurderes ut fra kilden.
 
-### Det som er nytt
-
-Et valgfritt felt `hdir` på toppnivå, for Helsedirektoratets egne kategoriseringer:
+## Valgfri Hdir-modul
 
 ```yaml
 hdir:
@@ -69,25 +56,34 @@ hdir:
   eif-dimension: [teknisk, semantisk]
 ```
 
-| Felt | Type | Beskrivelse |
-| --- | --- | --- |
-| `hdir.kj-domain` | string[] | Hvilken tjeneste i kjernejournal dokumentet gjelder, for eksempel `pasientens-journaldokumenter`, `kritisk-informasjon` eller `generelt`. Verdiene er begreps-ID-er fra architecture-collector. |
-| `hdir.eif-dimension` | enum[] | Hvilke lag i European Interoperability Framework dokumentet behandler: `juridisk`, `organisatorisk`, `semantisk`, `teknisk`. |
+`hdir` kan utelates. Når den finnes, kreves minst ett av feltene, og hver liste må ha minst én unik verdi. `kj-domain` gjelder kjernejournal-tjenester; skjemaet sjekker bare ID-formatet, ikke at ID-en finnes i [collectores vokabular](https://github.com/xivind/architecture-collector/blob/main/konfigurasjon/vocabularies.yaml). `eif-dimension` bruker de lukkede verdiene `juridisk`, `organisatorisk`, `semantisk` og `teknisk`. Andre felt i modulen avvises.
 
-### Regler for modulen
+## Eksempel på metadata etter migrering
 
-- Modulen kan utelates helt.
-- Er den med, må den ha minst ett av de to feltene, og hvert felt må ha minst én verdi.
-- Andre felt i modulen avvises.
-- `kj-domain` sjekkes bare mot ID-formatet: små bokstaver og tall med bindestrek mellom. Skrivefeil i en ellers velformet ID fanges ikke av skjemaet.
+```yaml
+identifier: DF-0001
+title: "Eksempel på dokumenttittel"
+alternative: "Kort tittel"
+type: guidance
+information_categories: [recommendation, technical_or_architectural]
+abstract: "Kort, nøytral beskrivelse av innholdet."
+subject: [samhandling]
+creator:
+  - name: "Helsedirektoratet"
+    agent_type: public_body
+issued: "2019-06-15"
+modified: "2023-06-15"
+language: nb
+accessRights: web_published
+web_published: true
+normative_level: advisory
+status: current
+metadata_confidence: high
+hdir:
+  kj-domain: [pasientens-journaldokumenter]
+  eif-dimension: [teknisk]
+```
 
-### Det som er uendret
+## Validering og innføring
 
-- Alle eksisterende felt, påkrevde felt, lukkede lister og valideringsregler.
-- `Agent`, `Source`, `OriginalDocument` og `Provenance`.
-
-### Verdt å merke seg
-
-- Feltnavnene i modulen bruker bindestrek (`kj-domain`), mens resten av skjemaet bruker understrek (`document_type`).
-- `kj-domain` gjelder bare dokumenter som handler om kjernejournal. For andre dokumenter utelates feltet. `eif-dimension` kan brukes alene.
-- [metadata-schema.md](metadata-schema.md) beskriver fortsatt bare dagens skjema og må oppdateres hvis forslaget tas i bruk.
+Forslaget endrer ikke produksjonsskjemaet eller [metadata-schema.md](metadata-schema.md). Før innføring må metadata, dokumentasjon og avhengige verktøy migreres. Datoformat krever en validator med formatkontroll aktivert. Regler som datorekkefølge, unik ID, eksisterende filstier og referanser til proveniensentiteter krever separat validering, slik som i dagens modell.
