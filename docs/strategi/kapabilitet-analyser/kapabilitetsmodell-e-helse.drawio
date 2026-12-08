@@ -442,7 +442,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="Jy1oZcAX_NEIpLjoPMme" name="verdikjede-innbygger-finne">
-        <mxGraphModel dx="2200" dy="1147" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="794" dy="536" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-0"/>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-1" parent="XRjPU09xyftnQzxrwhFN-0"/>
@@ -508,6 +508,9 @@
                         <mxGeometry height="65" width="160" x="820" y="460" as="geometry"/>
                     </mxCell>
                 </object>
+                <mxCell id="9kOKEeuNiq_EOBisfXJG-5" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-18" style="edgeStyle=none;html=1;" target="cPjOmi-7Xe_jqciVZhKQ-19" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
                 <object label="Følge opp bruk og behov over tid" tooltip="Oppdage endring eller manglende fremdrift, gi tilpasset støtte og koble inn helsepersonell når situasjonen tilsier det." id="cPjOmi-7Xe_jqciVZhKQ-18">
                     <mxCell parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="65" width="160" x="1100" y="570" as="geometry"/>
@@ -605,8 +608,8 @@
                         <mxPoint x="1010" y="680.5" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="WvPESsknSDP7_ne9TxKc-6" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-19" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-16" value="">
-                    <mxGeometry relative="1" width="160" x="0.1812" as="geometry">
+                <mxCell id="WvPESsknSDP7_ne9TxKc-6" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-19" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-16" value="">
+                    <mxGeometry relative="1" width="160" x="0.0755" as="geometry">
                         <mxPoint x="991" y="698.5" as="sourcePoint"/>
                         <mxPoint x="990" y="590.5" as="targetPoint"/>
                     </mxGeometry>
@@ -620,11 +623,11 @@
                         <mxPoint x="841" y="726" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="WvPESsknSDP7_ne9TxKc-8" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-20" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-19" value="">
-                    <mxGeometry relative="1" width="160" x="-0.1068" as="geometry">
+                <mxCell id="WvPESsknSDP7_ne9TxKc-8" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-20" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-19" value="">
+                    <mxGeometry relative="1" width="160" x="-0.1621" as="geometry">
                         <Array as="points">
                             <mxPoint x="1070" y="706.5"/>
-                            <mxPoint x="1070" y="508.79999999999995"/>
+                            <mxPoint x="1070" y="492.5"/>
                         </Array>
                         <mxPoint x="1030" y="905.5" as="sourcePoint"/>
                         <mxPoint x="1030" y="690.5" as="targetPoint"/>
@@ -632,7 +635,7 @@
                 </mxCell>
                 <mxCell id="qhoXsP9BOaZ3uh-CQTQv-0" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" style="endArrow=none;dashed=1;html=1;" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
-                        <mxPoint x="260.5" y="130" as="sourcePoint"/>
+                        <mxPoint x="30" y="130" as="sourcePoint"/>
                         <mxPoint x="1540.5" y="130" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
@@ -688,6 +691,15 @@
                         <mxGeometry height="62" width="160" x="260.5" y="343" as="geometry"/>
                     </mxCell>
                 </object>
+                <mxCell id="9kOKEeuNiq_EOBisfXJG-4" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-14" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-18" value="">
+                    <mxGeometry relative="1" width="160" x="-0.0769" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1290" y="602.5"/>
+                        </Array>
+                        <mxPoint x="1330" y="540" as="sourcePoint"/>
+                        <mxPoint x="1300" y="842" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
