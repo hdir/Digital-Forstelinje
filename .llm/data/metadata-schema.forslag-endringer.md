@@ -87,3 +87,38 @@ hdir:
 ## Validering og innføring
 
 Forslaget endrer ikke produksjonsskjemaet eller [metadata-schema.md](metadata-schema.md). Før innføring må metadata, dokumentasjon og avhengige verktøy migreres. Datoformat krever en validator med formatkontroll aktivert. Regler som datorekkefølge, unik ID, eksisterende filstier og referanser til proveniensentiteter krever separat validering, slik som i dagens modell.
+
+## Sammenligning av JSON Schema-feltene
+
+Tabellen sammenligner [metadata-schema.json](metadata-schema.json) med [metadata-schema.forslag.json](metadata-schema.forslag.json). «Direkte mapping» betyr at verdien og strukturen kan videreføres uendret; der feltnavnet er endret, må JSON-nøkkelen likevel endres. Begge skjemaene avviser ukjente felter, så gamle feltnavn kan ikke stå igjen i instansen etter migrering.
+
+| Originalt felt (`metadata-schema.json`) | Forslagsfelt (`metadata-schema.forslag.json`) | Forskjell | Direkte mapping av instansdata? |
+| --- | --- | --- | --- |
+| `id` | `identifier` | Nytt feltnavn; begge er påkrevde, ikke-tomme strenger. | Ja, verdien kan beholdes; bytt nøkkel. |
+| `title` | `title` | Ingen relevant strukturell forskjell. | Ja. |
+| `alternative_title` | `alternative` | Nytt feltnavn; valgfri streng. | Ja, verdien kan beholdes; bytt nøkkel. |
+| `document_type` | `type` | Nytt feltnavn; samme lokale enumverdier. | Ja, verdien kan beholdes; bytt nøkkel. |
+| `information_categories` | `information_categories` | Ingen relevant forskjell i type, krav eller enumverdier. | Ja. |
+| `summary` | `abstract` | Nytt feltnavn; valgfri streng. | Ja, verdien kan beholdes; bytt nøkkel. |
+| `topics` | `subject` | Nytt feltnavn; begge er lister med ikke-tomme strenger. | Ja, verdiene kan beholdes; bytt nøkkel. |
+| `creator` | `creator` | Ingen relevant strukturell forskjell. | Ja. |
+| `contributor` | `contributor` | Ingen relevant strukturell forskjell. | Ja. |
+| `publisher` | `publisher` | Ingen relevant strukturell forskjell. | Ja. |
+| `publication_date` | `issued` | Nytt feltnavn; begge er datoer. | Ja, datoen kan beholdes; bytt nøkkel. |
+| `modified_date` | `modified` | Nytt feltnavn; begge er datoer. | Ja, datoen kan beholdes; bytt nøkkel. |
+| `language` | `language` | Ingen relevant forskjell i enumverdier eller krav. | Ja. |
+| `access_level` | `accessRights` | Nytt feltnavn; samme lokale enumverdier. | Ja, verdien kan beholdes; bytt nøkkel. |
+| `web_published` | `web_published` | Ingen relevant strukturell forskjell. | Ja. |
+| `source` | `source` | Samme objektstruktur; forslaget presiserer beskrivelsen. | Ja. |
+| `original_document` | `original_document` | Ingen relevant forskjell i struktur eller validering. | Ja. |
+| `provenance` | `provenance` | Samme struktur; beskrivelsen er presisert som lokal FHIR-inspirert modell. | Ja. |
+| `normative_level` | `normative_level` | Ingen relevant forskjell i enumverdier eller krav. | Ja. |
+| `status` | `status` | Ingen relevant forskjell i enumverdier eller krav. | Ja. |
+| `version` | `version` | Ingen relevant strukturell forskjell. | Ja. |
+| `related_documents` | `relation` | Nytt feltnavn; begge er lister med ikke-tomme ID-strenger. | Ja for ID-verdiene; bytt nøkkel. Relasjonstype har ikke eget felt i noen av skjemaene. |
+| `metadata_confidence` | `metadata_confidence` | Ingen relevant forskjell i enumverdier eller krav. | Ja. |
+| `notes` | `notes` | Ingen relevant strukturell forskjell. | Ja. |
+| Ingen | `hdir` | Ny, valgfri modul med `kj-domain` og `eif-dimension`; må inneholde minst ett felt når modulen brukes. | Nei. Det finnes ingen tilsvarende datafelt i originalskjemaet. |
+| Ingen | `$defs.ConceptId` | Ny valideringsdefinisjon for ID-er i `hdir.kj-domain`. | Nei. Dette er en ny begrensning for nye `hdir`-data. |
+
+Agent-, kilde-, originaldokument- og proveniensdefinisjonene er ellers videreført. På rotnivå er kravene de samme bortsett fra de omdøpte feltene (`id`, `document_type` og `access_level`); instanser må derfor migreres før de valideres mot forslaget. Forslagets `allOf`-regel for `web_published` og `notes` har samme virkning som originalens regel, men peker på det nye feltnavnet `accessRights`. Skjematittel, skjemabeskrivelse og enkelte feltbeskrivelser er også endret, uten at det i seg selv endrer valideringen av instanser.
