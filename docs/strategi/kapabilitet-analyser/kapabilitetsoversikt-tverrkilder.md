@@ -224,6 +224,31 @@ Kapabiliteten koblet til andre kapabiliteter og hvor den gir verdi i verdikjeden
 
 ![verdikjede-innbygger-finne](kapabilitetsmodell-e-helse.drawio)
 
+#### Sammenheng med andre kapabiliteter
+
+Pilretningen betyr «understøtter», ikke en teknisk dataflyt.
+
+| Retning | Kapabilitet | Hvordan | Vist i modellen |
+|---|---|---|---|
+| → Finne | **Tilgjengeliggjøre tjenester og verktøy** | Gjør tilbud og verktøy tilgjengelige slik at de kan finnes og tas i bruk. | Direkte |
+| → Finne | **Forvalte kataloger og innhold** | Gir oppdatert og søkbar informasjon om tilbud, tjenester og verktøy. | Indirekte, via tilgjengeliggjøring |
+| → Finne | **Vurdere kvalitet og egnethet** | Gir grunnlag for at brukeren finner egnede og kvalitetsvurderte verktøy. | Indirekte, via tilgjengeliggjøring |
+| Finne → | **Veivise til riktig hjelp** | Gir oversikt over mulige tilbud som veivisningen kan koble til innbyggerens behov. | Direkte |
+| Finne → | **Tilpasse behandling til behov og preferanser** | Synliggjør aktuelle behandlingsformer og verktøy som kan vurderes sammen med innbyggeren. | Direkte |
+| Finne → | **Koordinere oppgaver og ansvar** | Gjør det lettere å finne relevante tjenester og aktører som kan inngå i koordineringen. | Direkte |
+| Finne → | **Håndtere henvisninger og overganger** | Bidrar til å finne aktuelle mottakende tjenester eller alternative tilbud. | Direkte |
+| Finne → | **Følge opp bruk og behov over tid** | Gjør det mulig å finne støtte og tilbud når behovet endrer seg. | Direkte |
+
+#### Hvordan kapabiliteten understøtter verdikjeden
+
+| Steg | Bidrag fra «Finne informasjon, tjenester og verktøy» | Vist i modellen |
+|---|---|---|
+| **Forstå behov og symptomer** | Hjelper innbyggeren å finne forståelig informasjon om symptomer og mulige behov. | Ikke direkte |
+| **Veiledning til rett tjeneste** | Gir oversikt over relevante tilbud som grunnlag for veivisning. | Direkte |
+| **Behandling** | Hjelper innbygger og helsepersonell å finne informasjon og verktøy som er relevante for behandlingen. | Direkte |
+| **Oppfølging og tilpassing** | Gjør det lettere å finne støtte, verktøy og alternative tilbud når behovet endrer seg. | Direkte |
+| **Avslutte behandling** | Hjelper innbyggeren å finne informasjon, egenmestringstilbud og videre støtte etter behandling. | Ikke direkte |
+
 ## Tverrgående kildebilde
 
 | Kildetema | Kilder som omtaler det | Samlet betydning for modellen |
