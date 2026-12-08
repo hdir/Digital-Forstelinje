@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="capability-map" name="Kapabilitetsoversikt">
-        <mxGraphModel dx="1666" dy="1276" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+        <mxGraphModel dx="2221" dy="1147" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -10,7 +10,7 @@
                 <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#455A64;" value="Nivå 1 = kapabilitetsområde  |  Nivå 2 = kapabilitet  |  Grønne linjer = tydelige samspill, ikke et uttømmende relasjonskart" vertex="1">
                     <mxGeometry height="28" width="820" x="30" y="62" as="geometry"/>
                 </mxCell>
-                <object label="01 | Digital tilgang og tilgjengeliggjøring" tooltip="Digital tilgang og tilgjengeliggjøring — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy." id="group-01">
+                <object label="01 | Tilgang og tilgjengeliggjøring" tooltip="Tilgang og tilgjengeliggjøring — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy." id="group-01">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=grouping;archiType=square;rounded=0;dashed=1;fillColor=#F8FAFC;strokeColor=#AAB7B8;strokeWidth=1.2;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#334155;verticalAlign=top;spacingTop=10;spacingLeft=12;" vertex="1">
                         <mxGeometry height="204" width="520" x="30" y="110" as="geometry"/>
                     </mxCell>
@@ -25,12 +25,12 @@
                         <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Sikre likeverdig og tilgjengelig tilgang" tooltip="Sikre likeverdig og tilgjengelig tilgang — Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer." id="cap-01-03">
+                <object label="Sikre likeverdig tilgang til tjenester og informasjon" tooltip="Sikre likeverdig tilgang til tjenester og informasjon — Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer." id="cap-01-03">
                     <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
                         <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy" tooltip="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy — Gjøre egnede selvhjelpsverktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger." id="cap-01-04">
+                <object label="Tilgjengeliggjøre tjenester og verktøy" tooltip="Tilgjengeliggjøre tjenester og verktøy — Gjøre egnede tjenester og verktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger." id="cap-01-04">
                     <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
                         <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
                     </mxCell>
@@ -80,7 +80,7 @@
                         <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Yte digital helsehjelp" tooltip="Yte digital helsehjelp — Gjennomføre egnede konsultasjoner og oppfølging via video, tekst eller andre digitale kanaler, integrert med øvrig helsehjelp." id="cap-03-04">
+                <object label="Yte helsehjelp" tooltip="Yte helsehjelp — Gjennomføre egnet behandling, konsultasjoner og oppfølging. Helsehjelpen kan gjennomføres via video, tekst eller andre digitale kanaler og integreres med fysisk helsehjelp og behandling." id="cap-03-04">
                     <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
                         <mxGeometry height="62" width="242" x="264" y="128" as="geometry"/>
                     </mxCell>
@@ -265,7 +265,7 @@
                         <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="" tooltip="Tilgjengeliggjøre selvhjelps- og behandlingsverktøy ↔ Levere veiledet digital behandling — Tilgang til egnede digitale verktøy gjør det mulig å tilby veiledet digital behandling som del av mestring og oppfølging." id="l-tools-treatment">
+                <object label="" tooltip="Tilgjengeliggjøre tjenester og verktøy ↔ Levere veiledet digital behandling — Tilgang til egnede digitale verktøy gjør det mulig å tilby veiledet digital behandling som del av mestring og oppfølging." id="l-tools-treatment">
                     <mxCell edge="1" parent="1" source="cap-01-04" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#668E72;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="cap-02-02">
                         <mxGeometry relative="1" as="geometry"/>
                     </mxCell>
@@ -319,30 +319,24 @@
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-innbygger" name="Verdikjede innbygger">
-        <mxGraphModel dx="1380" dy="1057" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
+        <mxGraphModel dx="1552" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#333333;" value="Sammenhengende forløp for innbygger og helsepersonell" vertex="1">
-                    <mxGeometry height="40" width="1250" x="40" y="25" as="geometry"/>
+                <mxCell id="stage-1" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Forstå behov og&amp;nbsp;&lt;div&gt;symptomer&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="86" width="160" x="40" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#333333;" value="Forslag · Verdikjedesteg og eksempler på understøttende kapabiliteter" vertex="1">
-                    <mxGeometry height="30" width="1250" x="40" y="70" as="geometry"/>
-                </mxCell>
-                <mxCell id="stage-1" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Forstå behov og symptomer" vertex="1">
-                    <mxGeometry height="86" width="235" x="40" y="140" as="geometry"/>
-                </mxCell>
-                <mxCell id="stage-2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Veiledning til rett tjeneste" vertex="1">
-                    <mxGeometry height="86" width="235" x="320" y="140" as="geometry"/>
+                <mxCell id="stage-2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Veiledning til&amp;nbsp;&lt;div&gt;rett tjeneste&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="86" width="160" x="280" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="stage-3" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Behandling" vertex="1">
-                    <mxGeometry height="86" width="235" x="600" y="140" as="geometry"/>
+                    <mxGeometry height="86" width="160" x="520" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="stage-4" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Oppfølging og tilpassing" vertex="1">
-                    <mxGeometry height="86" width="235" x="880" y="140" as="geometry"/>
+                <mxCell id="stage-4" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Oppfølging og&amp;nbsp;&lt;div&gt;tilpassing&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="86" width="160" x="760" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="stage-5" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Avslutte behandling" vertex="1">
-                    <mxGeometry height="86" width="235" x="1160" y="140" as="geometry"/>
+                <mxCell id="stage-5" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Avslutte&amp;nbsp;&lt;div&gt;behandling&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="86" width="160" x="1000" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="flow-1" edge="1" parent="1" source="stage-1" style="edgeStyle=none;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;" target="stage-2">
                     <mxGeometry relative="1" as="geometry"/>
@@ -359,41 +353,44 @@
                 <mxCell id="xnb6Aa19Ci1jsgh4mTh1-1" edge="1" parent="1" source="stage-5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="stage-1">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
-                            <mxPoint x="1277.5" y="270"/>
-                            <mxPoint x="157.5" y="270"/>
+                            <mxPoint x="1080" y="220"/>
+                            <mxPoint x="120" y="220"/>
                         </Array>
-                        <mxPoint x="1160" y="430" as="sourcePoint"/>
-                        <mxPoint x="1205" y="430" as="targetPoint"/>
+                        <mxPoint x="1160" y="390" as="sourcePoint"/>
+                        <mxPoint x="1205" y="390" as="targetPoint"/>
                     </mxGeometry>
+                </mxCell>
+                <mxCell id="oAi-ipBaAk0oLirV7JjI-1" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#CCCCFF;shape=mxgraph.archimate3.role;" value="&lt;font face=&quot;arial&quot; style=&quot;font-size: 14px;&quot;&gt;Innbygger&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="160" x="40" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="oAi-ipBaAk0oLirV7JjI-2" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#CCCCFF;shape=mxgraph.archimate3.role;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Helsepersonell&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="70" width="160" x="280" y="280" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-forvaltning" name="Verdikjede forvaltning">
-        <mxGraphModel dx="1678" dy="925" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
+        <mxGraphModel dx="1552" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#333333;" value="Styring og forvaltning av tjenester" vertex="1">
                     <mxGeometry height="40" width="1250" x="40" y="25" as="geometry"/>
                 </mxCell>
-                <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#333333;" value="Forslag · Virksomhetenes arbeid understøtter innbyggerens og helsepersonellets forløp" vertex="1">
-                    <mxGeometry height="30" width="1250" x="40" y="70" as="geometry"/>
-                </mxCell>
                 <mxCell id="stage-1" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Forstå behov" vertex="1">
-                    <mxGeometry height="86" width="235" x="40" y="140" as="geometry"/>
+                    <mxGeometry height="86" width="235" x="40" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="stage-2" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Prioritere og anskaffe" vertex="1">
-                    <mxGeometry height="86" width="235" x="320" y="140" as="geometry"/>
+                    <mxGeometry height="86" width="235" x="320" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="stage-3" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Utvikle og innføre" vertex="1">
-                    <mxGeometry height="86" width="235" x="600" y="140" as="geometry"/>
+                    <mxGeometry height="86" width="235" x="600" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="stage-4" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Drifte og forvalte" vertex="1">
-                    <mxGeometry height="86" width="235" x="880" y="140" as="geometry"/>
+                    <mxGeometry height="86" width="235" x="880" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="stage-5" parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;strokeColor=#8A7146;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" value="Evaluere og forbedre" vertex="1">
-                    <mxGeometry height="86" width="235" x="1160" y="140" as="geometry"/>
+                    <mxGeometry height="86" width="235" x="1160" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="flow-1" edge="1" parent="1" source="stage-1" style="edgeStyle=none;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;" target="stage-2">
                     <mxGeometry relative="1" as="geometry"/>
@@ -410,18 +407,18 @@
                 <mxCell id="QEpKpJHZeH3dDieEhaOY-1" edge="1" parent="1" source="stage-5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="stage-1">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
-                            <mxPoint x="1277.5" y="260"/>
-                            <mxPoint x="157.5" y="260"/>
+                            <mxPoint x="1277.5" y="220"/>
+                            <mxPoint x="157.5" y="220"/>
                         </Array>
-                        <mxPoint x="1090" y="510" as="sourcePoint"/>
-                        <mxPoint x="1135" y="510" as="targetPoint"/>
+                        <mxPoint x="1090" y="470" as="sourcePoint"/>
+                        <mxPoint x="1135" y="470" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="Jy1oZcAX_NEIpLjoPMme" name="verdikjede-innbygger-eksempler">
-        <mxGraphModel dx="2396" dy="1321" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1400" dy="723" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-0"/>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-1" parent="XRjPU09xyftnQzxrwhFN-0"/>
@@ -473,7 +470,7 @@
                 <mxCell id="cPjOmi-7Xe_jqciVZhKQ-15" parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;strokeColor=#A88A55;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" value="Veivise til riktig hjelp" vertex="1">
                     <mxGeometry height="65" width="235" x="410" y="475" as="geometry"/>
                 </mxCell>
-                <mxCell id="cPjOmi-7Xe_jqciVZhKQ-16" parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;strokeColor=#A88A55;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" value="Yte digital helsehjelp" vertex="1">
+                <mxCell id="cPjOmi-7Xe_jqciVZhKQ-16" parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;strokeColor=#A88A55;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" value="Yte helsehjelp" vertex="1">
                     <mxGeometry height="65" width="235" x="690" y="400" as="geometry"/>
                 </mxCell>
                 <mxCell id="cPjOmi-7Xe_jqciVZhKQ-17" parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;strokeColor=#A88A55;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" value="Støtte kliniske beslutninger" vertex="1">
@@ -495,7 +492,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="3_TVSLH0wI7r9KE9Mmbq" name="verdikjede-eksempel-forvaltning">
-        <mxGraphModel dx="1678" dy="925" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1400" dy="723" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-0"/>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-1" parent="qRaU_x3uJQpMFXnAplar-0"/>
