@@ -128,7 +128,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Kartlegge og vurdere helsetilstand | Samle relevant informasjon fra innbygger, helsepersonell og målinger; vurdere symptomer, behov og kontekst som grunnlag for helsehjelp. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. E-helsemodellen skiller datainnhenting fra vurdering og diagnostisering. |
 | Støtte kliniske beslutninger | Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. KI-støtte forutsetter kvalitet, risikostyring og menneskelig kontroll. |
 | Avklare behov og hastegrad | Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
-| Yte helsehjelp | Gjennomføre egnedt behandling, konsultasjoner og oppfølging. Helsehjelpen kan gjennomføres via video, tekst eller andre digitale kanaler og integreres med fysisk helsehjelp og behandling | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
+| Yte helsehjelp | Gjennomføre egnet behandling, konsultasjoner og oppfølging. Helsehjelpen kan gjennomføres via video, tekst eller andre digitale kanaler og integreres med fysisk helsehjelp og behandling. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
 | Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. Bruke pasientrapporterte mål, symptomer, funksjon, PROM-svar og opplevd nytte i vurdering, planlegging, justering og oppfølging av behandlingen, uavhengig av om den er digital eller fysisk. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
 #### Koordinering av sammenhengende pasientforløp
@@ -211,6 +211,18 @@ Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kilde
 | **Etablere felles styring av innhold og katalogdata** | Riktig og oppdatert informasjon om tjenestetilbud og verktøy må kunne publiseres og gjenbrukes på tvers av kanaler. | TB2024-46 anbefaler en forvaltningsmodell; veikartene omtaler innhold, katalog, API-er og kvalitet [A], [J], [K]. | Tydelig dataeier, felles beskrivelser/metadata, oppdateringsansvar, kvalitetskontroll og samspill mellom tjeneste- og verktøykataloger. |
 | **Lukke måle- og læringssløyfen** | Uten måling av faktisk bruk, effekt, sikkerhet og ressursbruk er det vanskelig å prioritere, forbedre eller avvikle tiltak. | Kildene omtaler indikatorer, evaluering, registerdata og effektmåling [B], [D], [E], [F], [G], [H], [I], [J], [L]. | Felles målemodell, dataansvar, baseline, oppfølgingsintervaller og mekanisme for å omsette funn i endringer. |
 | **Sikre livsløpsansvar og bærekraftig innføring** | Løsninger krever mer enn anskaffelse: finansiering, implementering, kompetanse, drift, videreutvikling og avvikling må henge sammen. | Anskaffelser, finansiering, Helseteknologiordningen, nasjonal kvalitetsvurdering og innføringsstøtte omtales i [A], [B], [F], [G], [H], [I], [J], [K], [L]. | Eierskap for hele livsløpet, rollefordeling mellom myndighet/tjeneste/leverandør, finansiering etter pilot og beslutningspunkter for skalering eller stopp. |
+
+## Eksempel på tverrgående kapabiliteter
+
+Eksempel på at enkelte kapabiliteter kan være sentrale for verdiskapning gjennom hele verdikjeden.
+
+### Finne informasjon, tjenester og verktøy
+
+En sentral kapabilitet for å oppnå sammenhengende helsetjeneste, inkludert veievisning og planlegging av sammenhengende pasientforløp er å kunne hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy.  
+
+Kapabiliteten koblet til andre kapabiliteter og hvor den gir verdi i verdikjeden for innbygger og helsepersonell.  
+
+![verdikjede-innbygger-finne](kapabilitetsmodell-e-helse.drawio)
 
 ## Tverrgående kildebilde
 
