@@ -72,7 +72,7 @@ De kan også spores til tverrkildemodellens nivå 1 for **Arbeidsflyt, kapasitet
 | Tilby enkelt initiativtatt selvhjelp | Gjøre selvhjelpsverktøy tilgjengelig på eget initiativ, uten at innbygger nødvendigvis må være i pasientforløp. | **Begge kilder:** B, §§3.0 og 3.2.1; A, kap. 1. **Utledet gap:** nasjonal distribusjonskanal og sammenhengende publikasjon er ikke beskrevet som etablert helhet. |
 | Tilgjengeliggjøre ved anbefaling fra helsepersonell | Gjøre verktøy gjenfinnelige og tilordningsbare når helsepersonell anbefaler eller tildele dem som del av helsehjelpen. | **Begge kilder:** A, kap. 1; B, §3.2.2. **Foreslått etablering:** helsepersonelloversikt og tilkoblet ordning. |
 | Disponere nasjonale distribusjonskanaler | Kombinere kataloger, portaler og offentlige kanaler etter forretningsmodell, finansiering og brukerens behov. | **Begge kilder:** A, kap. 1 og koblingen til Helsenorge; B, §§3.2.1, 3.2.3 og 4.4. **Utledet gap:** rollen til ulike kanaler, Helsenorge og leverandører er ikke avklart. |
-| Sikre likeverdig og tilgjengelig tilgang | Tilpasse språk, digital kompetanse, funksjonsevne og ikke-digitale alternativer, samtidig som egne utgifter ikke skaper utilsiktede forskjeller i tilgang. | **Begge kilder:** A, kap. 1 og kap. 2; B, §§3.1.1, 3.2.1 og 4.7. **Foreslått/utledet:** likeverdige muligheter er mål, men kapasiteten må omfatte universell utforming og alternative kontaktformer. |
+| Sikre likeverdig tilgang til informasjon og tjenester | Tilpasse språk, digital kompetanse, funksjonsevne og ikke-digitale alternativer, samtidig som egne utgifter ikke skaper utilsiktede forskjeller i tilgang. | **Begge kilder:** A, kap. 1 og kap. 2; B, §§3.1.1, 3.2.1 og 4.7. **Foreslått/utledet:** likeverdige muligheter er mål, men kapasiteten må omfatte universell utforming og alternative kontaktformer. |
 
 ### 2. Forebygging, mestring og digital behandling
 
@@ -81,7 +81,7 @@ De kan også spores til tverrkildemodellens nivå 1 for **Arbeidsflyt, kapasitet
 | Tilby forebyggende og mestringsstøttende innhold | Støtte innbyggere med informasjon, opplæring, symptomhåndtering, livsstilsstøtte og tilbakefallsforebygging. | **Begge kilder:** B, §§3.0 og 3.1.1; A, kap. 3 (relevante områder). **Kildebeskrevet.** |
 | Levere veiledet digital behandling | Tilby behandlingsprogram med relevant grad av helsepersonelloppfølging, når dokumentert nytte og klinisk egnethet er vurdert. | **Begge kilder:** B, §§2.1.1, 3.0 og 3.2.2; A, kap. 1 og 3. **Kildebeskrevet.** |
 | Tilordne relevant verktøy | Velge og gi innbygger adgang til et verktøy som passer målgruppe, behov, fase i forløpet og tilgjengelig oppfølging. | **Begge kilder:** B, §§3.2.2, 4.2 og 4.3; A, kap. 1 og 3. **Utledet gap:** en felles klinisk tilordningsevne er ikke beskrevet som etablert. |
-| Kombinere digitale og andre behandlingsformer | Tilpasse intensitet og innhold i kombinasjoner av selvhjelp, digital behandling, fysisk konsultasjon og helsepersonelloppfølging. | **Begge kilder:** B, §§3.0, 3.1.2 og 3.2.2; A, kap. 3. **Kildebeskrevet som resultatmål og utledet som praksisprosess.** |
+| Kombinere digitale og fysiske behandlingsformer | Tilpasse intensitet og innhold i kombinasjoner av selvhjelp, digital behandling, fysisk konsultasjon og helsepersonelloppfølging. | **Begge kilder:** B, §§3.0, 3.1.2 og 3.2.2; A, kap. 3. **Kildebeskrevet som resultatmål og utledet som praksisprosess.** |
 | Følge opp egen helse og behandlingsforløp over tid | Støtte selvregistrering, monitorering, fremdrift, tilpassede varsler, økt eller redusert oppfølging og tilbakefallsforebygging. | **Begge kilder:** B, §§3.0 og 3.2.2; A, kap. 4. **Utledet gap:** oppfølgingssløyfer og terskler for eskalering må håndheves på tvers av tilbud. |
 
 ### 3. Klinisk vurdering og oppfølging
@@ -90,7 +90,7 @@ De kan også spores til tverrkildemodellens nivå 1 for **Arbeidsflyt, kapasitet
 |---|---|---|
 | Kartlegge behov og egnethet | Vurdere målgruppe, helsetilstand, behov, preferanser, risiko og hvilket verktøy som kan være hensiktsmessig å bruke. | **Begge kilder:** B, §§3.2.2 og 4.3; A, kap. 1 og 3. **Utledet gap:** evnen er nødvendig i ordinær praksis, men ikke beskrevet som ensartet arbeidsprosess. |
 | Støtte kliniske beslutninger | Gi helsepersonell relevant kunnskap og pasientopplysninger som grunnlag for anbefaling, prioritering og valg av tiltak. | **Begge kilder:** B, §§3.2.2 og 4.2; A, kap. 1 og 3. **Utledet gap:** digitalt verktøy må kobles til klinisk ansvar og arbeidsflyt. |
-| Tilordne og håndtere behandlingsansvar | Avklare hvem som anbefaler, tilordner, følger opp, håndterer avvik og overtar ansvar ved endret behov. | **Begge kilder:** B, §§3.2.2, 4.1 og 4.2; A, kap. 1, 3 og 4. **Utledet gap:** ansvarslinjer omtales som barriere og må etableres. |
+| Tilordne og håndtere ansvar | Avklare hvem som anbefaler, tilordner, følger opp, håndterer avvik og overtar ansvar ved endret behov. | **Begge kilder:** B, §§3.2.2, 4.1 og 4.2; A, kap. 1, 3 og 4. **Utledet gap:** ansvarslinjer omtales som barriere og må etableres. |
 | Vurdere behov for eskalering eller overføring | Gjenkjenne endringer eller faresignaler og sikre trygg veiledning til annen eller mer intensiv helsehjelp. | **Begge kilder:** B, §§3.0, 4.2 og 4.3; A, kap. 1. **Utledet gap:** lukket oppfølgingssløyfe er ikke beskrevet som etablert evne. |
 
 ### 4. Sammenhengende forløp og samhandling
