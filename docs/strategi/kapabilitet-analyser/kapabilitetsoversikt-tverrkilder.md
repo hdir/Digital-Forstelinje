@@ -218,9 +218,9 @@ Eksempel på at enkelte kapabiliteter kan være sentrale for verdiskapning gjenn
 
 ### Finne informasjon, tjenester og verktøy
 
-En sentral kapabilitet for å oppnå sammenhengende helsetjeneste, inkludert veievisning og planlegging av sammenhengende pasientforløp er å kunne hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy.  
+**Finne informasjon, tjenester og verktøy** er en sentral evne for å oppnå en sammenhengende helsetjeneste. Evnen er en forutsetning for god veievisning og planlegging av sammenhengende pasientforløp. Evnen skal være grunnlag for å hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, digitale verktøy og relevante fysiske helsetilbud og.  
 
-Kapabiliteten koblet til andre kapabiliteter og hvor den gir verdi i verdikjeden for innbygger og helsepersonell.  
+Figuren under viser et utsnitt av hvordan evnen **Finne informasjon, tjenester og verktøy** er koblet til andre kapabiliteter og hvor den gir verdi i verdikjeden for innbygger og helsepersonell.  
 
 ![verdikjede-innbygger-finne](kapabilitetsmodell-e-helse.drawio)
 
