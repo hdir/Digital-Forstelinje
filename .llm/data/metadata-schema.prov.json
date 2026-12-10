@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROV-O-aligned document provenance graph",
+  "description": "JSON Schema for a small PROV-O application profile. The graph uses PROV-O class and relation names, but this JSON representation is not JSON-LD or RDF.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["focus", "entities"],
+  "properties": {
+    "focus": {
+      "$ref": "#/$defs/Reference",
+      "description": "Identifier of the entity this record primarily describes; it must match an entry in entities."
+    },
+    "entities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Entity"
+      }
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Agent"
+      }
+    },
+    "activities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Activity"
+      }
+    }
+  },
+  "$defs": {
+    "Reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Reference"
+        },
+        "type": {
+          "const": "http://www.w3.org/ns/prov#Entity"
+        },
+        "metadata": {
+          "$ref": "#/$defs/EntityMetadata"
+        },
+        "wasAttributedTo": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Reference"
+          },
+          "description": "Agents responsible for this entity; use qualifiedAttribution when attribution roles are needed."
+        },
+        "qualifiedAttribution": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/QualifiedAttribution"
+          }
+        },
+        "wasGeneratedBy": {
+          "$ref": "#/$defs/Reference"
+        },
+        "generatedAtTime": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "wasDerivedFrom": {
+          "$ref": "#/$defs/References"
+        },
+        "hadPrimarySource": {
+          "$ref": "#/$defs/References"
+        },
+        "wasQuotedFrom": {
+          "$ref": "#/$defs/References"
+        },
+        "wasRevisionOf": {
+          "$ref": "#/$defs/References"
+        },
+        "alternateOf": {
+          "$ref": "#/$defs/References"
+        },
+        "specializationOf": {
+          "$ref": "#/$defs/References"
+        },
+        "wasInvalidatedBy": {
+          "$ref": "#/$defs/Reference"
+        },
+        "invalidatedAtTime": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "hadMember": {
+          "$ref": "#/$defs/References"
+        }
+      }
+    },
+    "EntityMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternative": {
+          "type": "string"
+        },
+        "abstract": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "language": {
+          "type": "string",
+          "enum": ["nb", "nn", "no", "en", "mul"]
+        },
+        "issued": {
+          "type": "string",
+          "format": "date"
+        },
+        "modified": {
+          "type": "string",
+          "format": "date"
+        },
+        "format": {
+          "type": "string",
+          "enum": ["pdf", "docx", "html", "csv", "md", "other"]
+        },
+        "onlineUrl": {
+          "$ref": "#/$defs/HttpUrl"
+        },
+        "localPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retrievedDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "onlineStatus": {
+          "type": "string",
+          "enum": ["verified", "candidate", "not_found", "not_checked", "not_applicable"]
+        },
+        "document_type": {
+          "type": "string",
+          "enum": [
+            "report",
+            "directive_or_assignment",
+            "strategy_or_plan",
+            "analysis_or_evaluation",
+            "legal_assessment",
+            "guidance",
+            "standard_or_requirement",
+            "consultation_response",
+            "submission_or_feedback",
+            "research_publication",
+            "presentation_or_note",
+            "summary",
+            "other"
+          ]
+        },
+        "information_categories": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "descriptive",
+              "empirical_evidence",
+              "stakeholder_view",
+              "problem_or_challenge",
+              "need_or_requirement",
+              "goal_or_outcome",
+              "proposal_or_measure",
+              "recommendation",
+              "decision_or_mandate",
+              "legal_or_regulatory",
+              "technical_or_architectural",
+              "organizational_or_governance",
+              "economic_or_financial",
+              "risk_or_security",
+              "privacy_or_data_protection",
+              "implementation_or_operations",
+              "evaluation_or_effects",
+              "research_or_method",
+              "definitions_or_terminology",
+              "other"
+            ]
+          }
+        },
+        "accessRights": {
+          "type": "string",
+          "enum": ["web_published", "open", "restricted", "secret"]
+        },
+        "web_published": {
+          "type": "boolean"
+        },
+        "normative_level": {
+          "type": "string",
+          "enum": [
+            "none",
+            "descriptive",
+            "advisory",
+            "guideline",
+            "recommended_standard",
+            "mandatory_standard",
+            "legal_or_regulatory",
+            "formal_decision"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["current", "superseded", "draft", "historical", "unknown"]
+        },
+        "version": {
+          "type": "string"
+        },
+        "metadata_confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "notes": {
+          "type": "string"
+        },
+        "hdir": {
+          "$ref": "#/$defs/HdirMetadata"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "onlineStatus": { "const": "verified" }
+            },
+            "required": ["onlineStatus"]
+          },
+          "then": {
+            "required": ["onlineUrl"]
+          }
+        }
+      ]
+    },
+    "References": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Reference"
+      },
+      "uniqueItems": true
+    },
+    "QualifiedAttribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent"],
+      "properties": {
+        "agent": {
+          "$ref": "#/$defs/Reference"
+        },
+        "hadRole": {
+          "type": "string",
+          "format": "uri",
+          "description": "PROV role URI, such as http://purl.org/dc/terms/creator."
+        }
+      }
+    },
+    "Agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "name"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Reference"
+        },
+        "type": {
+          "type": "string",
+          "format": "uri",
+          "description": "A PROV-O agent class, normally prov:Agent, prov:Person, prov:Organization, or prov:SoftwareAgent."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identifier": {
+          "$ref": "#/$defs/Reference"
+        },
+        "actedOnBehalfOf": {
+          "$ref": "#/$defs/References"
+        }
+      }
+    },
+    "Activity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type"],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Reference"
+        },
+        "type": {
+          "const": "http://www.w3.org/ns/prov#Activity"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "activityType": {
+          "type": "string",
+          "format": "uri",
+          "description": "Application-specific type of activity, represented as a URI."
+        },
+        "used": {
+          "$ref": "#/$defs/References"
+        },
+        "wasAssociatedWith": {
+          "$ref": "#/$defs/References"
+        },
+        "qualifiedAssociation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/QualifiedAssociation"
+          }
+        },
+        "wasInformedBy": {
+          "$ref": "#/$defs/References"
+        },
+        "startedAtTime": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "endedAtTime": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "QualifiedAssociation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent"],
+      "properties": {
+        "agent": {
+          "$ref": "#/$defs/Reference"
+        },
+        "hadRole": {
+          "type": "string",
+          "format": "uri"
+        },
+        "hadPlan": {
+          "$ref": "#/$defs/Reference"
+        }
+      }
+    },
+    "HdirMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "kj_domain": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-zæøå0-9]+(-[a-zæøå0-9]+)*$"
+          }
+        },
+        "eif_dimension": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": ["juridisk", "organisatorisk", "semantisk", "teknisk"]
+          }
+        }
+      }
+    },
+    "HttpUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    }
+  }
+}
