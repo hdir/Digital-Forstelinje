@@ -258,6 +258,12 @@ Pilretningen betyr «understøtter», ikke en teknisk dataflyt.
 | **Oppfølging og tilpassing** | Gjør det lettere å finne støtte, verktøy og alternative tilbud når behovet endrer seg. | Direkte |
 | **Avslutte behandling** | Hjelper innbyggeren å finne informasjon, egenmestringstilbud og videre støtte etter behandling. | Ikke direkte |
 
+## Eksempel: Sortering innbyggernære evner
+
+Modellen under viser en sortering av kapabiliteter som er direkte knyttet til å understøtte innbyggers behov og innbygger sin bruk av verktøy og helsetjenester. Her er i tillegg kapabilitetene sortert under det steget i verdikjeden som kapabiliteten er sterkest knyttet til å understøtte.  
+
+![verdikjede-eksempel-innbygger](kapabilitetsmodell-e-helse.drawio)
+
 ## Tverrgående kildebilde
 
 | Kildetema | Kilder som omtaler det | Samlet betydning for modellen |
