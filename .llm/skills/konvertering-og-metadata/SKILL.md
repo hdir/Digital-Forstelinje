@@ -1,6 +1,6 @@
 ---
 name: konvertering-og-metadata
-description: "Use when converting one or more source documents to Markdown with this repository's Datalab API converter, including selecting input and output paths, extracting images into a per-document folder, and adding YAML metadata using .llm/data/metadata-schema.md and .llm/data/metadata-schema.json. Also use to validate conversion results, image links, and metadata."
+description: "Use when converting one or more source documents to Markdown with this repository's Datalab API converter, including selecting input and output paths, extracting images into a per-document folder, and adding PROV-O YAML metadata using .llm/data/metadata-schema.prov.md and .llm/data/metadata-schema.prov.json. Also use to validate conversion results, image links, and metadata."
 ---
 
 # Dokumentkonvertering og metadata
@@ -18,13 +18,13 @@ Convert requested source documents to Markdown with the repository's existing Da
 ## Workflow
 
 1. Identify the requested source file or collection, output directory, and whether existing results may be replaced. Resolve relative paths from the workspace root and verify each input exists.
-2. Read `.llm/data/metadata-schema.md` and `.llm/data/metadata-schema.json`, then inspect the relevant `convert_to_markdown.py` before running it. Check the script's supported formats, argument syntax, default paths, overwrite behavior, image extraction behavior, and environment-variable handling. Prefer the converter closest to the requested input/output area when multiple scripts exist. Do not assume different scripts have the same CLI.
+2. Read `.llm/data/metadata-schema.prov.md` and `.llm/data/metadata-schema.prov.json`, then inspect the relevant `convert_to_markdown.py` before running it. Check the script's supported formats, argument syntax, default paths, overwrite behavior, image extraction behavior, and environment-variable handling. Prefer the converter closest to the requested input/output area when multiple scripts exist. Do not assume different scripts have the same CLI.
 3. If the script does not support the requested inputs, output path, or image extraction requirement, explain the mismatch and use only a compatible existing converter. Do not silently switch to a different API or disable image extraction.
-4. For a single file, pass the exact source and requested output directory using that script's documented arguments. For a collection, pass only the requested files or directory; exclude temporary files and unsupported formats. Preserve the converter's sequential/rate-limit behavior. Set `DATALAB_API_KEY` only for the converter process when practical, and clear the temporary environment value afterward.
+4. For a single file, pass the exact source and requested output directory using that script's documented arguments. For a collection, pass only the requested files or directory; exclude temporary files and unsupported formats. Preserve the converter's sequential/rate-limit behavior. Set `DATALAB_API_KEY` only for the converter process when practical, and clear the temporary environment value afterward. Record the UTC start and end time of the converter command; they become the conversion activity's `startedAtTime` and `endedAtTime`.
 5. Confirm the converter completed successfully for each requested document. Do not report skipped or failed files as converted. If a requested output already existed and was skipped, report that and do not claim it was regenerated.
 6. For every successful conversion, verify that the Markdown file exists and is non-empty. Check that extracted images are in a separate, document-specific subdirectory beneath the output directory, and that Markdown image links resolve to those files. Report the number of extracted images and any extraction warnings.
-7. Add YAML front matter to each eligible Markdown file as described below. The metadata scope includes `.md` files under `background/*/markdown` and `private/markdown`. Preserve the converted body and any existing valid metadata. Do not produce duplicate YAML keys or add metadata to files outside the schema's scope.
-8. Validate the front matter against `.llm/data/metadata-schema.json`. Also check the cross-field, uniqueness, filesystem, and provenance-reference rules in `.llm/data/metadata-schema.md`, which JSON Schema cannot fully enforce. Recheck that the Markdown body and image references remain intact after front matter is added.
+7. Add PROV-O YAML front matter to each eligible Markdown file as described below. The metadata scope includes `.md` files under `background/*/markdown` and `private/markdown`. Preserve the converted body and any existing valid metadata. Do not produce duplicate YAML keys or add metadata to files outside the scope. Existing front matter in the legacy `metadata-schema.json` format (top-level `id`, no `focus`) is left unchanged unless the user asks for migration; see [Legacy metadata](#legacy-metadata).
+8. Validate with `py .llm\skills\konvertering-og-metadata\scripts\validate_prov_metadata.py <file-or-directory> ...`. It checks `.llm/data/metadata-schema.prov.json` with date, date-time, and URI format checks, plus graph rules from `.llm/data/metadata-schema.prov.md`: `focus` and all relation references resolve, IDs are unique within the graph, activity start is not after end, `localPath` values exist, the focus entity's `localPath` is the Markdown file itself, and focus IDs are unique across the validated files. Validate the whole target directory so ID collisions are detected. Fix every reported error. Recheck that the Markdown body and image references remain intact after front matter is added.
 9. Report the output Markdown paths, per-document image-folder paths and counts, metadata uncertainty, skipped/failed files, and any validation issues. Never include the API key in the report.
 
 ## Converter invocation
@@ -51,54 +51,106 @@ The converter accepts one or more source paths as positional arguments and uses 
 
 Do not paste a real key into this skill or save it in a workspace settings file. If a run fails, report the converter's safe error details without exposing request headers or credentials.
 
+
 ## Metadata rules
 
-Use [`.llm/data/metadata-schema.md`](../../data/metadata-schema.md) for metadata scope, field semantics, controlled vocabularies, examples, and validation rules. Use [`.llm/data/metadata-schema.json`](../../data/metadata-schema.json) to validate the structure and machine-checkable constraints. Read both before creating or changing front matter; do not duplicate their field definitions or rules in this skill.
+Use [`.llm/data/metadata-schema.prov.md`](../../data/metadata-schema.prov.md) for the graph structure, PROV-O relations, `Entity.metadata` field semantics, date conventions, and graph rules. Use [`.llm/data/metadata-schema.prov.json`](../../data/metadata-schema.prov.json) for structure, controlled vocabularies, and machine-checkable constraints. Read both before creating or changing front matter; do not duplicate their field definitions in this skill. If the two files disagree, report the discrepancy rather than inventing a resolution.
 
-The Markdown specification includes guidance and checks not expressible in JSON Schema. Follow it alongside JSON Schema validation. If the two schema files disagree, report the discrepancy rather than inventing a resolution.
+Do not use the legacy `.llm/data/metadata-schema.md`/`.json` for new metadata.
+
+Model each conversion as a small provenance graph:
+
+- **Focus entity** – the Markdown file. `focus` points to it. Put catalogue data (`title`, `abstract`, `subject`, `document_type`, `information_categories`, `accessRights`, `status`, and similar) in its `metadata`, with `format: md` and `localPath` set to the Markdown path relative to the repository root. Link it with `wasGeneratedBy` to the conversion activity and `wasDerivedFrom` to the original entity. Set `generatedAtTime` only when known, for example from the converter run.
+- **Original entity** – the source file. Use `ORIG-<focus-id>` with `format`, `localPath` (the input file), and, when known, `onlineUrl`, `onlineStatus`, and `retrievedDate`.
+- **Agents** – express creator, contributor, and publisher via `qualifiedAttribution` with `hadRole` `http://purl.org/dc/terms/creator`, `.../contributor`, or `.../publisher`. Never use `creator`/`contributor`/`publisher` metadata fields. Use a PROV class URI as `type` (`prov#Organization`, `prov#Person`, `prov#SoftwareAgent`, or `prov#Agent`).
+- **Conversion activity** – `CONVERT-<focus-id>` of type `prov#Activity`. Set `used` to the original entity, `wasAssociatedWith` to the software agents, and `startedAtTime`/`endedAtTime` from the recorded converter run in UTC.
+
+Conventions from the migrated `private/markdown` collection:
+
+- Focus IDs use the collection prefix with the next free number, for example `PRIVATE-022` or `ANNET-030`. Check existing front matter in the collection, including legacy `id` values, before choosing an ID.
+- Reuse existing agent IDs for the same agent. Search other files in the collection by `name` first. The Datalab converter run uses `agent-788ff7a7-0fe4-5342-b481-42ca53461e0a` (`Datalab Marker API`) and `agent-091f0ef5-14ee-5f73-8bb0-f605f0015ef4` (`src/convert_to_markdown.py`). Create new agent IDs as `agent-<uuid>` only when no matching agent exists.
+- Quote all dates and timestamps (for example `issued: "2025-06-15"`). Unquoted YAML dates are parsed as date objects and fail the string type in the schema.
+- `issued` is the date of the source content, not the conversion date. Omit it when there is no adequate basis. Do not use meeting dates, draft dates, or file timestamps as `issued`.
+- Record sources, assumptions, and uncertainty in `metadata.notes`. Set `metadata_confidence` to reflect the weakest important value.
+- Avoid YAML anchors and aliases; write each relation explicitly.
 
 ## Front matter shape
 
-Follow the schema's recommended structure and omit optional fields when unknown. The example below is copied from `background/annet/markdown/Nasjonal e-helsestrategi versjon 1.0-2025.md`. It uses the new `Agent` structure. It has no `provenance` record because the file does not identify a specific activity that generated the Markdown target. Do not copy its document-specific values or reuse its ID.
+Omit optional fields when unknown. The example shows the expected structure. Do not copy its document-specific values or reuse its focus ID.
 
 ```yaml
 ---
-id: ANNET-029
-title: "Nasjonal e-helsestrategi"
-document_type: strategy_or_plan
-information_categories:
-  - goal_or_outcome
-  - recommendation
-  - technical_or_architectural
-  - organizational_or_governance
-creator:
-  - name: "Helsedirektoratet"
-    agent_type: public_body
-contributor:
-  - name: "Aktører og interessenter i helse- og omsorgssektoren"
-    agent_type: group
-summary: "Sektorstrategi som setter felles retning, prioriteringer og mål for digitalisering av helse- og omsorgstjenesten fram mot 2030."
-topics:
-  - e-helse
-  - digitalisering
-  - helsedata
-  - samhandling
-language: nb
-access_level: web_published
-web_published: true
-source:
-  url: "https://www.helsedirektoratet.no/digitalisering-og-e-helse/nasjonal-e-helsestrategi"
-  retrieved_date: 2026-09-30
-  source_name: "Helsedirektoratet"
-original_document:
-  local_path: "annet/input/Nasjonal e-helsestrategi versjon 1.0-2025.pdf"
-  format: pdf
-  online_url: "https://www.helsedirektoratet.no/digitalisering-og-e-helse/nasjonal-e-helsestrategi"
-  online_status: verified
-normative_level: advisory
-status: current
-version: "1.0 (2025; angitt i filnavnet)"
-metadata_confidence: medium
-notes: "Helsedirektoratet er oppgitt som fagmyndighet og koordinator; aktører og interessenter er oppgitt som deltakere i strategiarbeidet. Konvertert dokumenttekst angir ikke eksplisitt publiseringsdato."
+focus: ANNET-030
+entities:
+  - id: ANNET-030
+    type: http://www.w3.org/ns/prov#Entity
+    metadata:
+      title: "Nasjonal e-helsestrategi"
+      abstract: "Sektorstrategi som setter felles retning, prioriteringer og mål for digitalisering av helse- og omsorgstjenesten fram mot 2030."
+      subject:
+        - e-helse
+        - digitalisering
+      language: nb
+      document_type: strategy_or_plan
+      information_categories:
+        - goal_or_outcome
+        - recommendation
+      accessRights: web_published
+      web_published: true
+      normative_level: advisory
+      status: current
+      version: "1.0"
+      format: md
+      localPath: "background/annet/markdown/Nasjonal e-helsestrategi versjon 1.0-2025.md"
+      metadata_confidence: medium
+      notes: "Konvertert dokumenttekst angir ikke eksplisitt publiseringsdato; issued er utelatt."
+    qualifiedAttribution:
+      - agent: agent-c7c96ba3-6438-53b0-9216-2d2f24babce3
+        hadRole: http://purl.org/dc/terms/creator
+      - agent: agent-c7c96ba3-6438-53b0-9216-2d2f24babce3
+        hadRole: http://purl.org/dc/terms/publisher
+    wasGeneratedBy: CONVERT-ANNET-030
+    wasDerivedFrom:
+      - ORIG-ANNET-030
+    generatedAtTime: "2026-09-30T10:04:12Z"
+  - id: ORIG-ANNET-030
+    type: http://www.w3.org/ns/prov#Entity
+    metadata:
+      format: pdf
+      localPath: "background/annet/input/Nasjonal e-helsestrategi versjon 1.0-2025.pdf"
+      onlineUrl: "https://www.helsedirektoratet.no/digitalisering-og-e-helse/nasjonal-e-helsestrategi"
+      onlineStatus: verified
+      retrievedDate: "2026-09-30"
+agents:
+  - id: agent-c7c96ba3-6438-53b0-9216-2d2f24babce3
+    type: http://www.w3.org/ns/prov#Organization
+    name: Helsedirektoratet
+  - id: agent-788ff7a7-0fe4-5342-b481-42ca53461e0a
+    type: http://www.w3.org/ns/prov#SoftwareAgent
+    name: Datalab Marker API
+  - id: agent-091f0ef5-14ee-5f73-8bb0-f605f0015ef4
+    type: http://www.w3.org/ns/prov#SoftwareAgent
+    name: src/convert_to_markdown.py
+activities:
+  - id: CONVERT-ANNET-030
+    type: http://www.w3.org/ns/prov#Activity
+    label: Konverteringskjøring til Markdown med Datalab Marker API
+    used:
+      - ORIG-ANNET-030
+    wasAssociatedWith:
+      - agent-788ff7a7-0fe4-5342-b481-42ca53461e0a
+      - agent-091f0ef5-14ee-5f73-8bb0-f605f0015ef4
+    startedAtTime: "2026-09-30T10:02:55Z"
+    endedAtTime: "2026-09-30T10:04:40Z"
 ---
 ```
+
+## Legacy metadata
+
+Most files outside `private/markdown` still use the legacy `metadata-schema.json` front matter. The validator reports them as `SKIP` (legacy). Do not mix models in one file. When adding a new document to a legacy collection, use the PROV model. Migrate existing legacy front matter only when the user asks. Map fields as follows, keep the original YAML as a backup in a `metadata-old` folder, and note the migration in `metadata.notes`:
+
+- `id` becomes the focus entity `id`.
+- `alternative_title` becomes `alternative`; `summary` becomes `abstract`; `topics` becomes `subject`; `access_level` becomes `accessRights`; `publication_date` becomes `issued`; `modified_date` becomes `modified`. Other catalogue fields keep their names in `metadata`.
+- `creator`, `contributor`, and `publisher` become `qualifiedAttribution` entries with an agent and role. Record the legacy `agent_type`, `identifier`, and `affiliation` in `notes` when they have no direct counterpart.
+- `original_document` becomes the `ORIG-` entity. Map `local_path`, `online_url`, `online_status`, and `retrieved_date` to `localPath`, `onlineUrl`, `onlineStatus`, and `retrievedDate`. Use `source.url` and `source.retrieved_date` when the original fields are missing, and record `source_name` in `notes`.
+- A legacy `provenance` record becomes an activity only when it identifies a concrete activity. Record `related_documents` in `notes`.

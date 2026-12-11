@@ -1,6 +1,19 @@
 # PROV-O-basert metadatamodell for kildedokumenter
 
-Dette er et nytt, separat forslag til metadata og proveniens for dokumenter i kunnskapslageret. JSON Schema-varianten er [metadata-schema.prov.json](metadata-schema.prov.json). Den erstatter ikke produksjonsskjemaet eller det eldre Dublin Core-forslaget.
+Dette er en separat modell for metadata og proveniens for dokumenter i kunnskapslageret. JSON Schema-varianten er [metadata-schema.prov.json](metadata-schema.prov.json). Modellen er tatt i bruk for de 21 katalogiserte dokumentene i `private/markdown` fra 11. desember 2026. Øvrige samlinger er ikke migrert; det eldre Dublin Core-forslaget er uendret.
+
+## Migrering av private dokumenter
+
+Opprinnelige YAML-metadata er bevart uendret i `private/metadata-old/<dokument-ID>.yaml`. `private/metadata-old/migration.json` kobler sikkerhetskopiene til dokumentstiene og registrerer datogrunnlag, konverteringskjøringer og kontrollsummer. Dokumenttekst, bilder og originalfiler er ikke endret. Arbeidsnotatet `Rapport 2b_V0.8.md`, som mangler katalogmetadata, er ikke migrert.
+
+Datoer er fastsatt etter beste tilgjengelige grunnlag, med kilder og forbehold i `Entity.metadata.notes`:
+
+- `issued` er registrert for fire dokumenter ut fra rapportdato, godkjenning eller datert filnavn. Dette er ikke bekreftede publiseringsdatoer. På Markdown-entiteten gjelder datoen kildeinnholdet, ikke konverteringen. Feltet er utelatt der grunnlaget er utilstrekkelig; møte- og utkastdatoer er ikke automatisk utstedelsesdatoer.
+- `retrievedDate` på originalentiteten er et anslag basert på originalfilens lokale opprettelsesdato. Denne kan være en kopieringsdato, ikke første nedlasting. Originalentitetens `metadata_confidence` er derfor `low`.
+- `Activity.startedAtTime` og `endedAtTime` kommer fra lokale kjørelogger og avgrenser hele konverteringskommandoen, eventuelt en batch.
+- `generatedAtTime` er et anslag fra Markdown-filens lokale opprettelsestid, bare når den ligger innenfor den loggførte kjøringen. For den omdøpte/kopierte `PRIVATE-010` er feltet utelatt fordi genereringstidspunktet til nåværende kopi/versjon er usikkert.
+
+Arkivnavn, eksterne identifikatorer, generelle dokumentrelasjoner og agentdetaljer uten direkte motpart i skjemaet er bevart i `notes` og i sikkerhetskopiene. Innsjekking i Git er ikke det samme som konvertering og er ikke datofestet av denne migreringen.
 
 Modellen følger PROV-O sine hovedbegreper: `Entity`, `Agent` og `Activity`. PROV-O modellerer arbeid som skjer over tid som en `Activity`; «event» er derfor ikke en egen toppnivåklasse her. Modellens JSON er en praktisk grafrepresentasjon og er ikke JSON-LD/RDF uten en separat, definert serialiseringsmapping. PROV-navnene og relasjonene er brukt direkte der det passer.
 

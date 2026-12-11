@@ -4,6 +4,8 @@ Dette er en kort metadata-modell for kildedokumenter i `background/*/markdown` o
 
 Maskinlesbar valideringsvariant i JSON Schema Draft 2020-12: [metadata-schema.json](metadata-schema.json).
 
+**Unntak fra 11. desember 2026:** De 21 katalogiserte dokumentene i `private/markdown` er migrert til [PROV-O-modellen](metadata-schema.prov.md) og skal valideres mot [metadata-schema.prov.json](metadata-schema.prov.json), ikke dette skjemaet. Deres opprinnelige metadata ligger i `private/metadata-old`. Modellen nedenfor gjelder fortsatt de øvrige, ikke-migrerte dokumentene.
+
 ## Prinsipper
 
 - Metadata beskriver dokumentet, ikke sannhetsverdien i påstandene i dokumentet.

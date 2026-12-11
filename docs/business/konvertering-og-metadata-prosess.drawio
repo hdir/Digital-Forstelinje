@@ -13,7 +13,7 @@
                 <mxCell id="source_files" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Kildedokumenter&lt;br&gt;PDF, DOCX, HTML m.m." vertex="1">
                     <mxGeometry height="70" width="130" x="280" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="metadata_schema" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Metadata-skjema&lt;br&gt;metadata-schema.md + .json" vertex="1">
+                <mxCell id="metadata_schema" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Metadata-skjema (PROV-O)&lt;br&gt;metadata-schema.prov.md + .json" vertex="1">
                     <mxGeometry height="70" width="130" x="520" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="p1" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;fontColor=#333333;fontSize=14;" value="Finn kilder/&lt;br&gt;last ned" vertex="1">
