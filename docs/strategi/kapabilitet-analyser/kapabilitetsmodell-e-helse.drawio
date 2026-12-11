@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="capability-map" name="Kapabilitetsoversikt">
-        <mxGraphModel dx="2088" dy="1304" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+        <mxGraphModel dx="1756" dy="1088" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -319,7 +319,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-innbygger" name="Verdikjede innbygger">
-        <mxGraphModel dx="1746" dy="1090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
+        <mxGraphModel dx="1347" dy="1088" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -468,7 +468,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="Jy1oZcAX_NEIpLjoPMme" name="verdikjede-innbygger-finne">
-        <mxGraphModel dx="2663" dy="1663" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1832" dy="1480" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-0"/>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-1" parent="XRjPU09xyftnQzxrwhFN-0"/>
@@ -744,7 +744,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="3_TVSLH0wI7r9KE9Mmbq" name="verdikjede-eksempel-forvaltning">
-        <mxGraphModel dx="1746" dy="1090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1388" dy="1121" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-0"/>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-1" parent="qRaU_x3uJQpMFXnAplar-0"/>
@@ -838,6 +838,141 @@
                         <mxGeometry height="65" width="235" x="1160" y="405" as="geometry"/>
                     </mxCell>
                 </object>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="verdikjede-innbygger-kapabiliteter" name="verdikjede-eksempel-innbygger">
+        <mxGraphModel dx="1658" dy="1028" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="670" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="innbygger-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontStyle=1;fontColor=#333333;" value="Innbyggerens verdikjede" vertex="1">
+                    <mxGeometry height="40" width="1250" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="innbygger-caption" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#333333;" value="Hver kapabilitet er vist under steget der den er mest relevant, selv om den kan brukes flere steder." vertex="1">
+                    <mxGeometry height="24" width="1250" x="40" y="80" as="geometry"/>
+                </mxCell>
+                <object label="Forstå behov, symptomer og kontekst" tooltip="Innhente relevante opplysninger om innbyggerens situasjon, symptomer og behov for å vurdere hva slags hjelp som er riktig." id="innbygger-behov">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
+                        <mxGeometry height="86" width="180" x="67.5" y="155" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Veiledning til rett tjeneste" tooltip="Hjelpe innbyggeren videre til et relevant tilbud, fra informasjon og egenmestring til helsepersonell og behandling." id="innbygger-veiledning">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
+                        <mxGeometry height="86" width="180" x="347.5" y="155" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Behandling" tooltip="Gi egnet helsehjelp, digitalt, fysisk eller som en kombinasjon." id="innbygger-behandling">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
+                        <mxGeometry height="86" width="180" x="627.5" y="155" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Oppfølging og tilpassing" tooltip="Følge utvikling, effekt og behov i et pågående forløp, og justere behandling eller støtte når det trengs." id="innbygger-oppfolging">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
+                        <mxGeometry height="86" width="180" x="907.5" y="155" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Ivareta overganger og kontinuitet" tooltip="Sørge for at relevant informasjon, plan og ansvar følger innbyggeren når tilbud, behandler eller tjenestenivå endres." id="innbygger-overgang">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
+                        <mxGeometry height="86" width="180" x="1187.5" y="155" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Avslutte behandling&lt;br&gt;(eventuelt)" tooltip="Avslutte behandlingen når behovet for videre behandling er avklart. Dette er et mulig utfall, ikke et obligatorisk steg." id="innbygger-avslutte">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;dashed=1;" vertex="1">
+                        <mxGeometry height="86" width="180" x="1467.5" y="155" as="geometry"/>
+                    </mxCell>
+                </object>
+                <mxCell id="innbygger-flyt-1" edge="1" parent="1" source="innbygger-behov" style="edgeStyle=none;html=1;strokeWidth=1.5;endArrow=block;endFill=1;" target="innbygger-veiledning">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="innbygger-flyt-2" edge="1" parent="1" source="innbygger-veiledning" style="edgeStyle=none;html=1;strokeWidth=1.5;endArrow=block;endFill=1;" target="innbygger-behandling">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="innbygger-flyt-3" edge="1" parent="1" source="innbygger-behandling" style="edgeStyle=none;html=1;strokeWidth=1.5;endArrow=block;endFill=1;" target="innbygger-oppfolging">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="innbygger-flyt-4" edge="1" parent="1" source="innbygger-oppfolging" style="edgeStyle=none;html=1;strokeWidth=1.5;endArrow=block;endFill=1;" target="innbygger-overgang">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="innbygger-flyt-5" edge="1" parent="1" source="innbygger-overgang" style="edgeStyle=none;html=1;strokeWidth=1.25;dashed=1;endArrow=block;endFill=1;" target="innbygger-avslutte">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="innbygger-ny-vurdering" edge="1" parent="1" source="innbygger-overgang" style="edgeStyle=none;html=1;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;fontFamily=Arial;fontSize=13;fontColor=#333333;labelBackgroundColor=#ffffff;" target="innbygger-behov" value="Ny vurdering ved behov">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1277.5" y="125"/>
+                            <mxPoint x="157.5" y="125"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <object label="Innhente pasientrapporterte opplysninger" tooltip="La innbyggeren dele mål, symptomer, funksjon og PROM-svar gjennom både digitale og fysiske arbeidsformer. Opplysningene kan innhentes før, under eller mellom behandlingskontakter og gjøres tilgjengelige for relevant oppfølging.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren beskriver egne mål, symptomer og funksjon som grunnlag for å forstå behovet. Opplysninger kan også deles underveis i forløpet." id="innbygger-pasientrapportering">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="40" y="330" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Avklare behov og hastegrad" tooltip="Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren beskriver situasjonen og får råd om hvor raskt det trengs hjelp, og hva som er et trygt neste steg." id="innbygger-hastegrad">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="40" y="405" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Finne informasjon, tjenester og verktøy" tooltip="Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren finner forståelig, kvalitetssikret helseinformasjon, relevante helsetilbud og digitale verktøy." id="innbygger-finne">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="320" y="330" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Veivise til riktig hjelp" tooltip="Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren får veiledning til et tilbud som passer behovet, eller råd om hva som kan gjøres på egen hånd." id="innbygger-veivise">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="320" y="405" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Formidle helseinformasjon og opplæring" tooltip="Tilby oppdatert helseinformasjon, psykoedukasjon, lærings- og mestringsressurser som styrker helsekompetanse og informerte valg.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren bruker helseinformasjon og mestringsressurser til å forstå egen helse og vurdere hva som kan gjøres på egen hånd." id="innbygger-helseinformasjon">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="320" y="480" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Administrere avtaler og tjenestekontakt" tooltip="Bestille, endre eller avbestille timer, få varsler og følge relevante administrative steg i et forløp.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren kan gå fra veiledning til kontakt ved å bestille en time, og kan senere endre eller avbestille den." id="innbygger-avtaler">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="320" y="555" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Yte helsehjelp" tooltip="Gjennomføre egnet behandling, konsultasjoner og oppfølging. Helsehjelpen kan gjennomføres via video, tekst eller andre digitale kanaler og integreres med fysisk helsehjelp og behandling.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren deltar i konsultasjoner og mottar helsehjelp fysisk, digitalt eller i kombinasjon." id="innbygger-helsehjelp">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="600" y="330" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Levere veiledet digital behandling" tooltip="Tilby internettveiledet behandling og digitale behandlingsforløp med riktig grad av oppfølging fra helsepersonell.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren deltar i et digitalt behandlingsforløp med veiledning og oppfølging fra helsepersonell." id="innbygger-digital-behandling">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="600" y="405" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Støtte medvirkning og representasjon" tooltip="La innbygger påvirke valg og oppfølging, og gi pårørende eller andre representanter avgrenset tilgang når det er rettslig og faglig grunnlag for det.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren deltar i valg av behandling og planlegging av oppfølging, selv eller med hjelp fra en representant." id="innbygger-medvirkning">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="600" y="480" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Egenoppfølging for mestring" tooltip="Støtte innbyggeren i å følge egen helse, symptomer, målinger og fremdrift over tid og bruke informasjonen i egenmestring. Avgrenset fra pasientrapporterte opplysninger som innhentes til klinisk vurdering og behandling.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren følger egne symptomer, målinger og fremdrift over tid og bruker observasjonene til å mestre hverdagen." id="innbygger-egenoppfolging">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="880" y="330" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Kommunisere sikkert med helse- og omsorgstjenesten" tooltip="Støtte digital dialog mellom innbygger, pårørende og helsepersonell før, under og etter konsultasjoner.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren kan stille spørsmål, gi beskjeder og avklare behov med helsepersonell, blant annet mellom konsultasjoner." id="innbygger-dialog">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="880" y="405" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Gi innsyn og oversikt over eget forløp" tooltip="Gjøre relevante helseopplysninger, avtaler, henvisningsstatus og forløpsinformasjon forståelig tilgjengelig for innbygger og autoriserte representanter.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren kan se henvisningsstatus, avtaler og delte planer for å følge hva som skjer ved overgang til et annet tilbud." id="innbygger-innsyn">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="1160" y="330" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Forvalte samtykke, fullmakt og reservasjon" tooltip="Registrere og håndheve innbyggerens valg om representasjon, deling, innsyn og bruk av opplysninger.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren kan ta valg om deling av opplysninger og hvem som kan opptre på egne vegne, også når tilbud eller behandler endres." id="innbygger-personvernvalg">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="65" width="235" x="1160" y="405" as="geometry"/>
+                    </mxCell>
+                </object>
+                <mxCell id="innbygger-avslutte-note" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#333333;" value="Ingen kapabilitet i utvalget har avslutning som hovedformål." vertex="1">
+                    <mxGeometry height="65" width="235" x="1440" y="330" as="geometry"/>
+                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
