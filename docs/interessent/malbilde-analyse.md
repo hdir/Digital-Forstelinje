@@ -14,11 +14,11 @@ Digitale helsetjenester skal bidra til at:
 * helse- og omsorgstjenesten kan yte helsehjelp til flere, med god kvalitet
 * digitale løsninger er sammenhengende, tilgjengelige og bærekraftige, og støtter både innbyggernes behov og helsepersonellets arbeidshverdag
 
-Dette er en sammenstilling av den overordnede målretningen i oppdraget, ikke et ordrett mål som er merket «samfunnsmål».
+Dette er en sammenstilling av det overordnede målbildet i oppdraget.
 
 ## Effektmål
 
-Oppdraget peker på følgende forventede virkninger:
+Oppdraget peker på følgende forventede effekter:
 
 ### For innbyggere
 
@@ -36,8 +36,6 @@ Oppdraget peker på følgende forventede virkninger:
 * Bruken av digitale selvhjelps- og behandlingsverktøy øker gjennom en stegvis tilnærming.
 
 Tildelingsbrevet formulerer dette som et oppdrag om å «legge til rette for økt bruk» (deloppdrag 2), ikke som en virkning for innbyggere eller tjenesten. Økt bruk behandles derfor som et mellomliggende resultat (R1) som kan bidra til effektmålene, og ikke som et effektmål i seg selv.
-
-Tildelingsbrevet skiller ikke mellom samfunnsmål og effektmål. Inndelingen over er en analytisk tolkning av én og samme målformulering. Flere effektmål ligger derfor tett opp til samfunnsmålene de støtter (særlig E1/G1 og E3/G2). Effektmålene bør operasjonaliseres med indikatorer for å bli tydelig atskilt fra samfunnsmålene.
 
 ## Sammenhenger med deloppdrag
 
