@@ -57,11 +57,20 @@ Kapabilitetene kan ses i sammenheng med to verdikjeder:
 
 #### Sammenhengende forløp for innbygger og helsepersonell
 
-**Forstå behov og symptomer → Veiledning til rett tjeneste → Behandling → Oppfølging og tilpassing → Avslutte behandling**
+**Forstå behov, symptomer og kontekst → Veiledning til rett tjeneste → Behandling → Oppfølging og tilpassing → Ivareta overganger og kontinuitet → (eventuelt) Avslutte behandling**
 
 ![Verdikjede innbygger](kapabilitetsmodell-e-helse.drawio)
 
-Verdikjeden følger digital førstelinjes forenklede forløp. Kapabilitetene utdyper hva innbyggeren og helsepersonellet trenger i de ulike stegene, for eksempel behovsavklaring, veivisning, behandling, oppfølging og egenmestring. Ikke alle følger alle stegene: Noen får tilstrekkelig hjelp gjennom informasjon og selvhjelp, noen går tilbake til et tidligere steg, og andre har behov for langvarig oppfølging.
+Verdikjeden er en forenklet illustrasjon basert på et mulig forløp, ikke en normerende prosessbeskrivelse for innbyggere og helsepersonell:
+
+* **Forstå behov, symptomer og kontekst:** innhente relevante opplysninger om innbyggerens situasjon, symptomer og behov som grunnlag for å vurdere hva slags hjelp som er riktig.
+* **Veiledning til rett tjeneste:** hjelpe innbyggeren videre til et relevant tilbud, fra informasjon og egenmestring til helsepersonell og behandling.
+* **Behandling:** gi egnet helsehjelp, digitalt, fysisk eller som en kombinasjon.
+* **Oppfølging og tilpassing:** følge utvikling, effekt og behov i et pågående forløp, og justere behandling eller støtte når det trengs.
+* **Ivareta overganger og kontinuitet:** sørge for at relevant informasjon, plan og ansvar følger innbyggeren når tilbud, behandler eller tjenestenivå endres, og at mottakende part overtar oppfølgingen. Overganger kan skje flere steder i forløpet; plasseringen etter oppfølging viser skillet mellom løpende oppfølging og ansvarsoverføring.
+* **(Eventuelt) Avslutte behandling:** avslutte et behandlingsforløp når behovet for videre behandling er avklart. Dette er et mulig utfall, ikke et obligatorisk siste steg; noen trenger langvarig oppfølging eller en ny vurdering.
+
+Den ene tilbakekoblingen i illustrasjonen viser at en overgang kan utløse en ny vurdering av behov, symptomer og kontekst. Andre mulige flyter er utelatt for å holde modellen oversiktlig.
 
 #### Styring og forvaltning av tjenester
 
