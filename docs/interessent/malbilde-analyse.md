@@ -4,7 +4,7 @@ title: Målbildeanalyse – TB2026-17 Digital førstelinje
 
 ## Formål og tolkning
 
-Oppsummering av samfunnsmål og effektmål for Digital Førstelinje, basert på tildelingsbrevet.
+Oppsummering av samfunnsmål og effektmål for Digital Førstelinje, basert på tildelingsbrevet. Beskrive sammenhenger i målbilde for digital førstelinje med sentrale deloppdrag knyttet til oppdraget. Med spesielt fokus på offentlig KI-tjeneste for målrettede helseråd, digitale løsninger innen psykisk helse og rus og kommunal nettlege.
 
 ## Samfunnsmål
 
