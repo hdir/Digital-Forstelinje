@@ -47,6 +47,7 @@ Bruk stabile ID-er på alle objekter. ID-er kan være lokale i én fil, men URI-
 | `Activity.wasInformedBy` | `prov:wasInformedBy`; avhengighet mellom aktiviteter. |
 | `Activity.startedAtTime`, `endedAtTime` | Aktivitetens start og slutt. |
 | `Agent.actedOnBehalfOf` | `prov:actedOnBehalfOf`; delegert ansvar. |
+| `Agent.stakeholder_category` | Lokal utvidelse; innspillerkategori. Se [Innspillere og høringssvar](#innspillere-og-høringssvar). |
 
 Bruk enten direkte relasjoner som `wasAttributedTo`/`wasAssociatedWith` når rolleopplysninger ikke trengs, eller de kvalifiserte variantene når rolle er viktig. Ikke registrer samme relasjon dobbelt uten en konkret grunn. `qualifiedAttribution` uttrykker dermed creator, contributor eller publisher gjennom rollen og agentreferansen.
 
@@ -62,6 +63,115 @@ Metadata ligger under `Entity.metadata`, og alle feltene der er valgfrie. Dette 
 | `document_type`, `information_categories`, `accessRights`, `web_published`, `normative_level`, `status`, `version`, `metadata_confidence`, `notes`, `hdir` | Lokale katalogfelt. |
 
 `creator`, `contributor` og `publisher` er ikke egne metadatafelt. De uttrykkes som attributter fra entiteten til en agent, med rollen angitt i `qualifiedAttribution[].hadRole`. For eksempel er `http://purl.org/dc/terms/creator` rollen for dokumentets opphavsperson.
+
+## Innspillere og høringssvar
+
+Kategorien sier hvem innspilleren er. Den settes derfor på agenten, i `Agent.stakeholder_category`, og ikke på dokumentet. Samme agent-ID skal ha samme kategori i alle filer. Da kan kategorien brukes på tvers av samlinger med høringssvar og innspill.
+
+Kategoriene bygger på [categorize-input.md](../prompts/categorize-input.md). De fire siste kategoriene i tabellen er lagt til, slik at alle innspillere får en kategori.
+
+Vekten lagres ikke i metadataene. Den utledes av kategorien når svarene analyseres. Da kan ikke vekt og kategori komme i strid med hverandre.
+
+| `stakeholder_category` | Kategori | Omfatter | Vekt i analyse | Vanlig kategori på regjeringen.no |
+| --- | --- | --- | --- | --- |
+| `helsetjeneste` | Virksomheter i helsesektoren | Helseforetak, RHF, private som yter helsetjenester, apotek | Normal | Privat virksomhet, Annen offentlig etat |
+| `offentlig_forvaltning` | Direktorater og andre offentlige virksomheter | Offentlige virksomheter som ikke yter helsetjenester, for eksempel Helsedirektoratet, FHI og Datatilsynet | Normal | Annen offentlig etat |
+| `forskning_utdanning` | Undervisning og forskning | Universiteter, høyskoler, fagskoler, forskningsinstitutter | Normal | Annen offentlig etat, Privat virksomhet |
+| `helsepersonell` | Helsepersonell | Profesjons- og fagforeninger for helsepersonell, og enkeltpersoner som skriver som helsepersonell | Normal | Bruker- og interesseorganisasjon, Privatperson |
+| `ideell_organisasjon` | Ideelle organisasjoner | Pasient-, bruker- og pårørendeorganisasjoner, frivillige og ideelle organisasjoner | Normal | Bruker- og interesseorganisasjon, Annen frivillig organisasjon |
+| `kommunesektor` | Kommuner og kommunesektor | Kommuner, fylkeskommuner, KS, interkommunale samarbeid | Normal | Kommune, Fylkeskommune |
+| `naeringsliv` | Næringsliv og arbeidsgiverorganisasjoner | Leverandører, industri, konsulenter, NHO, Spekter og andre arbeidsgiver- og bransjeorganisasjoner | Normal | Privat virksomhet |
+| `privatperson` | Innbyggere og privatpersoner | Enkeltpersoner som ikke skriver som helsepersonell | Normal | Privatperson |
+| `anonym` | Anonyme svar | Svar uten identifiserbar avsender | **Redusert** | Ingen egen kategori; avsendernavnet mangler eller er anonymisert |
+| `ukjent` | Ikke mulig å kategorisere | Avsendere med for lite informasjon til å velge kategori. Disse kontrolleres manuelt. | Normal | Annen, Ugrupperte svar |
+
+Kategoriene i siste kolonne var de som var i bruk i høringen om NOU 2026: 12 per 14. desember 2026.
+
+Kategorien avsenderen selv valgte på regjeringen.no, er bare et utgangspunkt. Kategorien settes ut fra avsenderens navn og innholdet i svaret. Følgende regler gjelder:
+
+- Et anonymt svar får alltid kategorien `anonym`, også når innholdet tyder på en bestemt avsendertype. Det innholdet tyder på, skrives i `notes`. Hvert anonymt svar får sin egen agent med `type: http://www.w3.org/ns/prov#Agent` og `name: "Anonym (<fokus-ID>)"`, slik at anonyme svar ikke slås sammen til én avsender.
+- En privatperson får kategorien `helsepersonell` bare når svaret selv viser det, for eksempel «som fastlege …». Begrunnelsen skrives i `notes`, og usikkerheten i `metadata_confidence`.
+- Bruk `prov#Organization` for virksomheter og organisasjoner, `prov#Person` for navngitte enkeltpersoner og `prov#Agent` for anonyme avsendere.
+- Felles svar fra flere avsendere får én `creator`-attribusjon per avsender.
+
+### Høringssvar som PROV-graf
+
+At et dokument er et høringssvar på et annet dokument, uttrykkes bare med PROV-O-relasjoner og felt som allerede finnes:
+
+| Forhold | Modellering |
+| --- | --- |
+| Dokumentet er et høringssvar | `document_type: consultation_response` på fokusentiteten. |
+| Svaret er skrevet til et bestemt dokument | Originalen (`ORIG-…`) har `wasGeneratedBy` en aktivitet `SVAR-<fokus-ID>`. Aktiviteten har `used` med dokumentet det svares på og høringen, og `wasAssociatedWith` med avsenderne. |
+| Svaret hører til høringen | En entitet for høringen, for eksempel `HORING-NOU-2026-12`, med `onlineUrl` til høringssiden og `hadMember` med originalen. |
+
+Entitetene for dokumentet det svares på og for høringen tas med i hver fil, med samme ID, fordi alle referanser må finnes i samme graf. Svartype, kategorien avsenderen valgte på regjeringen.no, og om avsenderen står på adresselisten, skrives i `notes` på fokusentiteten.
+
+Validatoren krever følgende for dokumenter med `document_type: consultation_response`:
+
+- minst én `creator`-agent med `stakeholder_category`
+- en original i `wasDerivedFrom` som er generert av en aktivitet med `used`
+
+Validatoren kontrollerer også at samme agent-ID ikke har ulike kategorier i forskjellige filer.
+
+```yaml
+focus: HNOU12-004
+entities:
+  - id: HNOU12-004
+    type: http://www.w3.org/ns/prov#Entity
+    metadata:
+      title: "Høringssvar fra Datatilsynet – NOU 2026: 12 Én helsetjeneste"
+      document_type: consultation_response
+      information_categories:
+        - stakeholder_view
+      issued: "2026-11-11"
+      format: md
+      localPath: "background/horing-nou-2026-12/markdown/004-datatilsynet.md"
+      notes: "Svartype: Med merknad. Kategori på regjeringen.no: Annen offentlig etat. Står på adresselisten. Kategorien offentlig_forvaltning er valgt fordi Datatilsynet er en statlig tilsynsmyndighet."
+    qualifiedAttribution:
+      - agent: agent-datatilsynet
+        hadRole: http://purl.org/dc/terms/creator
+    wasDerivedFrom:
+      - ORIG-HNOU12-004
+  - id: ORIG-HNOU12-004
+    type: http://www.w3.org/ns/prov#Entity
+    metadata:
+      format: pdf
+      localPath: "background/horing-nou-2026-12/input/004-datatilsynet.pdf"
+      onlineUrl: "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=623542ad-254b-401e-9e6f-88842b9af0bd"
+      onlineStatus: verified
+    wasGeneratedBy: SVAR-HNOU12-004
+  - id: NOU-2026-12
+    type: http://www.w3.org/ns/prov#Entity
+    metadata:
+      title: "NOU 2026: 12 Én helsetjeneste"
+      localPath: "background/annet/markdown/helsereformutvalget-nou202620260012000ddddocx.md"
+      onlineUrl: "https://www.regjeringen.no/no/dokumenter/nou-2026-12/id3190350/"
+      onlineStatus: verified
+  - id: HORING-NOU-2026-12
+    type: http://www.w3.org/ns/prov#Entity
+    metadata:
+      title: "Høring – NOU 2026:12 Én helsetjeneste"
+      onlineUrl: "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/"
+      onlineStatus: verified
+    hadMember:
+      - ORIG-HNOU12-004
+agents:
+  - id: agent-datatilsynet
+    type: http://www.w3.org/ns/prov#Organization
+    name: Datatilsynet
+    stakeholder_category: offentlig_forvaltning
+activities:
+  - id: SVAR-HNOU12-004
+    type: http://www.w3.org/ns/prov#Activity
+    label: Utarbeidelse av høringssvar til NOU 2026:12
+    used:
+      - NOU-2026-12
+      - HORING-NOU-2026-12
+    wasAssociatedWith:
+      - agent-datatilsynet
+```
+
+Eksemplet viser bare høringsdelene. Konverteringsaktiviteten og utgiveren er utelatt.
 
 ## Eksempel
 

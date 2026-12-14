@@ -296,8 +296,27 @@
         },
         "actedOnBehalfOf": {
           "$ref": "#/$defs/References"
+        },
+        "stakeholder_category": {
+          "$ref": "#/$defs/StakeholderCategory"
         }
       }
+    },
+    "StakeholderCategory": {
+      "type": "string",
+      "description": "Local classification of the agent as a contributor to consultations and stakeholder input.",
+      "enum": [
+        "helsetjeneste",
+        "offentlig_forvaltning",
+        "forskning_utdanning",
+        "helsepersonell",
+        "ideell_organisasjon",
+        "kommunesektor",
+        "naeringsliv",
+        "privatperson",
+        "anonym",
+        "ukjent"
+      ]
     },
     "Activity": {
       "type": "object",
