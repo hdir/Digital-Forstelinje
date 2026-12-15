@@ -1,0 +1,1512 @@
+{
+  "001": {
+    "agent_type": "Organization",
+    "stakeholder_category": "ideell_organisasjon",
+    "category_basis": "ideell_organisasjon: Abloom er en frivillig organisasjon som arbeider for inkludering av barn og unge med funksjonsnedsettelser, registrert som annen frivillig organisasjon.",
+    "metadata_confidence": "high",
+    "documents": {
+      "001-abloom.pdf": {
+        "title": "Høringssvar fra Abloom – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Abloom støtter målet om mer sammenhengende tjenester, men ber om at reformen konkretiserer ansvar og oppfølging for barn med autisme og sammensatte behov, også etter diagnose og ved overganger. Organisasjonen ber om tydelig plass for habilitering, konsekvensvurderinger ved endringer i tilbud, forståelig informasjon og språklig tilrettelegging, vurdering av belastningen på familier og reell medvirkning fra barn og foreldre.",
+        "subject": [
+          "barn med funksjonsnedsettelser",
+          "autisme",
+          "habilitering",
+          "likeverdige tjenester",
+          "pårørende",
+          "brukermedvirkning",
+          "frivillighet"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "recommendation",
+          "empirical_evidence",
+          "economic_or_financial",
+          "evaluation_or_effects"
+        ]
+      },
+      "001-abloom-2.html": {
+        "title": "Høringssvar fra Abloom – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsendt tekst som gjengir Ablooms høringssvar: støtte til målet om sammenhengende tjenester, men krav om tydelig ansvar for oppfølging av barn med autisme og sammensatte behov. Abloom vektlegger habilitering, kontinuitet ved endringer i tilbud, språklig tilrettelegging, konsekvenser for familiene og medvirkning.",
+        "subject": [
+          "barn med funksjonsnedsettelser",
+          "autisme",
+          "habilitering",
+          "likeverdige tjenester",
+          "pårørende",
+          "brukermedvirkning"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "recommendation",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "002": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: oppgir å være ansatt i sykehus med verv, men skriver ikke uttrykkelig som helsepersonell.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "002-arnfinn-arnesen.html": {
+        "title": "Høringssvar fra Arnfinn Arnesen – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen mener utredningen har mye bra i seg, men at gjennomføringen vil kreve politisk kraft. Han bekrefter at forvaltningsnivåene over sykehusene skaper mye byråkrati og ber regjeringen ta tøffe grep.",
+        "subject": [
+          "byråkrati",
+          "helseforvaltning",
+          "sykehus",
+          "gjennomføring"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "003": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: oppgir bakgrunn som sykepleier, men skriver uttrykkelig at innspillet er gitt som privatperson.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "003-charlotte-hvalby.html": {
+        "title": "Høringssvar fra Charlotte Hvalby – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen foreslår en pilot med sammenhengende, tverrfaglig oppfølging av kvinner fra tidlig svangerskap gjennom fødsel og barseltid, med fast jordmor og et lite team i samarbeid mellom kommune og helseforetak. Piloten bør finansieres uavhengig av betalingsevne og evalueres mot dagens tilbud, blant annet med vekt på psykisk helse og trygghet.",
+        "subject": [
+          "svangerskapsomsorg",
+          "fødsel og barsel",
+          "jordmortjeneste",
+          "psykisk helse",
+          "pilotprosjekt",
+          "samhandling"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure",
+          "need_or_requirement",
+          "evaluation_or_effects",
+          "empirical_evidence"
+        ]
+      }
+    }
+  },
+  "004": {
+    "agent_type": "Organization",
+    "stakeholder_category": "offentlig_forvaltning",
+    "category_basis": "offentlig_forvaltning: Datatilsynet er et statlig tilsyn som ikke yter helsetjenester.",
+    "metadata_confidence": "high",
+    "documents": {
+      "004-datatilsynet.pdf": {
+        "title": "Høringssvar fra Datatilsynet – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Datatilsynet påpeker at de fleste av utvalgets anbefalinger vil få store konsekvenser for personvernet, særlig for deling av pasientopplysninger og plassering av dataansvar. Tilsynet forutsetter grundige personvernkonsekvensvurderinger i det videre arbeidet og tilbyr tidlig involvering i lov- og forskriftsarbeidet.",
+        "subject": [
+          "personvern",
+          "dataansvar",
+          "deling av pasientopplysninger",
+          "personvernkonsekvensvurdering",
+          "digitalisering"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "privacy_or_data_protection",
+          "legal_or_regulatory",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "006": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: skriver som innbygger uten å oppgi yrkesrolle eller organisasjonstilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "006-else-judith-haland.html": {
+        "title": "Høringssvar fra Else Judith Håland – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen er sterkt kritisk til helseforetaksmodellen og New Public Management, og mener modellen må avvikles fremfor nye utvalg og justeringer. Hun peker på voksende køer, økonomisk press, nedbemanning og manglende lytting til ansatte, og er kritisk til nettlegeordninger som svekker fastlegens oversikt.",
+        "subject": [
+          "helseforetaksmodellen",
+          "new public management",
+          "sykehusøkonomi",
+          "fastlegeordningen",
+          "nettlege"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "007": {
+    "agent_type": "Organization",
+    "stakeholder_category": "ideell_organisasjon",
+    "category_basis": "ideell_organisasjon: lokalavdeling av en medlemsforening for seniorer med bakgrunn fra Forsvaret som fremmer medlemmenes interesser.",
+    "metadata_confidence": "high",
+    "documents": {
+      "007-forsvarets-seniorforbund-avd-hamar.pdf": {
+        "title": "Høringssvar fra Forsvarets Seniorforbund avd Hamar – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Forbundet støtter målet om bedre samhandling og ber om større oppmerksomhet om veteraners psykiske senskader, tjenestepåførte hørselskader og sammenhengen mellom hørsel, psykisk helse og kognitiv funksjon hos eldre. Det vektlegges også rehabilitering, tydelig ansvarsfordeling ved utskrivning, tannhelse og helsetjenestenes rolle i totalforsvaret og beredskapen.",
+        "subject": [
+          "veteranhelse",
+          "hørselskader",
+          "eldre",
+          "rehabilitering",
+          "helseberedskap",
+          "totalforsvar",
+          "samhandling"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "recommendation",
+          "risk_or_security"
+        ]
+      },
+      "007-forsvarets-seniorforbund-avd-hamar-2.html": {
+        "title": "Følgetekst til høringssvar fra Forsvarets Seniorforbund avd Hamar – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Kort følgetekst som viser til vedlagt høringssvar fra Forsvarets Seniorforbund Hamar.",
+        "subject": [
+          "høringssvar",
+          "følgebrev"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view"
+        ]
+      }
+    }
+  },
+  "008": {
+    "agent_type": "Person",
+    "stakeholder_category": "helsepersonell",
+    "category_basis": "helsepersonell: undertegner som fysioterapeut og skriver ut fra ansattes perspektiv i helsetjenesten.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "008-gro-westerhagen-ilseng.html": {
+        "title": "Høringssvar fra Gro Westerhagen Ilseng – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen mener tilstrekkelig bemanning er grunnlaget for trygghet og verdighet for pasienter, og advarer om at stress og underbemanning gir feil, sykefravær og økte kostnader på sikt. Hun ber også om krav til tilstrekkelige norskkunnskaper ved ansettelse i helsetjenesten.",
+        "subject": [
+          "bemanning",
+          "arbeidsmiljø",
+          "pasientsikkerhet",
+          "språkkrav",
+          "helsepersonell"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement"
+        ]
+      }
+    }
+  },
+  "009": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort innspill fra innbygger uten oppgitt yrkesrolle.",
+    "metadata_confidence": "high",
+    "documents": {
+      "009-gry-sande.html": {
+        "title": "Høringssvar fra Gry Sande – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen ber om færre direktører i helsetjenesten og at pengene brukes på flere helsepersonell i pasientnært arbeid. Hun mener dagens helsemodell bør skrotes.",
+        "subject": [
+          "ledelse",
+          "byråkrati",
+          "helsepersonell",
+          "ressursbruk",
+          "helseforetaksmodellen"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "010": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: innspill fra enkeltperson uten oppgitt yrkesrolle i helsetjenesten eller organisasjonstilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "010-ingrid-marie-reppen.html": {
+        "title": "Høringssvar fra Ingrid Marie Reppen – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen foreslår et 16-ukers pilotprosjekt med systematisk kartlegging av ressursbruk, kapasitet og flaskehalser i ett sykehus og samarbeidende kommuner, med eget delprosjekt om operasjonskapasitet. Forslaget beskriver kombinerte datainnsamlingsmetoder, operasjonsanalyse ved et uavhengig tverrfaglig team, resultatmåling, personvernhensyn og utprøving og evaluering av tiltak.",
+        "subject": [
+          "ressursutnyttelse",
+          "kapasitet",
+          "pasientforløp",
+          "operasjonsanalyse",
+          "pilotprosjekt",
+          "ventetider"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure",
+          "research_or_method",
+          "implementation_or_operations",
+          "evaluation_or_effects",
+          "privacy_or_data_protection",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "011": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: oppgir lang arbeidserfaring i helse, men skriver ikke uttrykkelig som helsepersonell med bestemt rolle.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "011-jeanett.html": {
+        "title": "Høringssvar fra Jeanett – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen ber om satsing på beredskap slik at akuttmottak i hele landet kan ta imot skadde ved krise og krig. Hun ønsker færre ledere og mer satsing på ansatte i pasientnært arbeid, samt bedre arbeidstidsordninger og lønn for å beholde erfarne sykepleiere og leger.",
+        "subject": [
+          "helseberedskap",
+          "akuttmottak",
+          "ledelse",
+          "arbeidstid",
+          "rekruttering og beholdning"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "risk_or_security"
+        ]
+      }
+    }
+  },
+  "012": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort innspill fra innbygger uten oppgitt yrkesrolle.",
+    "metadata_confidence": "high",
+    "documents": {
+      "012-jim-van-dijk.html": {
+        "title": "Høringssvar fra Jim van Dijk – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen ønsker færre direktører og flere ansatte i pasientarbeid, og mener foretaksmodellen bør skrotes. Han kritiserer at sykehus må betale renter til staten.",
+        "subject": [
+          "helseforetaksmodellen",
+          "ledelse",
+          "sykehusfinansiering",
+          "ressursbruk"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "organizational_or_governance",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "013": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: skriver som innbygger og småbarnsforelder i en kommune.",
+    "metadata_confidence": "high",
+    "documents": {
+      "013-jorn-atle-brattli.html": {
+        "title": "Høringssvar fra Jørn Atle Brattli – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen er sterkt kritisk til forslaget om å overføre ansvaret for legevakt og legevaktsentraler fra kommunene til spesialisthelsetjenesten. Han viser til risiko for sentralisering, lengre reisevei, svekket portvaktfunksjon og økt press på akuttmottak, og advarer mot digitale mellomledd som kan forsinke fysisk undersøkelse av akutt syke barn.",
+        "subject": [
+          "legevakt",
+          "sentralisering",
+          "digital førstelinje",
+          "akuttberedskap",
+          "barn",
+          "kommunalt ansvar"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "risk_or_security",
+          "organizational_or_governance",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "014": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: oppgir lang erfaring fra arbeid ved sykehus og forskning på økonomistyring, men skriver ikke som helsepersonell eller på vegne av en institusjon.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "014-karl-saebjorn-molne-kjollesdal-5.html": {
+        "title": "Høringssvar fra Karl Sæbjørn Molne Kjøllesdal – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen anbefaler å skille drift og investering, redusere antall organisatoriske nivåer, øke den demokratiske styringen av sykehusene og bruke mer rammefinansiering og mindre kompleks aktivitetsbasert finansiering. Han støtter å fjerne de regionale helseforetakene, beholde sykehusene som egne rettssubjekter med lokalt oppnevnte styrer og innføre en nasjonal sykehusplan for investeringer, og viser til fire vedlagte studier.",
+        "subject": [
+          "sykehusstyring",
+          "økonomistyring",
+          "finansiering",
+          "regionale helseforetak",
+          "investeringer",
+          "demokratisk styring"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "organizational_or_governance",
+          "economic_or_financial",
+          "recommendation",
+          "empirical_evidence"
+        ]
+      },
+      "014-karl-saebjorn-molne-kjollesdal.pdf": {
+        "title": "Effekter av reformer på økonomiske resultater: En komparativ studie av to nordiske universitetssykehus – vedlegg til høringssvar fra Karl Sæbjørn Molne Kjøllesdal",
+        "abstract": "Studien sammenligner budsjettavvik og økonomiske resultater ved Oslo universitetssykehus og Karolinska over perioden 2009–2021. Den finner at budsjettkontrollen ved det norske sykehuset er bedret, mens avvikene ved det svenske varierer mer, og konkluderer med at bedre økonomistyring handler mindre om reformer og mer om koordinering innenfor den hierarkiske strukturen.",
+        "subject": [
+          "økonomistyring",
+          "budsjettkontroll",
+          "sykehusreformer",
+          "komparativ studie",
+          "universitetssykehus"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "research_or_method",
+          "empirical_evidence",
+          "economic_or_financial",
+          "evaluation_or_effects"
+        ]
+      },
+      "014-karl-saebjorn-molne-kjollesdal-2.pdf": {
+        "title": "Design av kontrollsystem – valg av modell for å knytte finansielt ansvar til organisatoriske enheter i norsk sykehus – vedlegg til høringssvar fra Karl Sæbjørn Molne Kjøllesdal",
+        "abstract": "Studien undersøker hva kliniske enheter i et stort norsk sykehus holdes finansielt ansvarlig for. Den konkluderer med at det finansielle ansvaret er uklart, at det er risiko ved å eksperimentere med ansvarsmodeller, og at det trengs normer for god formuesforvaltning.",
+        "subject": [
+          "økonomistyring",
+          "ansvarsmodeller",
+          "kliniske enheter",
+          "formuesforvaltning",
+          "sykehus"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "research_or_method",
+          "empirical_evidence",
+          "economic_or_financial",
+          "organizational_or_governance"
+        ]
+      },
+      "014-karl-saebjorn-molne-kjollesdal-3.pdf": {
+        "title": "Allmenningens forbannelse, svarte svaner og økonomisk styring av norske sykehus – vedlegg til høringssvar fra Karl Sæbjørn Molne Kjøllesdal",
+        "abstract": "Artikkelen analyserer den interne styringsmodellen i et stort norsk sykehus under fast bevilgning og aktivitetsbaserte inntektsmodeller. Den illustrerer risiko for selvisk beslutningstaking og reiser spørsmål om behov for bedre styringsinformasjon eller justering av den interne styringsmodellen.",
+        "subject": [
+          "økonomistyring",
+          "intern styring",
+          "aktivitetsbasert finansiering",
+          "sykehus",
+          "budsjett"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "research_or_method",
+          "empirical_evidence",
+          "economic_or_financial",
+          "organizational_or_governance"
+        ]
+      },
+      "014-karl-saebjorn-molne-kjollesdal-4.pdf": {
+        "title": "Styring av og i sykehus – hva har regnskap med det å gjøre? – vedlegg til høringssvar fra Karl Sæbjørn Molne Kjøllesdal",
+        "abstract": "Artikkelen drøfter regnskapets rolle i styringen av offentlige sykehus etter helsereformen i 2001. Data fra et stort norsk sykehus viser at balansering av drift og investering er krevende og at drift prioriteres, og forfatteren etterlyser evaluering og mer forskning.",
+        "subject": [
+          "regnskap",
+          "sykehusstyring",
+          "helsereformen 2001",
+          "drift og investering",
+          "evaluering"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "research_or_method",
+          "empirical_evidence",
+          "economic_or_financial",
+          "evaluation_or_effects"
+        ]
+      }
+    }
+  },
+  "015": {
+    "agent_type": "Organization",
+    "stakeholder_category": "naeringsliv",
+    "category_basis": "naeringsliv: Kernel AS er et e-helseselskap og morselskap for leverandører av journalsystemer, ikke en tjenesteyter.",
+    "metadata_confidence": "high",
+    "documents": {
+      "015-kernel-as.pdf": {
+        "title": "Høringssvar fra Kernel AS – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Kernel mener utvalgets beskrivelse av digitaliseringen er delvis utdatert fordi kommunene nå fornyer journalsystemene raskt, og advarer mot regionale IKT-virksomheter for kommuner og sykehus og et utvidet oppdrag for Norsk helsenett. Selskapet anbefaler at IKT-ansvaret ligger nær tjenesten, at en nasjonal delingsplattform bygger på eksisterende lagdelt arkitektur med oppslag hos kilden, at staten styrer gjennom rammer uten å konkurrere med næringen, og at ansvaret for en digital førstelinje avklares.",
+        "subject": [
+          "digitalisering",
+          "e-helse",
+          "pasientjournal",
+          "deling av helseopplysninger",
+          "ikt-organisering",
+          "leverandørmarked",
+          "digital førstelinje"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "technical_or_architectural",
+          "organizational_or_governance",
+          "recommendation",
+          "empirical_evidence",
+          "legal_or_regulatory",
+          "privacy_or_data_protection",
+          "economic_or_financial"
+        ]
+      },
+      "015-kernel-as-2.html": {
+        "title": "Følgetekst til høringssvar fra Kernel AS – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Følgetekst som presenterer Kernel-konsernet som e-helseaktør og viser til vedlagt høringssvar, som bygger på selskapets tidligere innspill om digital samhandling og e-helsepolitikk.",
+        "subject": [
+          "e-helse",
+          "digital samhandling",
+          "høringssvar"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "descriptive"
+        ]
+      }
+    }
+  },
+  "017": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: skriver som innbygger uten oppgitt yrkesrolle eller organisasjonstilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "017-lone-hansen.html": {
+        "title": "Høringssvar fra Lone Hansen – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Avsenderen støtter målet om en mer sammenhengende tjeneste, men er kritisk til at større kommuner legges til grunn som nødvendig forutsetning. Hun mener interkommunalt samarbeid, bedre arbeidsvilkår og økt bruk av teknologi bør vektlegges fremfor sentralisering og kommunesammenslåinger.",
+        "subject": [
+          "kommunestruktur",
+          "interkommunalt samarbeid",
+          "lokaldemokrati",
+          "velferdsteknologi",
+          "rekruttering"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "organizational_or_governance",
+          "recommendation",
+          "technical_or_architectural"
+        ]
+      }
+    }
+  },
+  "018": {
+    "agent_type": "Organization",
+    "stakeholder_category": "ideell_organisasjon",
+    "category_basis": "ideell_organisasjon: lokallag av en bruker- og interesseorganisasjon for psykisk helse med medlemmer med egenerfaring og pårørende.",
+    "metadata_confidence": "high",
+    "documents": {
+      "018-mental-helse-nordreisa.pdf": {
+        "title": "Høringssvar fra Mental Helse Nordreisa – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Lokallaget støtter nærhelsereformen, men krever at psykisk helse og rus blir obligatorisk innhold, at døgnkapasiteten styrkes lokalt med døgnstøttesenger etter Valdres-modellen og at brukerstyrte senger sikres. Det ber om at avstand, tvangsbruk og lokal legevakt vurderes før tjenester flyttes, at brukerrepresentasjon lovfestes i strategiske helseutvalg og regionalt, og at rehabilitering omfatter psykisk helse.",
+        "subject": [
+          "psykisk helse",
+          "rus",
+          "nærhelsetjenester",
+          "døgnplasser",
+          "brukermedvirkning",
+          "distrikt",
+          "rehabilitering"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "recommendation",
+          "organizational_or_governance",
+          "legal_or_regulatory"
+        ]
+      },
+      "018-mental-helse-nordreisa-2.html": {
+        "title": "Følgetekst til høringssvar fra Mental Helse Nordreisa – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Følgetekst som viser til vedlagt høringssvar og oppsummerer hovedpunktene: psykisk helse og rus som obligatorisk innhold i nærhelsetjenestene, lokal døgnkapasitet og brukerstyrte senger, hensyn til avstand og legevakt, lovfestet brukerrepresentasjon og rehabilitering som omfatter psykisk helse.",
+        "subject": [
+          "psykisk helse",
+          "nærhelsetjenester",
+          "brukerstyrte senger",
+          "brukermedvirkning"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "019": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: navngitt enkeltperson som skriver uten ? oppgi yrkesrolle eller organisasjonstilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "019-nina-skoglund.html": {
+        "title": "H?ringssvar fra Nina Skoglund ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen er kritisk til at reformen ikke avvikler helseforetaksmodellen, og frykter en utvikling mot forsikringsbasert helsetjeneste. Hun ber om at reformen droppes, at innsatsstyrt finansiering (NPM) avvikles og at sykehusene f?r mer midler.",
+        "subject": [
+          "foretaksmodellen",
+          "sykehusfinansiering",
+          "helsereform",
+          "new public management",
+          "kommune?konomi"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance",
+          "economic_or_financial",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "020": {
+    "agent_type": "Organization",
+    "stakeholder_category": "ideell_organisasjon",
+    "category_basis": "ideell_organisasjon: frivillig interesseorganisasjon som arbeider for godt lydmilj?.",
+    "metadata_confidence": "high",
+    "documents": {
+      "020-norsk-forening-mot-stoy.pdf": {
+        "title": "H?ringssvar fra Norsk forening mot st?y ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Foreningen p?peker at utredningen ikke omtaler st?y og lydmilj?, og ber om at st?y inng?r i folkehelsearbeidet. Den foresl?r at st?y nevnes uttrykkelig i kommunenes oversikt etter folkehelseloven, at st?yretningslinjer legges til grunn ved planlegging av helsebygg og at stille omr?der sikres.",
+        "subject": [
+          "st?y",
+          "lydmilj?",
+          "folkehelse",
+          "arealplanlegging",
+          "helsebygg",
+          "forebygging"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "empirical_evidence",
+          "economic_or_financial",
+          "proposal_or_measure",
+          "legal_or_regulatory",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "021": {
+    "agent_type": "Organization",
+    "stakeholder_category": "ideell_organisasjon",
+    "category_basis": "ideell_organisasjon: landsdekkende pasientorganisasjon for personer med lymf?dem og lip?dem.",
+    "metadata_confidence": "high",
+    "documents": {
+      "021-norsk-lymfodem-og-lipodemforbund.html": {
+        "title": "H?ringssvar fra Norsk lymf?dem- og lip?demforbund ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Forbundet st?tter m?let om en mer sammenhengende helsetjeneste og n?rhelsemodellen, men ber om at reformen ivaretar pasienter med kroniske tilstander som trenger langvarig, tverrfaglig oppf?lging. Det etterlyser likeverdig tilgang uavhengig av bosted og ?konomi, tydeligere ansvarsfordeling, styrket rehabilitering og fysioterapi, ?kt kompetanse om lymf?dem og lip?dem og systematisk brukermedvirkning.",
+        "subject": [
+          "lymf?dem",
+          "lip?dem",
+          "kroniske sykdommer",
+          "rehabilitering",
+          "samhandling",
+          "brukermedvirkning",
+          "likeverdige tjenester"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "recommendation",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "022": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en pasient eller p?r?rende som oppgir ? v?re l?rer, ikke helsepersonell.",
+    "metadata_confidence": "high",
+    "documents": {
+      "022-person-som-ikke-har-oppgitt-navn-104706.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-022) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen mener spesialister b?r kobles tidlig og samarbeide direkte ved utredning av pasienter med sammensatte symptomer, i stedet for at fastlegen m? koordinere enkeltvise henvisninger. Det etterlyses et bel?nningssystem som gir fastlegen tid til for- og etterarbeid.",
+        "subject": [
+          "utredning",
+          "spesialisthelsetjenesten",
+          "fastlege",
+          "samhandling",
+          "sjeldne sykdommer"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "proposal_or_measure",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "023": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? helsepersonell (trolig sykepleier i direkte pasientarbeid).",
+    "metadata_confidence": "high",
+    "documents": {
+      "023-person-som-ikke-har-oppgitt-navn-234192.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-023) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber om at de som har direkte pasientkontakt prioriteres gjennom h?yere l?nn, bedre turnusordninger og ?kt bemanning, for ? styrke rekruttering og redusere sykefrav?r. Det foresl?s kutt i lederstillinger og at ledere og politikere arbeider som ordin?rt personell i en periode.",
+        "subject": [
+          "l?nn",
+          "bemanning",
+          "rekruttering",
+          "turnus",
+          "ledelse"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "proposal_or_measure",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "024": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en ansatt i helsetjenesten, men dette er usikkert.",
+    "metadata_confidence": "high",
+    "documents": {
+      "024-person-som-ikke-har-oppgitt-navn-241211.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-024) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen foresl?r h?yere l?nn for ? bedre rekrutteringen, flere hele stillinger og parkering for ansatte.",
+        "subject": [
+          "l?nn",
+          "rekruttering",
+          "heltidsstillinger",
+          "arbeidsvilk?r"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure"
+        ]
+      }
+    }
+  },
+  "025": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder muligens p? en ansatt i helsetjenesten, men dette er usikkert.",
+    "metadata_confidence": "high",
+    "documents": {
+      "025-person-som-ikke-har-oppgitt-navn-263677.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-025) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen mener helseministeren b?r sp?rre de ansatte som jobber tett p? pasientene, fordi de kjenner utfordringene og vet hva som skal til for ? forbedre helsetjenesten.",
+        "subject": [
+          "medvirkning",
+          "ansatte",
+          "helsetjenesten",
+          "forbedringsarbeid"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "026": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder muligens p? en ansatt i helsetjenesten (?jobber p? gulvet?), men dette er usikkert.",
+    "metadata_confidence": "high",
+    "documents": {
+      "026-person-som-ikke-har-oppgitt-navn-274417.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-026) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber myndighetene lytte til folket og de som jobber p? gulvet, og mener lederstillinger og konsulentbruk b?r kuttes for ? gjenvinne tillit.",
+        "subject": [
+          "ledelse",
+          "konsulentbruk",
+          "tillit",
+          "lederl?nninger"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "proposal_or_measure"
+        ]
+      }
+    }
+  },
+  "027": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson opptatt av distriktene.",
+    "metadata_confidence": "high",
+    "documents": {
+      "027-person-som-ikke-har-oppgitt-navn-282712.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-027) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber om at lokalsykehusene bevares og at bygdesamfunnene, ikke bare de st?rre byene, blir spurt om hva de trenger.",
+        "subject": [
+          "lokalsykehus",
+          "distrikt",
+          "sykehusstruktur"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "028": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet gir ikke tydelige holdepunkter for avsenderens rolle.",
+    "metadata_confidence": "high",
+    "documents": {
+      "028-person-som-ikke-har-oppgitt-navn-291217.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-028) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen mener sykehusstrukturen m? endres, antall ledere og lederl?nninger i foretakene reduseres, og at det m? satses p? forebygging og rehabilitering. Det foresl?s h?yere l?nn til sykepleiere for ? bedre rekruttering.",
+        "subject": [
+          "sykehusstruktur",
+          "ledelse",
+          "forebygging",
+          "rehabilitering",
+          "sykepleierl?nn"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "029": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson engasjert for fysisk rehabilitering.",
+    "metadata_confidence": "high",
+    "documents": {
+      "029-person-som-ikke-har-oppgitt-navn-313339.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-029) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen er bekymret for at rehabiliteringstilbudet i Oslo svekkes gjennom nedleggelse av avdelinger og omorganisering til helsehus, og advarer mot ? bygge ned tilbud som fungerer godt for pasientene.",
+        "subject": [
+          "rehabilitering",
+          "amputasjon",
+          "helsehus",
+          "oslo",
+          "nedleggelse"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "030": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson (innbygger i Stavanger-regionen).",
+    "metadata_confidence": "high",
+    "documents": {
+      "030-person-som-ikke-har-oppgitt-navn-353057.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-030) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen er bekymret for sykehuset i Stavanger-regionen og kritiserer at sykehus m? finansiere bygg med l?n fra staten og betale av driftsmidlene. Foretaksmodellen beskrives som uholdbar.",
+        "subject": [
+          "sykehusfinansiering",
+          "foretaksmodellen",
+          "l?n",
+          "sykehusbygg",
+          "stavanger"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "economic_or_financial",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "031": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson.",
+    "metadata_confidence": "high",
+    "documents": {
+      "031-person-som-ikke-har-oppgitt-navn-371617.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-031) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber regjeringen avvikle foretaksmodellen og kritiserer at sykehus betaler renter til egen eier. Det foresl?s en nasjonal ekspertgruppe for sykehusbygging og at man ser til andre europeiske systemer.",
+        "subject": [
+          "foretaksmodellen",
+          "sykehusbygg",
+          "sykehusfinansiering",
+          "renter",
+          "nasjonal styring"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "proposal_or_measure",
+          "economic_or_financial",
+          "organizational_or_governance"
+        ]
+      }
+    }
+  },
+  "032": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en person med s?rlig kjennskap til situasjonen for utenlandske sykepleiere, muligens selv utenlandsk sykepleier, men dette oppgis ikke.",
+    "metadata_confidence": "high",
+    "documents": {
+      "032-person-som-ikke-har-oppgitt-navn-441163.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-032) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber om tydeligere og mer fleksibelt regelverk slik at utenlandske sykepleiere med norsk autorisasjon og oppholdstillatelse som fagl?rt kan ta tilleggsarbeid hos flere arbeidsgivere. Dette begrunnes med personellmangel og h?ye kostnader ved vikarbyr?er, og det foresl?s konkrete regelverksendringer og bedre samordning mellom departementer og UDI innenfor forsvarlige rammer.",
+        "subject": [
+          "utenlandske sykepleiere",
+          "oppholdstillatelse",
+          "flere arbeidsgivere",
+          "vikarbyr?",
+          "bemanning",
+          "utlendingsregelverk"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "empirical_evidence",
+          "proposal_or_measure",
+          "legal_or_regulatory",
+          "economic_or_financial",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "033": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson, muligens ansatt (?vi skal redde liv?), men dette er usikkert.",
+    "metadata_confidence": "high",
+    "documents": {
+      "033-person-som-ikke-har-oppgitt-navn-481372.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-033) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber om hjelpetiltak for Helse Stavanger og mener ledelsen i helsetjenesten ikke b?r ha s? h?ye l?nninger.",
+        "subject": [
+          "helse stavanger",
+          "lederl?nninger",
+          "sykehus?konomi"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "034": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson.",
+    "metadata_confidence": "high",
+    "documents": {
+      "034-person-som-ikke-har-oppgitt-navn-504763.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-034) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen ber om at Stavanger universitetssjukehus reddes, at foretaksmodellen skrotes og at foresl?tte kutt ikke gjennomf?res fordi de anses som uforsvarlige.",
+        "subject": [
+          "stavanger universitetssjukehus",
+          "foretaksmodellen",
+          "nedskj?ringer",
+          "forsvarlighet"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "035": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? privatpersoner som skriver som pasient og p?r?rende.",
+    "metadata_confidence": "high",
+    "documents": {
+      "035-person-som-ikke-har-oppgitt-navn-514152.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-035) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderne beskriver erfaringer med svangerskapstap og lang ventetid p? behandling, og ber om at behandling ved missed abortion regnes som hastebehandling, bedre informasjon om rettigheter og private alternativer, og lovfestet oppf?lging med psykisk helsehjelp etter svangerskapstap og f?dsel. De ber ogs? om informasjon om h?ndtering av fosteret uansett svangerskapsuke, bruk av kvalifisert tolk, styrket p?r?renderolle, tilstrekkelig kapasitet og mer vekt p? kommunikasjon i helsepersonellutdanningen.",
+        "subject": [
+          "svangerskapstap",
+          "ventetid",
+          "psykisk helsehjelp",
+          "tolk",
+          "p?r?rende",
+          "kvinnehelse",
+          "helsepersonellutdanning"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement",
+          "proposal_or_measure",
+          "legal_or_regulatory"
+        ]
+      }
+    }
+  },
+  "036": {
+    "agent_type": "Agent",
+    "stakeholder_category": "anonym",
+    "category_basis": "anonym: innholdet tyder p? en privatperson.",
+    "metadata_confidence": "high",
+    "documents": {
+      "036-person-som-ikke-har-oppgitt-navn-521246.html": {
+        "title": "H?ringssvar fra anonym avsender (HNOU12-036) ? NOU 2026: 12 ?n helsetjeneste",
+        "abstract": "Avsenderen mener tilbudet innen psykisk helse m? styrkes med flere d?gnplasser og mulighet for lengre opphold, ettersom poliklinisk behandling ikke fungerer for alle.",
+        "subject": [
+          "psykisk helse",
+          "d?gnplasser",
+          "innleggelse",
+          "poliklinikk"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "need_or_requirement"
+        ]
+      }
+    }
+  },
+  "037": {
+    "agent_type": "Organization",
+    "stakeholder_category": "ideell_organisasjon",
+    "category_basis": "ideell_organisasjon: Pårørendeunionen er en organisasjon som representerer pårørende og skriver på vegne av styret.",
+    "metadata_confidence": "high",
+    "documents": {
+      "037-parorendeunionen.pdf": {
+        "title": "Høringssvar fra Pårørendeunionen – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Pårørendeunionen støtter målet om bærekraftige og sammenhengende tjenester og anbefaler tiltak for rekruttering og kvalifisering av helsepersonell, blant annet statlige tilskudd, bruk av pensjonert og utenlandsutdannet helsepersonell. Organisasjonen vil styrke brukermedvirkning og systematisk involvering av pårørende, tilsyn og rettssikkerhet for sårbare grupper, digital informasjonsdeling og finansieringsmodeller som skiller investeringer fra drift.",
+        "subject": [
+          "pårørende",
+          "brukermedvirkning",
+          "rekruttering",
+          "pasientsikkerhet",
+          "rettssikkerhet",
+          "samhandling",
+          "finansiering"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation",
+          "proposal_or_measure",
+          "legal_or_regulatory",
+          "organizational_or_governance",
+          "economic_or_financial",
+          "technical_or_architectural"
+        ]
+      }
+    }
+  },
+  "038": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort innspill fra enkeltperson uten oppgitt rolle eller tilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "038-ragnar-larsen.html": {
+        "title": "Høringssvar fra Ragnar Larsen – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen mener finansiering av nye sykehusbygg aldri må gå ut over driftsbudsjettet, fordi dette svekker tjenester og arbeidsforhold, og ber om at dagens finansieringsmodell skrotes.",
+        "subject": [
+          "sykehusfinansiering",
+          "sykehusbygg",
+          "driftsbudsjett",
+          "helsepersonell"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "economic_or_financial",
+          "problem_or_challenge"
+        ]
+      }
+    }
+  },
+  "039": {
+    "agent_type": "Person",
+    "stakeholder_category": "helsepersonell",
+    "category_basis": "helsepersonell: presenterer seg som pensjonert sykepleier og tidligere 1. lektor i sykepleie og bygger innspillet på egen faglig erfaring, selv om innlegget er «helt på eget ansvar»; skriver også med pasient- og pårørendeerfaring.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "039-randi-gunveig-bratland.pdf": {
+        "title": "Høringssvar fra Randi Gunveig Bratland – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen drøfter kvalitet i sykehusene og peker på knapp sykepleierbemanning, behov for egne kjøkken, laboratorier og røntgen, sosionomtjeneste og streng kontroll med pasientopplysninger. Hun er kritisk til nærhelsemodellen og ambulering av sykehuspersonell, vil ha tydelige skiller og egne budsjetter for sykehus og kommuner, etterlyser en ny reform i psykisk helsevern og foreslår at fylkeskommunene overtar lokalsykehusene mens staten beholder regionsykehusene.",
+        "subject": [
+          "sykehuskvalitet",
+          "sykepleiebemanning",
+          "nærhelsemodell",
+          "psykisk helsevern",
+          "fylkeskommunalt sykehuseierskap",
+          "ferdigbehandlede pasienter"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance",
+          "proposal_or_measure",
+          "privacy_or_data_protection",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "040": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort innspill fra enkeltperson uten oppgitt rolle.",
+    "metadata_confidence": "high",
+    "documents": {
+      "040-randi-merete-moe.html": {
+        "title": "Høringssvar fra Randi Merete Moe – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen foreslår å redusere antall ledere og deres lønn og bruke midlene på flere ansatte i direkte pleie.",
+        "subject": [
+          "ledelse",
+          "lederlønninger",
+          "bemanning",
+          "pleie"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure"
+        ]
+      }
+    }
+  },
+  "041": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: enkeltperson som skriver som innbygger i regionen uten oppgitt profesjon.",
+    "metadata_confidence": "high",
+    "documents": {
+      "041-reidi-halsan.html": {
+        "title": "Høringssvar fra Reidi Halsan – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen krever at akuttfunksjonen tilbakeføres til sykehuset i Mosjøen, med henvisning til beredskap, sårbar infrastruktur, vær og lange avstander for befolkningen i regionen.",
+        "subject": [
+          "akuttberedskap",
+          "lokalsykehus",
+          "mosjøen",
+          "beredskap",
+          "geografi"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "risk_or_security"
+        ]
+      }
+    }
+  },
+  "042": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: skriver som pasient selv rammet av senfølger etter covid-19 og som medlem av Norsk Covidforening, ikke på vegne av foreningen.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "042-richard-havstein.pdf": {
+        "title": "Høringssvar fra Richard Havstein – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen ber om en nasjonal satsing og handlingsplan for senfølger etter covid-19 (long covid), med nasjonalt (eventuelt digitalt) kompetansesenter, tverrfaglige kommunale team, regionale spesialistmiljøer og felles nasjonale standarder. Han vektlegger sammenhengende pasientforløp, økt forskning og reell brukermedvirkning.",
+        "subject": [
+          "long covid",
+          "senfølger etter covid-19",
+          "kompetansesenter",
+          "pasientforløp",
+          "forskning",
+          "brukermedvirkning"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "proposal_or_measure",
+          "recommendation",
+          "organizational_or_governance",
+          "research_or_method"
+        ]
+      }
+    }
+  },
+  "043": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort innspill fra enkeltperson uten oppgitt rolle.",
+    "metadata_confidence": "high",
+    "documents": {
+      "043-roar-hegg-larsen.html": {
+        "title": "Høringssvar fra Roar Hegg Larsen – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen foreslår at enkelte peptider og lignende stoffer som brukes i USA, bør vurderes tatt i medisinsk bruk mot kroniske sykdommer.",
+        "subject": [
+          "legemidler",
+          "peptider",
+          "kroniske sykdommer",
+          "behandlingsmetoder"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure"
+        ]
+      }
+    }
+  },
+  "044": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: enkeltperson som gir innspill uten å oppgi profesjon eller tilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "044-ruta-kjeldal.html": {
+        "title": "Høringssvar fra Ruta Kjeldal – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen støtter målet om en sammenhengende helsetjeneste og ber om en helhetlig forståelse av mennesket med vekt på forskningen om belastende barndomserfaringer (ACE). Hun foreslår mer forebygging og tidlig hjelp, styrket traumekompetanse om vold og overgrep, obligatorisk veiledning for ansatte og større valgfrihet i behandling, inkludert flere avtaler med private behandlere.",
+        "subject": [
+          "traumekompetanse",
+          "forebygging",
+          "vold og overgrep",
+          "veiledning",
+          "valgfrihet",
+          "psykisk helse"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "empirical_evidence",
+          "proposal_or_measure",
+          "need_or_requirement"
+        ]
+      }
+    }
+  },
+  "045": {
+    "agent_type": "Organization",
+    "stakeholder_category": "kommunesektor",
+    "category_basis": "kommunesektor: dokumentet viser at avsender er Rådet for personer med funksjonsnedsettelse i Nordland, et lovpålagt medvirkningsorgan i Nordland fylkeskommune (registrert som fylkeskommune); innholdet er interessebasert, så ideell_organisasjon eller offentlig_forvaltning kunne også vært vurdert.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "045-radet-for-personer-med-funksjonsnedsettelse.html": {
+        "title": "Høringssvar fra Rådet for personer med funksjonsnedsettelse – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Rådet støtter ambisjonen om sammenhengende tjenester, men krever at reformen vurderes ut fra konsekvenser for personer med funksjonsnedsettelse og geografisk tilgjengelighet i distriktene. Rådet vil at nye kommunale oppgaver følges av ressurser, at koordinering, habilitering og rehabilitering styrkes, at CRPD legges til grunn, og at brukermedvirkning, universelt utformet digitalisering, fleksible løsninger for små kommuner og tannhelse ivaretas.",
+        "subject": [
+          "funksjonsnedsettelse",
+          "nærhelsemodell",
+          "habilitering",
+          "rehabilitering",
+          "brukermedvirkning",
+          "universell utforming",
+          "distrikt"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "need_or_requirement",
+          "recommendation",
+          "legal_or_regulatory",
+          "organizational_or_governance",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "046": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort faglig innspill om sårbehandling, men innsenderen oppgir ikke at hun skriver som helsepersonell.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "046-siri-twijnstra.html": {
+        "title": "Høringssvar fra Siri Twijnstra – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen mener sårbehandling må få en sentral plass i den nye helsetjenesten, fordi vanskelig tilhelende sår krever tverrfaglig samarbeid og riktig behandling tidlig kan spare kostnader.",
+        "subject": [
+          "sårbehandling",
+          "tverrfaglig samarbeid",
+          "kostnader",
+          "kronisk sår"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "need_or_requirement",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "047": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: kort innspill fra enkeltperson uten oppgitt rolle.",
+    "metadata_confidence": "high",
+    "documents": {
+      "047-sonja-risa.html": {
+        "title": "Høringssvar fra Sonja Risa – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen foreslår å slette sykehusgjelden, legge ned Beslutningsforum, ansette flere, at staten overtar driften av sykehusene og at ventetiden på CT reduseres.",
+        "subject": [
+          "sykehusgjeld",
+          "beslutningsforum",
+          "ventetid",
+          "bemanning",
+          "sykehusdrift"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "048": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: pensjonist med bakgrunn fra næringsliv og høyskoleundervisning som skriver i eget navn (registrert som ugruppert svar).",
+    "metadata_confidence": "high",
+    "documents": {
+      "048-stein-erik-wendel.pdf": {
+        "title": "Høringssvar fra Stein-Erik Wendel – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen mener utredningen legger for liten vekt på forebygging og befolkningens egeninnsats innen fysisk aktivitet, kosthold og livsstil. Med henvisning til beregninger fra blant annet Helsedirektoratet og OECD, underernæring blant eldre, sosiale helseforskjeller og erfaringer fra røykeloven foreslår han en nasjonal forebyggingsreform med konkrete tiltak for trening, ernæring og sosial kontakt, særlig for eldre.",
+        "subject": [
+          "forebygging",
+          "folkehelse",
+          "fysisk aktivitet",
+          "ernæring",
+          "eldre",
+          "sosiale helseforskjeller"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "empirical_evidence",
+          "proposal_or_measure",
+          "economic_or_financial",
+          "goal_or_outcome"
+        ]
+      }
+    }
+  },
+  "049": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: enkeltperson som leverer et selvstendig innspill uten oppgitt profesjon eller tilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "049-synnove-sondergaard.html": {
+        "title": "Høringssvar fra Synnøve Søndergaard – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen foreslår en reell rett til institusjonsplass ut fra faglig dokumentert behov, tryggere utskrivning fra sykehus og kommunale helsetun finansiert med øremerkede Husbank-lån. Hun vil at staten finansierer sykehusbygg og drift direkte med redusert administrasjon, stiller tydelige krav til norsk språkkompetanse av hensyn til pasientsikkerhet, og at reformen måles på pasientenes situasjon.",
+        "subject": [
+          "institusjonsplass",
+          "helsetun",
+          "utskrivning",
+          "sykehusfinansiering",
+          "språkkrav",
+          "pasientsikkerhet"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure",
+          "economic_or_financial",
+          "organizational_or_governance",
+          "need_or_requirement",
+          "evaluation_or_effects"
+        ]
+      }
+    }
+  },
+  "050": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: tidligere saksbehandler innen helseberedskap; dette er forvaltningserfaring, ikke helsepersonellrolle.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "050-thomas-johansen-tidligere-saksbehandler-innenfor-helsebereds.html": {
+        "title": "Høringssvar fra Thomas Johansen (tidligere saksbehandler innenfor helseberedskap) – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen mener at strategiske helseutvalg må få samfunnssikkerhet og beredskap, inkludert sivil-militært samarbeid og vertslandsstøtte, inn i mandatet, og at fylkeskommunene bør involveres i samarbeidet.",
+        "subject": [
+          "helseberedskap",
+          "samfunnssikkerhet",
+          "strategiske helseutvalg",
+          "sivil-militært samarbeid",
+          "fylkeskommune"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "risk_or_security",
+          "organizational_or_governance",
+          "recommendation"
+        ]
+      }
+    }
+  },
+  "051": {
+    "agent_type": "Person",
+    "stakeholder_category": "privatperson",
+    "category_basis": "privatperson: enkeltperson som skriver i eget navn uten oppgitt profesjon eller tilknytning.",
+    "metadata_confidence": "high",
+    "documents": {
+      "051-torbjorn-rodal.html": {
+        "title": "Høringssvar fra Torbjørn Rodal – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Innsenderen foreslår at staten overtar det samlede sørge-for-ansvaret for helse- og omsorgstjenestene for å sikre likeverdige tjenester uavhengig av bosted og kommuneøkonomi. Tjenestene bør fortsatt leveres lokalt, mens finansiering, kvalitetskrav og strategisk styring samles nasjonalt med tydelig demokratisk ansvar.",
+        "subject": [
+          "statlig styring",
+          "sørge-for-ansvar",
+          "likeverdige tjenester",
+          "finansiering",
+          "kommunehelsetjeneste"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "proposal_or_measure",
+          "organizational_or_governance",
+          "economic_or_financial"
+        ]
+      }
+    }
+  },
+  "052": {
+    "agent_type": "Organization",
+    "stakeholder_category": "helsetjeneste",
+    "category_basis": "helsetjeneste: Unicare Bakke er en privat rehabiliteringsinstitusjon med avtale med det offentlige og leverer spesialisert rehabilitering.",
+    "metadata_confidence": "high",
+    "documents": {
+      "052-unicare-bakke.pdf": {
+        "title": "Høringssvar fra Unicare Bakke – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Unicare Bakke anbefaler nasjonale kriterier for spesialisert rehabilitering, felles måling av rehabiliteringsresultater og planlagt overgang hjem før utskrivning. Virksomheten vil kombinere spesialisert rehabilitering med oppfølging hjemme, involvere private avtaleinstitusjoner i tjenesteutviklingen og prøve ut sammenhengende forløp i pilotprosjekter.",
+        "subject": [
+          "rehabilitering",
+          "pasientforløp",
+          "resultatmåling",
+          "private avtaleinstitusjoner",
+          "pilotprosjekt"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation",
+          "proposal_or_measure",
+          "evaluation_or_effects",
+          "implementation_or_operations"
+        ]
+      }
+    }
+  },
+  "053": {
+    "agent_type": "Organization",
+    "stakeholder_category": "kommunesektor",
+    "category_basis": "kommunesektor: avsender er Utsira kommune; dokumentene viser at «Utisra» i manifestet er en skrivefeil for Utsira.",
+    "metadata_confidence": "high",
+    "documents": {
+      "053-utisra-kommune.pdf": {
+        "title": "Saksprotokoll: Høringsuttalelse fra Utsira kommune til NOU 2026:12 «Én helsetjeneste» – vedlegg til høringssvar fra Utsira kommune",
+        "abstract": "Saksprotokoll fra formannskapets behandling, der høringsuttalelsen enstemmig ble vedtatt som kommunens uttalelse med ønske om skarpere formuleringer. Formannskapet uttaler at en sammenslåing av Utsira med andre kommuner ikke vil løse problemer i helsetjenesten.",
+        "subject": [
+          "saksprotokoll",
+          "formannskap",
+          "kommunestruktur",
+          "kommunesammenslåing"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "descriptive",
+          "organizational_or_governance"
+        ]
+      },
+      "053-utisra-kommune-2.html": {
+        "title": "Høringssvar fra Utsira kommune – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Utsira kommune støtter målet om mer sammenhengende tjenester og nærhelsetjenester, men mener kommunesammenslåing gir liten gevinst for en øykommune der geografiske utfordringer består. Kommunen vektlegger forpliktende samarbeid med spesialisthelsetjenesten gjennom veiledning, ambulante og digitale tjenester, helseberedskap og at finansiering ikke overfører oppgaver uten ressurser.",
+        "subject": [
+          "kommunestruktur",
+          "øykommune",
+          "samhandling",
+          "spesialisthelsetjeneste",
+          "beredskap",
+          "nærhelsetjenester"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "problem_or_challenge",
+          "organizational_or_governance",
+          "need_or_requirement",
+          "risk_or_security",
+          "economic_or_financial"
+        ]
+      }
+    },
+    "name": "Utsira kommune"
+  }
+}

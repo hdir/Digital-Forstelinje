@@ -1,0 +1,1516 @@
+{
+  "hearing": {
+    "id": "HORING-NOU-2026-12",
+    "title": "Høring – NOU 2026:12 Én helsetjeneste",
+    "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/",
+    "deadline": "2027-02-02",
+    "responds_to": {
+      "id": "NOU-2026-12",
+      "title": "NOU 2026: 12 Én helsetjeneste",
+      "url": "https://www.regjeringen.no/no/dokumenter/nou-2026-12/id3190350/",
+      "localPath": "background/annet/markdown/helsereformutvalget-nou202620260012000ddddocx.md"
+    }
+  },
+  "responses": [
+    {
+      "uid": "0161b074-02a9-4b8d-87ee-41219483fbb3",
+      "sender": "Abloom",
+      "listed_name": "Abloom",
+      "registered_category": "Annen frivillig organisasjon",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 1,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "02f73c96-2113-4e4a-a09a-a97bb7a83303",
+          "original_name": "Abloom_horingssvar_NOU_2026_12.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=02f73c96-2113-4e4a-a09a-a97bb7a83303",
+          "localPath": "background/horing-nou-2026-12/input/001-abloom.pdf",
+          "format": "pdf",
+          "sha256": "16633ccfa1e85ad4a0c5c659d89ff5d9d4c05a795edae410de8bfbc995f36cf6",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0161b074-02a9-4b8d-87ee-41219483fbb3",
+          "localPath": "background/horing-nou-2026-12/input/001-abloom-2.html",
+          "format": "html",
+          "sha256": "739ccbfcff179c3561ea1604c3034d50568f224bbb50472d6e15fdbf71b790cd",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0161b074-02a9-4b8d-87ee-41219483fbb3",
+      "date": "2026-11-08",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "95e97d75-60a4-44bd-b012-8de2f176c257",
+      "sender": "Arnfinn Arnesen",
+      "listed_name": "Arnfinn Arnesen",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 2,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=95e97d75-60a4-44bd-b012-8de2f176c257",
+          "localPath": "background/horing-nou-2026-12/input/002-arnfinn-arnesen.html",
+          "format": "html",
+          "sha256": "4a94c6aceb18679d6705f5265c7303aff55160ffb1d626f99ff1778edef13b74",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=95e97d75-60a4-44bd-b012-8de2f176c257",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "4c8e0ddf-55bc-420e-b610-f5112b923f18",
+      "sender": "Charlotte Hvalby",
+      "listed_name": "Charlotte Hvalby",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 3,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=4c8e0ddf-55bc-420e-b610-f5112b923f18",
+          "localPath": "background/horing-nou-2026-12/input/003-charlotte-hvalby.html",
+          "format": "html",
+          "sha256": "f58efe1cd6f3fd36b41033d0775b2577e4605dcecda52cfc3cc1fb76c85497a8",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=4c8e0ddf-55bc-420e-b610-f5112b923f18",
+      "date": "2026-11-12",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "997d2678-a484-46d1-bbaa-f3a0ce8913fe",
+      "sender": "Datatilsynet",
+      "listed_name": "Datatilsynet",
+      "registered_category": "Annen offentlig etat",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 4,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "623542ad-254b-401e-9e6f-88842b9af0bd",
+          "original_name": "Høringsuttalelse - NOU 2026_ 12 Én helsetjeneste.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=623542ad-254b-401e-9e6f-88842b9af0bd",
+          "localPath": "background/horing-nou-2026-12/input/004-datatilsynet.pdf",
+          "format": "pdf",
+          "sha256": "c1298d28f0b78d1a032f591d12dd5ac64864307b4b6fafe0caedc62a65656556",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=997d2678-a484-46d1-bbaa-f3a0ce8913fe",
+      "date": "2026-11-11",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "e3871591-e704-4883-9438-d6b1e976acb0",
+      "sender": "Direktoratet for byggkvalitet",
+      "listed_name": "Direktoratet for byggkvalitet (uten merknader)",
+      "registered_category": "Annen offentlig etat",
+      "listed_response_type": "Uten merknad",
+      "direct_file_url": null,
+      "number": 5,
+      "first_seen": "2026-12-14",
+      "documents": [],
+      "on_address_list": true,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=e3871591-e704-4883-9438-d6b1e976acb0",
+      "date": "2026-12-04",
+      "response_type": "Uten merknad",
+      "status": "no_content"
+    },
+    {
+      "uid": "8addc3ef-d5bd-4743-b55f-708312cbbcd5",
+      "sender": "Else Judith Håland",
+      "listed_name": "Else Judith Håland",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 6,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=8addc3ef-d5bd-4743-b55f-708312cbbcd5",
+          "localPath": "background/horing-nou-2026-12/input/006-else-judith-haland.html",
+          "format": "html",
+          "sha256": "3c3db6a8f74e375c1bdc2794e779e797c12dfc3c70f4e4d4829d20cc410ccad3",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=8addc3ef-d5bd-4743-b55f-708312cbbcd5",
+      "date": "2026-11-29",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "cfd6664d-2237-4215-b51d-5b900bed3706",
+      "sender": "Forsvarets Seniorforbund avd Hamar",
+      "listed_name": "Forsvarets Seniorforbund avd Hamar",
+      "registered_category": "Annen",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 7,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "6d4c9666-56b7-442a-aa14-5f3fcbcfb98d",
+          "original_name": "FSF_Hamar_horingsuttalelse_NOU_2026_12 - oppdatert pr 021226.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=6d4c9666-56b7-442a-aa14-5f3fcbcfb98d",
+          "localPath": "background/horing-nou-2026-12/input/007-forsvarets-seniorforbund-avd-hamar.pdf",
+          "format": "pdf",
+          "sha256": "87b8892b2102243ae9595e2596ff6e479e980162147db82e194d88ed6cd316c0",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=cfd6664d-2237-4215-b51d-5b900bed3706",
+          "localPath": "background/horing-nou-2026-12/input/007-forsvarets-seniorforbund-avd-hamar-2.html",
+          "format": "html",
+          "sha256": "df623a3a484a52f6c011b0c1b7d012d1859f8e88cb1f0c77a8befa943bba65fc",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=cfd6664d-2237-4215-b51d-5b900bed3706",
+      "date": "2026-12-02",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "d6ecdd13-d436-480c-a452-0c82a6c8a7c8",
+      "sender": "Gro Westerhagen Ilseng",
+      "listed_name": "Gro Westerhagen Ilseng",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 8,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=d6ecdd13-d436-480c-a452-0c82a6c8a7c8",
+          "localPath": "background/horing-nou-2026-12/input/008-gro-westerhagen-ilseng.html",
+          "format": "html",
+          "sha256": "747e1f437312b9a2710c1614cf6d1b4abb67d2c244974d49f8a12cae1e48a396",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=d6ecdd13-d436-480c-a452-0c82a6c8a7c8",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "0ae26ef7-4da3-40df-8d03-749ec9278916",
+      "sender": "Gry Sande",
+      "listed_name": "Gry Sande",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 9,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0ae26ef7-4da3-40df-8d03-749ec9278916",
+          "localPath": "background/horing-nou-2026-12/input/009-gry-sande.html",
+          "format": "html",
+          "sha256": "2a2939ddfc9907a04c0753f1ef05ad21258261673ad4d6a66ef7e1fe73650287",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0ae26ef7-4da3-40df-8d03-749ec9278916",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "9abebc22-bc69-4b81-828b-74e3ca5b295c",
+      "sender": "Ingrid Marie Reppen",
+      "listed_name": "Ingrid Marie Reppen",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 10,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9abebc22-bc69-4b81-828b-74e3ca5b295c",
+          "localPath": "background/horing-nou-2026-12/input/010-ingrid-marie-reppen.html",
+          "format": "html",
+          "sha256": "f08ca005136b6d0279113646ef341599bfa50cbccd0ff739b588a0eebf883055",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9abebc22-bc69-4b81-828b-74e3ca5b295c",
+      "date": "2026-12-10",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "14bee87a-9d33-495f-b246-6c8f2886b5a9",
+      "sender": "Jeanett",
+      "listed_name": "Jeanett",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 11,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=14bee87a-9d33-495f-b246-6c8f2886b5a9",
+          "localPath": "background/horing-nou-2026-12/input/011-jeanett.html",
+          "format": "html",
+          "sha256": "910b5d15b85acd6caf11c6b72fbe3804ed5dc473c9f3d93190bc1595deaad45b",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=14bee87a-9d33-495f-b246-6c8f2886b5a9",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "9aa5a158-7a90-460d-a5bf-2f5bbaad569e",
+      "sender": "Jim van Dijk",
+      "listed_name": "Jim van Dijk",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 12,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9aa5a158-7a90-460d-a5bf-2f5bbaad569e",
+          "localPath": "background/horing-nou-2026-12/input/012-jim-van-dijk.html",
+          "format": "html",
+          "sha256": "0af4bca4dbf5053f101e744516868f517d1c6c4e274866f7a1ddb1d2291db786",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9aa5a158-7a90-460d-a5bf-2f5bbaad569e",
+      "date": "2026-12-08",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "d02838a9-2676-4643-8a8f-546a6a241092",
+      "sender": "Jørn Atle Brattli",
+      "listed_name": "Jørn Atle Brattli",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 13,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=d02838a9-2676-4643-8a8f-546a6a241092",
+          "localPath": "background/horing-nou-2026-12/input/013-jorn-atle-brattli.html",
+          "format": "html",
+          "sha256": "c5e9cf1ec10b6bbb4cc289a9ff776201fce190c9c8fe3ffe4cba12e8be31814f",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=d02838a9-2676-4643-8a8f-546a6a241092",
+      "date": "2026-12-08",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "c35256c2-63ed-43d3-8608-14404685f091",
+      "sender": "Karl Sæbjørn Molne Kjøllesdal",
+      "listed_name": "Karl Sæbjørn Molne Kjøllesdal",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 14,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "04a427d7-a174-40fb-8b7f-8e6fd71ab289",
+          "original_name": "TXT_MAGMA OUS_K v1.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=04a427d7-a174-40fb-8b7f-8e6fd71ab289",
+          "localPath": "background/horing-nou-2026-12/input/014-karl-saebjorn-molne-kjollesdal.pdf",
+          "format": "pdf",
+          "sha256": "f24c1de2633a60d5c08ff45f8e2394c2d08e426c73b405ccfbc93bb6f2f7e546",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "attachment",
+          "vedleggId": "04d0243c-ba3a-4a9d-9d46-83cd63c9c8bc",
+          "original_name": "TXT_MAGMA OUS kontrollsystem v1.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=04d0243c-ba3a-4a9d-9d46-83cd63c9c8bc",
+          "localPath": "background/horing-nou-2026-12/input/014-karl-saebjorn-molne-kjollesdal-2.pdf",
+          "format": "pdf",
+          "sha256": "d698f941ad1566f3a37b805077c5dec0f528ca3e94cfa2a8264277c182d5c54e",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "attachment",
+          "vedleggId": "2dbfc009-5d31-48a5-bfed-f4d7fbc66b1f",
+          "original_name": "TXT_MAGMA svarte svaner v1.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=2dbfc009-5d31-48a5-bfed-f4d7fbc66b1f",
+          "localPath": "background/horing-nou-2026-12/input/014-karl-saebjorn-molne-kjollesdal-3.pdf",
+          "format": "pdf",
+          "sha256": "1b1c479ef422eb0d986c66649117952551c3926b2168240f9fc7df46f157c18b",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "attachment",
+          "vedleggId": "38129e3e-20a0-48d2-9a49-caf33e347927",
+          "original_name": "TXT_MAGMA Styring av og i sykehus_v1.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=38129e3e-20a0-48d2-9a49-caf33e347927",
+          "localPath": "background/horing-nou-2026-12/input/014-karl-saebjorn-molne-kjollesdal-4.pdf",
+          "format": "pdf",
+          "sha256": "9029803d914d3130ccbff9f9edb166cedc3d09b59b60b1e2fe02a7a5e8ee8443",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c35256c2-63ed-43d3-8608-14404685f091",
+          "localPath": "background/horing-nou-2026-12/input/014-karl-saebjorn-molne-kjollesdal-5.html",
+          "format": "html",
+          "sha256": "c438dcbdf706bc71904be21d4a065d1f505e8e7d839b3bae426a536506aa5cc4",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c35256c2-63ed-43d3-8608-14404685f091",
+      "date": "2026-11-23",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "32f5a6ca-8a30-40c4-98c1-dd7aede52467",
+      "sender": "Kernel AS",
+      "listed_name": "Kernel AS",
+      "registered_category": "Privat virksomhet",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 15,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "a684a075-57c7-4374-a2ec-85a5e5a17d89",
+          "original_name": "HOD NOU 2026_12 En helsetjeneste Kernel Høringssvar 01.12.2026.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=a684a075-57c7-4374-a2ec-85a5e5a17d89",
+          "localPath": "background/horing-nou-2026-12/input/015-kernel-as.pdf",
+          "format": "pdf",
+          "sha256": "3f0574be60e67f77005732f191b76957e24d2806c60e5058fa306235d6e19859",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=32f5a6ca-8a30-40c4-98c1-dd7aede52467",
+          "localPath": "background/horing-nou-2026-12/input/015-kernel-as-2.html",
+          "format": "html",
+          "sha256": "0671df71dbfd87b76c6548d834acbc0d00aa0ea42a6d745898b27a03edadf1c1",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=32f5a6ca-8a30-40c4-98c1-dd7aede52467",
+      "date": "2026-12-01",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "47cc76ce-2b7a-4b53-b14d-914fed8f3dd3",
+      "sender": "Ketil Olsen",
+      "listed_name": "Ketil Olsen (uten merknader)",
+      "registered_category": "Privatperson",
+      "listed_response_type": "Uten merknad",
+      "direct_file_url": null,
+      "number": 16,
+      "first_seen": "2026-12-14",
+      "documents": [],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=47cc76ce-2b7a-4b53-b14d-914fed8f3dd3",
+      "date": "2026-11-26",
+      "response_type": "Uten merknad",
+      "status": "no_content"
+    },
+    {
+      "uid": "a2a99e94-b49b-41fb-b54a-0f55aeed2208",
+      "sender": "Lone Hansen",
+      "listed_name": "Lone Hansen",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 17,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=a2a99e94-b49b-41fb-b54a-0f55aeed2208",
+          "localPath": "background/horing-nou-2026-12/input/017-lone-hansen.html",
+          "format": "html",
+          "sha256": "e2bb44cfd432d87fb6e295e03293608c4d29d7ddf631bb0ea61c9bb4b8b6180e",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=a2a99e94-b49b-41fb-b54a-0f55aeed2208",
+      "date": "2026-11-02",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "3f82e2a3-849f-41b7-b680-768b7f3b8d41",
+      "sender": "Mental Helse Nordreisa",
+      "listed_name": "Mental Helse Nordreisa",
+      "registered_category": "Bruker- og interesseorganisasjon",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 18,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "596b6f30-a854-4466-8e58-17488854c151",
+          "original_name": "Horingssvar_NOU_2026_12_Mental_Helse_Nordreisa.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=596b6f30-a854-4466-8e58-17488854c151",
+          "localPath": "background/horing-nou-2026-12/input/018-mental-helse-nordreisa.pdf",
+          "format": "pdf",
+          "sha256": "5378a7249e5c8dde0aea534bd1941a5ae6d2c9aec1f5adf793e20a86788a016a",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=3f82e2a3-849f-41b7-b680-768b7f3b8d41",
+          "localPath": "background/horing-nou-2026-12/input/018-mental-helse-nordreisa-2.html",
+          "format": "html",
+          "sha256": "906850dd38fca5f77474dc67e59f0d6b6abc4a0721d51e3bf103865c4a3444f1",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=3f82e2a3-849f-41b7-b680-768b7f3b8d41",
+      "date": "2026-11-25",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "959b64c6-9d41-4073-94f2-b13fbe90d0f4",
+      "sender": "Nina Skoglund",
+      "listed_name": "Nina Skoglund",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 19,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=959b64c6-9d41-4073-94f2-b13fbe90d0f4",
+          "localPath": "background/horing-nou-2026-12/input/019-nina-skoglund.html",
+          "format": "html",
+          "sha256": "144a76fc82020c839b1b24732c4a00d6046d0b1ede1e72ecd102a779c0b4b054",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=959b64c6-9d41-4073-94f2-b13fbe90d0f4",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "82baf4a8-d4d9-4603-ab5a-66cbb3784064",
+      "sender": "Norsk forening mot støy",
+      "listed_name": "Norsk forening mot støy",
+      "registered_category": "Bruker- og interesseorganisasjon",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 20,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "5175ccdf-33af-4093-97b9-932ae9abd54a",
+          "original_name": "Høringssvar_NOU2026-12_Helsetjeneste_Støyforeningen.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=5175ccdf-33af-4093-97b9-932ae9abd54a",
+          "localPath": "background/horing-nou-2026-12/input/020-norsk-forening-mot-stoy.pdf",
+          "format": "pdf",
+          "sha256": "181ffdd901bd455e5259038f964b221a28c095357e88c3c12b73a3971d52be5e",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=82baf4a8-d4d9-4603-ab5a-66cbb3784064",
+      "date": "2026-11-04",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "cb740551-d82c-4b28-946e-a82a88866e9f",
+      "sender": "Norsk lymfødem- og lipødemforbund",
+      "listed_name": "Norsk lymfødem- og lipødemforbund",
+      "registered_category": "Annen frivillig organisasjon",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 21,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=cb740551-d82c-4b28-946e-a82a88866e9f",
+          "localPath": "background/horing-nou-2026-12/input/021-norsk-lymfodem-og-lipodemforbund.html",
+          "format": "html",
+          "sha256": "361f4bd24dbf686e704be361510f5cddd8acc6b9b7a82853a39b7eccfb26a0e3",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=cb740551-d82c-4b28-946e-a82a88866e9f",
+      "date": "2026-11-04",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "521ec047-f82d-4551-bb0f-a0b1d3ca7fac",
+      "sender": "Person som ikke har oppgitt navn (104706)",
+      "listed_name": "Person som ikke har oppgitt navn (104706)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 22,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=521ec047-f82d-4551-bb0f-a0b1d3ca7fac",
+          "localPath": "background/horing-nou-2026-12/input/022-person-som-ikke-har-oppgitt-navn-104706.html",
+          "format": "html",
+          "sha256": "86831fd840f8247efe245045717da6be55c343ea9a40be13b051e15acd3d1510",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=521ec047-f82d-4551-bb0f-a0b1d3ca7fac",
+      "date": "2026-11-15",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "3b2fa98d-8887-4ed0-b765-5013dc7f3018",
+      "sender": "Person som ikke har oppgitt navn (234192)",
+      "listed_name": "Person som ikke har oppgitt navn (234192)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 23,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=3b2fa98d-8887-4ed0-b765-5013dc7f3018",
+          "localPath": "background/horing-nou-2026-12/input/023-person-som-ikke-har-oppgitt-navn-234192.html",
+          "format": "html",
+          "sha256": "0ff72167d1990e6f0581ff1514daf9ebea6af44325f9ad41662f34d05f67e6c1",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=3b2fa98d-8887-4ed0-b765-5013dc7f3018",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "2e21ecd4-6427-4e58-adce-dfe7c21d1714",
+      "sender": "Person som ikke har oppgitt navn (241211)",
+      "listed_name": "Person som ikke har oppgitt navn (241211)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 24,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=2e21ecd4-6427-4e58-adce-dfe7c21d1714",
+          "localPath": "background/horing-nou-2026-12/input/024-person-som-ikke-har-oppgitt-navn-241211.html",
+          "format": "html",
+          "sha256": "e41d795dfe82e4b188c8a47dee3308573d7461bf2104244851e69ca7e99bf52c",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=2e21ecd4-6427-4e58-adce-dfe7c21d1714",
+      "status": "collected",
+      "date": "2026-11-26",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "9dd55c6a-802e-4497-8c53-0b7ebd658de6",
+      "sender": "Person som ikke har oppgitt navn (263677)",
+      "listed_name": "Person som ikke har oppgitt navn (263677)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 25,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9dd55c6a-802e-4497-8c53-0b7ebd658de6",
+          "localPath": "background/horing-nou-2026-12/input/025-person-som-ikke-har-oppgitt-navn-263677.html",
+          "format": "html",
+          "sha256": "2c0ac55f5fa7b8c5c58256afabfb93b8d56e2c1d8fb048a21fc114957c98a223",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9dd55c6a-802e-4497-8c53-0b7ebd658de6",
+      "status": "collected",
+      "date": "2026-11-26",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "c2f9c1ab-e58f-4b08-b1a6-de8e945a71da",
+      "sender": "Person som ikke har oppgitt navn (274417)",
+      "listed_name": "Person som ikke har oppgitt navn (274417)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 26,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c2f9c1ab-e58f-4b08-b1a6-de8e945a71da",
+          "localPath": "background/horing-nou-2026-12/input/026-person-som-ikke-har-oppgitt-navn-274417.html",
+          "format": "html",
+          "sha256": "3a7ad276c72913eb698f926b169389cd6f01f5ac53a7076815180f361a55a2b8",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c2f9c1ab-e58f-4b08-b1a6-de8e945a71da",
+      "status": "collected",
+      "date": "2026-11-26",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "2d0dfa20-7dbd-4386-8a8d-b281afca80dc",
+      "sender": "Person som ikke har oppgitt navn (282712)",
+      "listed_name": "Person som ikke har oppgitt navn (282712)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 27,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=2d0dfa20-7dbd-4386-8a8d-b281afca80dc",
+          "localPath": "background/horing-nou-2026-12/input/027-person-som-ikke-har-oppgitt-navn-282712.html",
+          "format": "html",
+          "sha256": "6d2de43b6d98e3b9d6dcf1d4c9579f6dfefad51fbd9e814feb8088e1b4020bb6",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=2d0dfa20-7dbd-4386-8a8d-b281afca80dc",
+      "status": "collected",
+      "date": "2026-11-26",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "382d1030-680c-4f14-b0ce-61ef5cc4d10c",
+      "sender": "Person som ikke har oppgitt navn (291217)",
+      "listed_name": "Person som ikke har oppgitt navn (291217)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 28,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=382d1030-680c-4f14-b0ce-61ef5cc4d10c",
+          "localPath": "background/horing-nou-2026-12/input/028-person-som-ikke-har-oppgitt-navn-291217.html",
+          "format": "html",
+          "sha256": "0aa7ed62f2bb81f9eba2881002c0b5dfbb98dc51f16d9247fb9a45b9b02bf85b",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=382d1030-680c-4f14-b0ce-61ef5cc4d10c",
+      "status": "collected",
+      "date": "2026-11-26",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "f75c66c2-6ba6-4940-930a-f6495df442bb",
+      "sender": "Person som ikke har oppgitt navn (313339)",
+      "listed_name": "Person som ikke har oppgitt navn (313339)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 29,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=f75c66c2-6ba6-4940-930a-f6495df442bb",
+          "localPath": "background/horing-nou-2026-12/input/029-person-som-ikke-har-oppgitt-navn-313339.html",
+          "format": "html",
+          "sha256": "a7e74f01685f9432297d6316d860a571ac5a84dfaa1f5a89c201285c8761e4a4",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=f75c66c2-6ba6-4940-930a-f6495df442bb",
+      "status": "collected",
+      "date": "2026-11-27",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "0b2da1a9-1c4f-4192-a0d9-e53dc298fc0d",
+      "sender": "Person som ikke har oppgitt navn (353057)",
+      "listed_name": "Person som ikke har oppgitt navn (353057)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 30,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0b2da1a9-1c4f-4192-a0d9-e53dc298fc0d",
+          "localPath": "background/horing-nou-2026-12/input/030-person-som-ikke-har-oppgitt-navn-353057.html",
+          "format": "html",
+          "sha256": "cd18fa9ddec27ba36e8a909be4530100850d87f847b309c5744ab26367769965",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0b2da1a9-1c4f-4192-a0d9-e53dc298fc0d",
+      "status": "collected",
+      "date": "2026-11-29",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "53568c79-be78-4ce4-98ad-f30ab3393303",
+      "sender": "Person som ikke har oppgitt navn (371617)",
+      "listed_name": "Person som ikke har oppgitt navn (371617)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 31,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=53568c79-be78-4ce4-98ad-f30ab3393303",
+          "localPath": "background/horing-nou-2026-12/input/031-person-som-ikke-har-oppgitt-navn-371617.html",
+          "format": "html",
+          "sha256": "d5013a922e5a761f8a0449068849dcf05a1855e9508851ae95992d2b8d9dcddc",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=53568c79-be78-4ce4-98ad-f30ab3393303",
+      "status": "collected",
+      "date": "2026-11-30",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "198424e2-65d6-407f-86e7-f9495325b554",
+      "sender": "Person som ikke har oppgitt navn (441163)",
+      "listed_name": "Person som ikke har oppgitt navn (441163)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 32,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=198424e2-65d6-407f-86e7-f9495325b554",
+          "localPath": "background/horing-nou-2026-12/input/032-person-som-ikke-har-oppgitt-navn-441163.html",
+          "format": "html",
+          "sha256": "b414d0077d3a2344f8bd4802dbade8ffd34ad0e22ab042cb537498d535bbaf70",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=198424e2-65d6-407f-86e7-f9495325b554",
+      "status": "collected",
+      "date": "2026-12-06",
+      "response_type": "Med merknad"
+    },
+    {
+      "uid": "15c8f4c7-d8b1-48b6-a079-eaa3b2755000",
+      "sender": "Person som ikke har oppgitt navn (481372)",
+      "listed_name": "Person som ikke har oppgitt navn (481372)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 33,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=15c8f4c7-d8b1-48b6-a079-eaa3b2755000",
+          "localPath": "background/horing-nou-2026-12/input/033-person-som-ikke-har-oppgitt-navn-481372.html",
+          "format": "html",
+          "sha256": "ac74358b2f1b86878032a4b04843de6dde9b99db2fbcf044e03c1edcc392d787",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=15c8f4c7-d8b1-48b6-a079-eaa3b2755000",
+      "date": "2026-12-08",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "6945615c-daef-48c6-bc89-4feb974d952e",
+      "sender": "Person som ikke har oppgitt navn (504763)",
+      "listed_name": "Person som ikke har oppgitt navn (504763)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 34,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=6945615c-daef-48c6-bc89-4feb974d952e",
+          "localPath": "background/horing-nou-2026-12/input/034-person-som-ikke-har-oppgitt-navn-504763.html",
+          "format": "html",
+          "sha256": "62d77aa36ab4dca91c0d6bac0aeeb101a1b9d6386dd9af230ca938a929e526a0",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=6945615c-daef-48c6-bc89-4feb974d952e",
+      "date": "2026-12-09",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "38a15d07-14de-43d1-9f12-1f631c75d320",
+      "sender": "Person som ikke har oppgitt navn (514152)",
+      "listed_name": "Person som ikke har oppgitt navn (514152)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 35,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=38a15d07-14de-43d1-9f12-1f631c75d320",
+          "localPath": "background/horing-nou-2026-12/input/035-person-som-ikke-har-oppgitt-navn-514152.html",
+          "format": "html",
+          "sha256": "537c6771c1f3b564e582882571270ff8cc9fd46f29cd0c5557e726bd802be841",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=38a15d07-14de-43d1-9f12-1f631c75d320",
+      "date": "2026-12-09",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "64770c98-5271-4d4c-8279-da35988000ab",
+      "sender": "Person som ikke har oppgitt navn (521246)",
+      "listed_name": "Person som ikke har oppgitt navn (521246)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 36,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=64770c98-5271-4d4c-8279-da35988000ab",
+          "localPath": "background/horing-nou-2026-12/input/036-person-som-ikke-har-oppgitt-navn-521246.html",
+          "format": "html",
+          "sha256": "692b969c189c28d769226250650f22bc17ca2e17d1d84782f25e864f0ff8cf78",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=64770c98-5271-4d4c-8279-da35988000ab",
+      "date": "2026-12-09",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "c8ef21bf-a6b5-4761-8d31-8e00e0a2111d",
+      "sender": "Pårørendeunionen",
+      "listed_name": "Pårørendeunionen",
+      "registered_category": "Bruker- og interesseorganisasjon",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 37,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "764371e8-3ed3-4366-8f34-58efc9e05a97",
+          "original_name": "Høringsuttalelse.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=764371e8-3ed3-4366-8f34-58efc9e05a97",
+          "localPath": "background/horing-nou-2026-12/input/037-parorendeunionen.pdf",
+          "format": "pdf",
+          "sha256": "42262b2697a6503e38780e0c4713fb8d6b3f275e77c5fd1255fde297e73cd599",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c8ef21bf-a6b5-4761-8d31-8e00e0a2111d",
+      "date": "2026-12-08",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "c444bb59-7c15-4fb7-b3b9-0ec3accbd7d7",
+      "sender": "Ragnar Larsen",
+      "listed_name": "Ragnar Larsen",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 38,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c444bb59-7c15-4fb7-b3b9-0ec3accbd7d7",
+          "localPath": "background/horing-nou-2026-12/input/038-ragnar-larsen.html",
+          "format": "html",
+          "sha256": "0fe20eb8417840df02186c571100e6adf2db640825e213871f7507ef05f2bfbe",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c444bb59-7c15-4fb7-b3b9-0ec3accbd7d7",
+      "date": "2026-11-28",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "52243433-933a-4012-95e4-bf5e13b33850",
+      "sender": "Randi Gunveig Bratland",
+      "listed_name": "Randi Gunveig Bratland",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 39,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "e6f4daef-6925-4558-bc50-43ee2d8f00b7",
+          "original_name": "Høring 2026.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=e6f4daef-6925-4558-bc50-43ee2d8f00b7",
+          "localPath": "background/horing-nou-2026-12/input/039-randi-gunveig-bratland.pdf",
+          "format": "pdf",
+          "sha256": "223d7438713dca5addb0691473942290c316cdc5623a1ff9e8dff8ef3d4f4bd7",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=52243433-933a-4012-95e4-bf5e13b33850",
+      "date": "2026-11-27",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "ef8466ab-06ed-4a67-9b0c-bab07475240c",
+      "sender": "Randi Merete Moe",
+      "listed_name": "Randi Merete Moe",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 40,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=ef8466ab-06ed-4a67-9b0c-bab07475240c",
+          "localPath": "background/horing-nou-2026-12/input/040-randi-merete-moe.html",
+          "format": "html",
+          "sha256": "7a6171c9ee7ef4eec1eae0f959eb8be02a3c2394e06faa0bb5f92e61e2e890a9",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=ef8466ab-06ed-4a67-9b0c-bab07475240c",
+      "date": "2026-11-27",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "0337658e-ea48-4fa5-ac2a-d8024e64d1c0",
+      "sender": "Reidi Halsan",
+      "listed_name": "Reidi Halsan",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 41,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0337658e-ea48-4fa5-ac2a-d8024e64d1c0",
+          "localPath": "background/horing-nou-2026-12/input/041-reidi-halsan.html",
+          "format": "html",
+          "sha256": "d822cccab328ee9b30375d8ff207a664195ced45ed532cb4455c67c841369a72",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=0337658e-ea48-4fa5-ac2a-d8024e64d1c0",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "9680c206-92ae-4e63-875a-537642382b9a",
+      "sender": "Richard Havstein",
+      "listed_name": "Richard Havstein",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 42,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "980a30fc-699d-4faa-823d-53437dde5cbe",
+          "original_name": "Innspill til regjeringen - Lillehammer - 01.12.26.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=980a30fc-699d-4faa-823d-53437dde5cbe",
+          "localPath": "background/horing-nou-2026-12/input/042-richard-havstein.pdf",
+          "format": "pdf",
+          "sha256": "3832aa2496b25894422e570025e29accf9add90a9b1d40348a3669214f4283ac",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=9680c206-92ae-4e63-875a-537642382b9a",
+      "date": "2026-12-01",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "c0bae2e4-a740-403e-a4ff-925f2077a4b6",
+      "sender": "Roar Hegg Larsen",
+      "listed_name": "Roar Hegg Larsen",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 43,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c0bae2e4-a740-403e-a4ff-925f2077a4b6",
+          "localPath": "background/horing-nou-2026-12/input/043-roar-hegg-larsen.html",
+          "format": "html",
+          "sha256": "10fd81edfbfd50a873e4ca0fa5a392dd3326e35e70819f5c18f19906549c0242",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c0bae2e4-a740-403e-a4ff-925f2077a4b6",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "695c5a8a-70e9-496d-8e47-b675437af314",
+      "sender": "Ruta Kjeldal",
+      "listed_name": "Ruta Kjeldal",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 44,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=695c5a8a-70e9-496d-8e47-b675437af314",
+          "localPath": "background/horing-nou-2026-12/input/044-ruta-kjeldal.html",
+          "format": "html",
+          "sha256": "23bd796ccffcd489f1e465352819ba2d91d19fd85cf07c17fa9b523ee89f34a6",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=695c5a8a-70e9-496d-8e47-b675437af314",
+      "date": "2026-11-26",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "5acc3365-2d23-4eb5-a07d-0df3c9379c8e",
+      "sender": "Rådet for personer med funksjonsnedsettelse",
+      "listed_name": "Rådet for personer med funksjonsnedsettelse",
+      "registered_category": "Fylkeskommune",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 45,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=5acc3365-2d23-4eb5-a07d-0df3c9379c8e",
+          "localPath": "background/horing-nou-2026-12/input/045-radet-for-personer-med-funksjonsnedsettelse.html",
+          "format": "html",
+          "sha256": "96c3be289f237466349922c7f5d9d7dc71e2f08485c6f3643d0eba42cebf26d8",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=5acc3365-2d23-4eb5-a07d-0df3c9379c8e",
+      "date": "2026-12-10",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "fc5e448b-abad-4dfa-b83c-f4cab40baadb",
+      "sender": "Siri Twijnstra",
+      "listed_name": "Siri Twijnstra",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 46,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=fc5e448b-abad-4dfa-b83c-f4cab40baadb",
+          "localPath": "background/horing-nou-2026-12/input/046-siri-twijnstra.html",
+          "format": "html",
+          "sha256": "215bfdfcc5d919a7e46373d05d1bdcbdc2a947fcc2ecfda0e3cc4735de4035ea",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=fc5e448b-abad-4dfa-b83c-f4cab40baadb",
+      "date": "2026-12-03",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "11b07754-899d-4c3b-8dd8-0b28ed596516",
+      "sender": "Sonja Risa",
+      "listed_name": "Sonja Risa",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 47,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=11b07754-899d-4c3b-8dd8-0b28ed596516",
+          "localPath": "background/horing-nou-2026-12/input/047-sonja-risa.html",
+          "format": "html",
+          "sha256": "c43e43f35d76506eac6afd0cf54d9d51d84661c7eb57c0db03825f6f07bb065c",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=11b07754-899d-4c3b-8dd8-0b28ed596516",
+      "date": "2026-12-08",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "Stein-Erik_Wendel",
+      "sender": "Stein-Erik Wendel",
+      "listed_name": "Stein-Erik Wendel (PDF, 2MB)",
+      "registered_category": "Ugrupperte svar",
+      "listed_response_type": null,
+      "direct_file_url": "https://www.regjeringen.no/contentassets/6b3bafb950f645c4a244a495d02efc64/stein-erik-wendel.pdf?uid=Stein-Erik_Wendel",
+      "number": 48,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "stein-erik-wendel.pdf",
+          "original_name": "stein-erik-wendel.pdf",
+          "onlineUrl": "https://www.regjeringen.no/contentassets/6b3bafb950f645c4a244a495d02efc64/stein-erik-wendel.pdf?uid=Stein-Erik_Wendel",
+          "localPath": "background/horing-nou-2026-12/input/048-stein-erik-wendel.pdf",
+          "format": "pdf",
+          "sha256": "a55c76e2f3612fedd421db1b2c12819291050d28d4d059be019d61445b70f207",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/contentassets/6b3bafb950f645c4a244a495d02efc64/stein-erik-wendel.pdf?uid=Stein-Erik_Wendel",
+      "date": null,
+      "response_type": null,
+      "status": "collected"
+    },
+    {
+      "uid": "89551fb8-1916-438e-bacd-3bdd9ec02579",
+      "sender": "Synnøve Søndergaard",
+      "listed_name": "Synnøve Søndergaard",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 49,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=89551fb8-1916-438e-bacd-3bdd9ec02579",
+          "localPath": "background/horing-nou-2026-12/input/049-synnove-sondergaard.html",
+          "format": "html",
+          "sha256": "c9e0ec99c225b8b959a5436f498e4dc5fc28de635109b71cea37ff501f2feb68",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=89551fb8-1916-438e-bacd-3bdd9ec02579",
+      "date": "2026-11-03",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "c98afc4b-4c43-4eac-96b0-b6155557ec06",
+      "sender": "Thomas Johansen (tidligere saksbehandler innenfor helseberedskap)",
+      "listed_name": "Thomas Johansen (tidligere saksbehandler innenfor helseberedskap)",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 50,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c98afc4b-4c43-4eac-96b0-b6155557ec06",
+          "localPath": "background/horing-nou-2026-12/input/050-thomas-johansen-tidligere-saksbehandler-innenfor-helsebereds.html",
+          "format": "html",
+          "sha256": "ee93b7578ea532b85b43aaeb6cfb55145e1564199afe0b82abf6c54c081b82f2",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c98afc4b-4c43-4eac-96b0-b6155557ec06",
+      "date": "2026-11-05",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "b7f404fa-0463-4cbc-9523-d51dd9b77a76",
+      "sender": "Torbjørn Rodal",
+      "listed_name": "Torbjørn Rodal",
+      "registered_category": "Privatperson",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 51,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=b7f404fa-0463-4cbc-9523-d51dd9b77a76",
+          "localPath": "background/horing-nou-2026-12/input/051-torbjorn-rodal.html",
+          "format": "html",
+          "sha256": "e7966301e5c0b646d731453a32dc6de70d06dd493565fc0ab4e52188cfb800ca",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=b7f404fa-0463-4cbc-9523-d51dd9b77a76",
+      "date": "2026-11-07",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "c9c40692-3f78-4573-910f-39234a4342bd",
+      "sender": "Unicare Bakke",
+      "listed_name": "Unicare Bakke",
+      "registered_category": "Privat virksomhet",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 52,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "d9ea6aa2-bbea-4352-9f03-f41b4fd071d4",
+          "original_name": "Høringsnotat NOU 2026_12 En helsetjeneste.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=d9ea6aa2-bbea-4352-9f03-f41b4fd071d4",
+          "localPath": "background/horing-nou-2026-12/input/052-unicare-bakke.pdf",
+          "format": "pdf",
+          "sha256": "570919e7639b57b0f52309a3278fcab86abe0f2d9d53ac720b51e1cec35b6b41",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=c9c40692-3f78-4573-910f-39234a4342bd",
+      "date": "2026-11-27",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "e8d900b2-b21d-46da-a58a-ca1bbcfd7baa",
+      "sender": "Utisra kommune",
+      "listed_name": "Utisra kommune",
+      "registered_category": "Kommune",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 53,
+      "first_seen": "2026-12-14",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "5354c8de-c629-427b-a315-f9ad336e7265",
+          "original_name": "26_00296-4 Vedtak  30112026 Sak 166_26 Høringsuttalelse fra Utsira kommune til NOU 2026_12 « 294563_1_1.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=5354c8de-c629-427b-a315-f9ad336e7265",
+          "localPath": "background/horing-nou-2026-12/input/053-utisra-kommune.pdf",
+          "format": "pdf",
+          "sha256": "8f691f3f15411c6d3454d32dee79a9322662c77ff2beee119267c3d4076f83d6",
+          "retrievedDate": "2026-12-14"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=e8d900b2-b21d-46da-a58a-ca1bbcfd7baa",
+          "localPath": "background/horing-nou-2026-12/input/053-utisra-kommune-2.html",
+          "format": "html",
+          "sha256": "285c6c700b6029d5ed68db9d17d14d4c31678531dd92d327e4e99924f59fd089",
+          "retrievedDate": "2026-12-14"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=e8d900b2-b21d-46da-a58a-ca1bbcfd7baa",
+      "date": "2026-12-04",
+      "response_type": "Med merknad",
+      "status": "collected"
+    }
+  ],
+  "last_checked": "2026-12-15T06:38:32+00:00"
+}
