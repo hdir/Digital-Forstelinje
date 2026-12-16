@@ -27,7 +27,7 @@ Modellen viser de overodnede kapabilitetene og mer konkrete evner som nærmer se
 
 * Kapabiliteter beskriver **hva virksomheten må kunne gjøre**, ikke hvilken applikasjon eller organisasjonsenhet som gjør det. Helsenorge, nettlege, KI, katalog og verktøykasse er mulige tjenester eller realiseringer av flere kapabiliteter.
 * «Kvalitetssikring» er delt i vurdering av verktøy, forvaltning av klinisk kunnskap og løpende risikostyring. De har ulike formål og bør ikke slås sammen til én uavgrenset evne.
-* «Veivisning» er skilt fra klinisk diagnostikk og fra koordinering av et påbegynt pasientforløp. Disse evnene har ulike ansvar, risiko og arbeidsflyt.
+* **Vurdering av hjelpebehov og hastegrad** avklarer om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå. **Veivisning** viser hvilke konkrete tilbud som passer, og hvordan de kan brukes. Veivisning kan skje uten en klinisk vurdering, for eksempel når innbyggeren leter etter et røykesluttkurs. **Orkestrering** knytter tilbudene til faktisk tilgang og videre oppfølging.
 * «Tjenestekatalog» og «verktøykatalog» kan gjenbruke katalogfunksjoner, men har ulike objekter, eiere og vurderingskriterier. De bør derfor ikke uten videre modelleres som én faglig kapabilitet.
 * Personvern og sikkerhet er synlige kapabilitetsområder her, men er også tverrgående krav til alle øvrige kapabiliteter.
 * Denne modellen beskriver målbildet og nødvendig evne. Den er ikke en modenhetsmåling, implementeringsplan eller beslutning om ansvarsplassering.
@@ -63,8 +63,8 @@ Kapabilitetene kan ses i sammenheng med to verdikjeder:
 
 Verdikjeden er en forenklet illustrasjon basert på et mulig forløp, ikke en normerende prosessbeskrivelse for innbyggere og helsepersonell:
 
-* **Forstå behov, symptomer og kontekst:** innhente relevante opplysninger om innbyggerens situasjon, symptomer og behov som grunnlag for å vurdere hva slags hjelp som er riktig.
-* **Veiledning til rett tjeneste:** hjelpe innbyggeren videre til et relevant tilbud, fra informasjon og egenmestring til helsepersonell og behandling.
+* **Forstå behov, symptomer og kontekst:** kartlegge innbyggerens situasjon og symptomer og ved behov vurdere om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå.
+* **Veiledning til rett tjeneste:** vise innbyggeren hvilke konkrete tjenester og verktøy som passer, hva som skiller dem og hvordan de kan tas i bruk. Veiledningen skal følge eventuelle helsefaglige vurderinger.
 * **Behandling:** gi egnet helsehjelp, digitalt, fysisk eller som en kombinasjon.
 * **Oppfølging og tilpassing:** følge utvikling, effekt og behov i et pågående forløp, og justere behandling eller støtte når det trengs.
 * **Ivareta overganger og kontinuitet:** sørge for at relevant informasjon, plan og ansvar følger innbyggeren når tilbud, behandler eller tjenestenivå endres, og at mottakende part overtar oppfølgingen. Overganger kan skje flere steder i forløpet; plasseringen etter oppfølging viser skillet mellom løpende oppfølging og ansvarsoverføring.
@@ -117,7 +117,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
 | Finne informasjon, tjenester og verktøy | Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy. | Kildebeskrevet: [A], [B], [F], [G], [J], [K]. Realisering er fragmentert og ikke dokumentert som én samlet katalog og inngang. |
-| Veivise til riktig hjelp | Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre. | Kildebeskrevet: [B], [C], [D], [F], [I], [K]. Sammenhengen mellom veivisning, tilgang til tilbudet og videre oppfølging er beskrevet under «Orkestrere sammenhengende tjenester og verktøy». |
+| Veivise til relevante tjenester og verktøy | Hjelpe innbyggere og helsepersonell med å velge blant tilgjengelige tjenester, informasjon og verktøy ut fra innbyggerens behov, situasjon og preferanser. Presentere egnede alternativer, forklare forskjellene og vise hvordan tilbudene kan tas i bruk. Veivisningen skal følge eventuelle helsefaglige vurderinger av hjelpebehov og hastegrad, ikke foreta en ny klinisk vurdering. | Kildebeskrevet: [B], [C], [D], [F], [I], [K]. Sammenhengen mellom veivisning, tilgang til tilbudet og videre oppfølging er beskrevet under «Orkestrere sammenhengende tjenester og verktøy». |
 | Sikre likeverdig tilgang til tjenester og informasjon | Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [K]. Behovet er tydelig; helhetlig realisering på tvers av tilbud er ikke dokumentert. |
 | Tilgjengeliggjøre tjenester og verktøy | Gjøre egnede tjenester og verktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [J], [K], [L]. Kildene beskriver varierende kvalitet, bruk og tilgang. |
 
@@ -136,7 +136,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 |---|---|---|
 | Kartlegge og vurdere helsetilstand | Samle relevant informasjon fra innbygger, helsepersonell og målinger; vurdere symptomer, behov og kontekst som grunnlag for helsehjelp. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. E-helsemodellen skiller datainnhenting fra vurdering og diagnostisering. |
 | Støtte kliniske beslutninger | Gjøre relevant kunnskap og pasientopplysninger tilgjengelige for kliniske vurderinger, prioritering og valg av tiltak, med helsepersonellansvar der det kreves. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. KI-støtte forutsetter kvalitet, risikostyring og menneskelig kontroll. |
-| Avklare behov og hastegrad | Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
+| Vurdere hjelpebehov og hastegrad | Vurdere alvorlighetsgrad og identifisere faresignaler ut fra innbyggerens symptomer, helsetilstand og situasjon. Avklare om egenmestring er tilstrekkelig eller om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå. Vurderingen (triage) gir grunnlag for forsvarlig oppfølging og eskalering ved behov, uten at det må stilles en diagnose. | Kildebeskrevet: [B], [C], [D], [E], [F], [I]. Sikker eskalering til helsepersonell er en nødvendig del av evnen. |
 | Yte helsehjelp | Gjennomføre egnet behandling, konsultasjoner og oppfølging. Helsehjelpen kan gjennomføres via video, tekst eller andre digitale kanaler og integreres med fysisk helsehjelp og behandling. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
 | Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. Bruke pasientrapporterte mål, symptomer, funksjon, PROM-svar og opplevd nytte i vurdering, planlegging, justering og oppfølging av behandlingen, uavhengig av om den er digital eller fysisk. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
@@ -241,7 +241,7 @@ Pilretningen betyr «understøtter», ikke en teknisk dataflyt.
 | → Finne | **Tilgjengeliggjøre tjenester og verktøy** | Gjør tilbud og verktøy tilgjengelige slik at de kan finnes og tas i bruk. | Direkte |
 | → Finne | **Forvalte kataloger og innhold** | Gir oppdatert og søkbar informasjon om tilbud, tjenester og verktøy. | Indirekte, via tilgjengeliggjøring |
 | → Finne | **Vurdere kvalitet og egnethet** | Gir grunnlag for at brukeren finner egnede og kvalitetsvurderte verktøy. | Indirekte, via tilgjengeliggjøring |
-| Finne → | **Veivise til riktig hjelp** | Gir oversikt over mulige tilbud som veivisningen kan koble til innbyggerens behov. | Direkte |
+| Finne → | **Veivise til relevante tjenester og verktøy** | Gir oversikt over tilgjengelige tilbud. Veivisningen viser hvilke som passer innbyggerens behov og preferanser innenfor rammene av eventuelle helsefaglige vurderinger. | Direkte |
 | Finne → | **Tilpasse behandling til behov og preferanser** | Synliggjør aktuelle behandlingsformer og verktøy som kan vurderes sammen med innbyggeren. | Direkte |
 | Finne → | **Koordinere oppgaver og ansvar** | Gjør det lettere å finne relevante tjenester og aktører som kan inngå i koordineringen. | Direkte |
 | Finne → | **Håndtere henvisninger og overganger** | Bidrar til å finne aktuelle mottakende tjenester eller alternative tilbud. | Direkte |
@@ -251,7 +251,7 @@ Pilretningen betyr «understøtter», ikke en teknisk dataflyt.
 
 | Steg | Bidrag fra «Finne informasjon, tjenester og verktøy» | Vist i modellen |
 |---|---|---|
-| **Forstå behov og symptomer** | Hjelper innbyggeren å finne forståelig informasjon om symptomer og mulige behov. | Ikke direkte |
+| **Forstå behov, symptomer og kontekst** | Hjelper innbyggeren å finne forståelig informasjon om symptomer og mulige behov. | Ikke direkte |
 | **Veiledning til rett tjeneste** | Gir oversikt over relevante tilbud som grunnlag for veivisning. | Direkte |
 | **Behandling** | Hjelper innbygger og helsepersonell å finne informasjon og verktøy som er relevante for behandlingen. | Direkte |
 | **Oppfølging og tilpassing** | Gjør det lettere å finne støtte, verktøy og alternative tilbud når behovet endrer seg. | Direkte |
@@ -265,12 +265,12 @@ For eksempel kan en innbygger bruke et digitalt verktøy mellom fysiske konsulta
 
 ![verdikjede-innbygger-orkestrering](kapabilitetsmodell-e-helse.drawio)
 
-I utsnittet viser de åpne pilene hvilke kapabiliteter som understøtter orkestreringen, og hvordan den bidrar i hvert steg. Plasseringen viser eksempler, ikke en fast rekkefølge for bruk av kapabilitetene.
+I utsnittet viser de åpne pilene hvilke kapabiliteter som understøtter orkestreringen, og hvordan den bidrar i hvert steg. Plasseringen viser eksempler, ikke en fast rekkefølge for bruk av kapabilitetene. Når vurderingen tilsier at det haster, kan orkestreringen koble inn helsepersonell direkte uten at innbyggeren først må velge mellom tilbud.
 
-| Steg i verdikjeden | Orkestreringens bidrag | Eksempel på understøttende kapabilitet |
+| Steg i verdikjeden | Orkestreringens bidrag | Eksempler på understøttende kapabiliteter |
 |---|---|---|
-| **Forstå behov, symptomer og kontekst** | La opplysninger innbyggeren deler digitalt eller i samtale, følge med til behovsvurderingen. | Innhente pasientrapporterte opplysninger |
-| **Veiledning til rett tjeneste** | Koble anbefalingen til et tilbud innbyggeren kan ta i bruk, med tilgang til helsepersonell ved behov. | Veivise til riktig hjelp |
+| **Forstå behov, symptomer og kontekst** | La opplysninger innbyggeren deler digitalt eller i samtale, følge med til vurderingen og sørge for at nødvendig hjelp kobles inn i tide. | Innhente pasientrapporterte opplysninger<br>Vurdere hjelpebehov og hastegrad |
+| **Veiledning til rett tjeneste** | Koble innbyggeren til det valgte tilbudet og sikre videre oppfølging ved behov. | Støtte medvirkning og representasjon<br>Veivise til relevante tjenester og verktøy |
 | **Behandling** | Få digitale verktøy og konsultasjoner til å fungere sammen i den avtalte behandlingsplanen. | Tilpasse behandling til behov og preferanser |
 | **Oppfølging og tilpassing** | Sørge for at endrede behov eller manglende effekt fører til ny vurdering og at avtalte endringer blir gjennomført. | Følge opp bruk og behov over tid |
 | **Ivareta overganger og kontinuitet** | Koble det nye tilbudet til gjeldende plan og gjøre det tydelig for innbyggeren hvem som følger opp videre. | Håndtere henvisninger og overganger |
