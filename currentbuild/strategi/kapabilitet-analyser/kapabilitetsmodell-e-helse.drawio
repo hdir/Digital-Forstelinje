@@ -928,7 +928,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="3_TVSLH0wI7r9KE9Mmbq" name="verdikjede-eksempel-forvaltning">
-        <mxGraphModel dx="2325" dy="1385" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1500" pageHeight="550" math="0" shadow="0">
             <root>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-0"/>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-1" parent="qRaU_x3uJQpMFXnAplar-0"/>
@@ -937,27 +937,27 @@
                 </mxCell>
                 <object label="Forstå behov" tooltip="Bruke kvalitetssikrede data til å forstå behov, variasjon, ressursbruk, pasientforløp og forbedringsmuligheter, innenfor avklarte formål og tilganger." id="NNiFQMjKFzATwkPnPvbh-2">
                     <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
-                        <mxGeometry height="86" width="160" x="77.5" y="155" as="geometry"/>
+                        <mxGeometry height="86" width="160" x="40" y="120" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Prioritere og anskaffe" tooltip="Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester. Planlegge kapasitet, kompetanse, bemanning og oppgaver slik at tilgjengelige ressurser brukes der behovet er størst." id="NNiFQMjKFzATwkPnPvbh-3">
                     <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
-                        <mxGeometry height="86" width="160" x="357.5" y="155" as="geometry"/>
+                        <mxGeometry height="86" width="160" x="320" y="120" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Utvikle og innføre" tooltip="Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester. Sikre ledelsesforankring, opplæring, medvirkning og endring av roller og arbeidsprosesser slik at digitale tiltak faktisk tas i bruk." id="NNiFQMjKFzATwkPnPvbh-4">
                     <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
-                        <mxGeometry height="86" width="160" x="637.5" y="155" as="geometry"/>
+                        <mxGeometry height="86" width="160" x="600" y="120" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Drifte og forvalte" tooltip="Integrere digitale oppgaver i journal- og arbeidsflater, redusere dobbeltregistrering og gjøre relevant støtte tilgjengelig der arbeidet utføres. Drifte og videreutvikle digitale verktøy og tjenester." id="NNiFQMjKFzATwkPnPvbh-5">
                     <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
-                        <mxGeometry height="86" width="160" x="917.5" y="155" as="geometry"/>
+                        <mxGeometry height="86" width="160" x="880" y="120" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Evaluere og forbedre" tooltip="Følge med på tilgang, bruk, pasient- og personellerfaring, kvalitet og relevante kliniske utfall for tjenester og digitale verktøy. Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes." id="NNiFQMjKFzATwkPnPvbh-6">
                     <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
-                        <mxGeometry height="86" width="160" x="1197.5" y="155" as="geometry"/>
+                        <mxGeometry height="86" width="160" x="1160" y="120" as="geometry"/>
                     </mxCell>
                 </object>
                 <mxCell id="NNiFQMjKFzATwkPnPvbh-7" edge="1" parent="qRaU_x3uJQpMFXnAplar-1" source="NNiFQMjKFzATwkPnPvbh-2" style="edgeStyle=none;html=1;strokeWidth=1.5;endArrow=block;endFill=1;" target="NNiFQMjKFzATwkPnPvbh-3">
@@ -973,70 +973,70 @@
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <object label="Analysere data for styring og forbedring" tooltip="Bruke kvalitetssikrede data til å forstå behov, variasjon, ressursbruk, pasientforløp og forbedringsmuligheter, innenfor avklarte formål og tilganger." id="NNiFQMjKFzATwkPnPvbh-12">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="40" y="330" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="40" y="295" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Måle kvalitet, bruk og resultater" tooltip="Følge med på tilgang, bruk, pasient- og personellerfaring, kvalitet og relevante kliniske utfall for tjenester og digitale verktøy." id="NNiFQMjKFzATwkPnPvbh-13">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="40" y="405" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="40" y="420" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Anskaffe, innføre og forvalte digitale tilbud" tooltip="Prioritere, finansiere, anskaffe, innføre, drifte, videreutvikle og eventuelt avvikle digitale verktøy og tjenester." id="NNiFQMjKFzATwkPnPvbh-14">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="320" y="330" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="320" y="295" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Vurdere kvalitet og egnethet" tooltip="Vurdere dokumentert effekt, sikkerhet, personvern, brukskvalitet og målgruppeegnethet for digitale verktøy før anbefaling eller bruk." id="NNiFQMjKFzATwkPnPvbh-15">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="320" y="405" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="320" y="420" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Utvikle kompetanse og endre praksis" tooltip="Sikre ledelsesforankring, opplæring, medvirkning og endring av roller og arbeidsprosesser slik at digitale tiltak faktisk tas i bruk." id="NNiFQMjKFzATwkPnPvbh-16">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="600" y="330" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="600" y="295" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Planlegge og disponere personell og ressurser" tooltip="Planlegge kapasitet, kompetanse, bemanning og oppgaver slik at tilgjengelige ressurser brukes der behovet er størst." id="NNiFQMjKFzATwkPnPvbh-17">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="600" y="405" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="600" y="420" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Sikre sporbar og robust drift" tooltip="Logge tilgang og handlinger, beskytte informasjon, håndtere sikkerhetshendelser og opprettholde tilgjengelighet og kontinuitet." id="NNiFQMjKFzATwkPnPvbh-18">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="880" y="330" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="880" y="295" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Forvalte klinisk kunnskap og innhold" tooltip="Sikre at råd, veiledning, behandlingsinnhold og beslutningsstøtte bygger på oppdatert og etterprøvbar kunnskap." id="NNiFQMjKFzATwkPnPvbh-19">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="880" y="405" as="geometry"/>
-                    </mxCell>
-                </object>
-                <object label="Måle kvalitet, bruk og resultater" tooltip="Følge med på tilgang, bruk, pasient- og personellerfaring, kvalitet og relevante kliniske utfall for tjenester og digitale verktøy." id="NNiFQMjKFzATwkPnPvbh-20">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="1160" y="330" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="880" y="420" as="geometry"/>
                     </mxCell>
                 </object>
                 <object label="Evaluere og justere tiltak over tid" tooltip="Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes." id="NNiFQMjKFzATwkPnPvbh-21">
-                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
-                        <mxGeometry height="65" width="235" x="1160" y="405" as="geometry"/>
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="1160" y="420" as="geometry"/>
                     </mxCell>
                 </object>
                 <mxCell id="UJyVZwR_98fZ_F9K9jaT-0" edge="1" parent="qRaU_x3uJQpMFXnAplar-1" source="NNiFQMjKFzATwkPnPvbh-6" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="NNiFQMjKFzATwkPnPvbh-2">
                     <mxGeometry relative="1" x="-0.0594" as="geometry">
                         <Array as="points">
-                            <mxPoint x="1277.5" y="280"/>
-                            <mxPoint x="157.5" y="280"/>
+                            <mxPoint x="1240" y="245"/>
+                            <mxPoint x="120" y="245"/>
                         </Array>
-                        <mxPoint x="1950" y="330" as="sourcePoint"/>
-                        <mxPoint x="700" y="280" as="targetPoint"/>
+                        <mxPoint x="1912.5" y="295" as="sourcePoint"/>
+                        <mxPoint x="662.5" y="245" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
+                <object label="Måle kvalitet, bruk og resultater" tooltip="Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes." id="UJyVZwR_98fZ_F9K9jaT-1">
+                    <mxCell parent="qRaU_x3uJQpMFXnAplar-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="86" width="160" x="1160" y="295" as="geometry"/>
+                    </mxCell>
+                </object>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-innbygger-kapabiliteter" name="verdikjede-eksempel-innbygger">
-        <mxGraphModel dx="1691" dy="1008" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="670" math="0" shadow="0">
+        <mxGraphModel dx="948" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="670" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
