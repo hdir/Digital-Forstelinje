@@ -222,26 +222,7 @@ Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kilde
 
 ## Eksempler på tverrgående kapabiliteter
 
-En kapabilitet kan høre hjemme i ett område og likevel bidra i flere steg i verdikjeden.
-
-### Orkestrere sammenhengende tjenester og verktøy
-
-**Orkestrering er en sentral tverrgående evne under «Sammenhengende tjenester og pasientforløp».** Innbyggeren skal vite hva som skjer videre og slippe å samordne tilbudene selv. Orkestrering binder stegene sammen, også når samme behandler følger opp hele veien. Det er ikke et eget steg i verdikjeden.
-
-For eksempel kan en innbygger bruke et digitalt verktøy mellom fysiske konsultasjoner. Behandleren og innbyggeren vurderer sammen om tiltaket gir ønsket effekt. Ved liten nytte kan de velge tettere oppfølging. Den kliniske vurderingen avgjør **hvilken hjelp som er riktig**. Orkestreringen sikrer at **endringen faktisk henger sammen**: svarene fra verktøyet er tilgjengelige i konsultasjonen, planen oppdateres og innbyggeren får tilgang til den avtalte oppfølgingen.
-
-![verdikjede-innbygger-orkestrering](kapabilitetsmodell-e-helse.drawio)
-
-I utsnittet viser de åpne pilene hvilke kapabiliteter som understøtter orkestreringen, og hvordan den bidrar i hvert steg. Plasseringen viser eksempler, ikke en fast rekkefølge for bruk av kapabilitetene.
-
-| Steg i verdikjeden | Orkestreringens bidrag | Eksempel på understøttende kapabilitet |
-|---|---|---|
-| **Forstå behov, symptomer og kontekst** | La opplysninger innbyggeren deler digitalt eller i samtale, følge med til behovsvurderingen. | Innhente pasientrapporterte opplysninger |
-| **Veiledning til rett tjeneste** | Koble anbefalingen til et tilbud innbyggeren kan ta i bruk, med tilgang til helsepersonell ved behov. | Veivise til riktig hjelp |
-| **Behandling** | Få digitale verktøy og konsultasjoner til å fungere sammen i den avtalte behandlingsplanen. | Tilpasse behandling til behov og preferanser |
-| **Oppfølging og tilpassing** | Sørge for at endrede behov eller manglende effekt fører til ny vurdering og at avtalte endringer blir gjennomført. | Følge opp bruk og behov over tid |
-| **Ivareta overganger og kontinuitet** | Koble det nye tilbudet til gjeldende plan og gjøre det tydelig for innbyggeren hvem som følger opp videre. | Håndtere henvisninger og overganger |
-| **(Eventuelt) Avslutte behandling** | Gi tilgang til avtalt støtte for egenmestring og vise hvordan innbyggeren kan få hjelp igjen. | Tilgjengeliggjøre tjenester og verktøy |
+En kapabilitet kan høre hjemme i ett område og likevel bidra i mange steg av verdikjeden.
 
 ### Finne informasjon, tjenester og verktøy
 
@@ -275,6 +256,25 @@ Pilretningen betyr «understøtter», ikke en teknisk dataflyt.
 | **Behandling** | Hjelper innbygger og helsepersonell å finne informasjon og verktøy som er relevante for behandlingen. | Direkte |
 | **Oppfølging og tilpassing** | Gjør det lettere å finne støtte, verktøy og alternative tilbud når behovet endrer seg. | Direkte |
 | **Avslutte behandling** | Hjelper innbyggeren å finne informasjon, egenmestringstilbud og videre støtte etter behandling. | Ikke direkte |
+
+### Orkestrere sammenhengende tjenester og verktøy
+
+**Orkestrering er en sentral tverrgående evne under «Sammenhengende tjenester og pasientforløp».** Innbyggeren skal vite hva som skjer videre og slippe å samordne tilbudene selv. Orkestrering binder stegene sammen, også når samme behandler følger opp hele veien. Det er ikke et eget steg i verdikjeden.
+
+For eksempel kan en innbygger bruke et digitalt verktøy mellom fysiske konsultasjoner. Behandleren og innbyggeren vurderer sammen om tiltaket gir ønsket effekt. Ved liten nytte kan de velge tettere oppfølging. Den kliniske vurderingen avgjør **hvilken hjelp som er riktig**. Orkestreringen sikrer at **endringen faktisk henger sammen**: svarene fra verktøyet er tilgjengelige i konsultasjonen, planen oppdateres og innbyggeren får tilgang til den avtalte oppfølgingen.
+
+![verdikjede-innbygger-orkestrering](kapabilitetsmodell-e-helse.drawio)
+
+I utsnittet viser de åpne pilene hvilke kapabiliteter som understøtter orkestreringen, og hvordan den bidrar i hvert steg. Plasseringen viser eksempler, ikke en fast rekkefølge for bruk av kapabilitetene.
+
+| Steg i verdikjeden | Orkestreringens bidrag | Eksempel på understøttende kapabilitet |
+|---|---|---|
+| **Forstå behov, symptomer og kontekst** | La opplysninger innbyggeren deler digitalt eller i samtale, følge med til behovsvurderingen. | Innhente pasientrapporterte opplysninger |
+| **Veiledning til rett tjeneste** | Koble anbefalingen til et tilbud innbyggeren kan ta i bruk, med tilgang til helsepersonell ved behov. | Veivise til riktig hjelp |
+| **Behandling** | Få digitale verktøy og konsultasjoner til å fungere sammen i den avtalte behandlingsplanen. | Tilpasse behandling til behov og preferanser |
+| **Oppfølging og tilpassing** | Sørge for at endrede behov eller manglende effekt fører til ny vurdering og at avtalte endringer blir gjennomført. | Følge opp bruk og behov over tid |
+| **Ivareta overganger og kontinuitet** | Koble det nye tilbudet til gjeldende plan og gjøre det tydelig for innbyggeren hvem som følger opp videre. | Håndtere henvisninger og overganger |
+| **(Eventuelt) Avslutte behandling** | Gi tilgang til avtalt støtte for egenmestring og vise hvordan innbyggeren kan få hjelp igjen. | Tilgjengeliggjøre tjenester og verktøy |
 
 ## Eksempel: Sortering innbyggernære evner
 
