@@ -88,7 +88,7 @@ De 11 områdene er valgt som et anvendelig nivå 1 for dette kildeutvalget: bred
 * **Mestring og klinisk behandling:** mestring omfatter forebygging og egeninnsats; klinisk behandling omfatter vurdering og helsehjelp med faglig ansvar.
 * **Dokumentasjon og tilgang:** gjelder å registrere, vedlikeholde og finne kliniske opplysninger for helsehjelp og innsyn.
 * **Informasjonsutveksling og informasjonsforvaltning:** gjelder å standardisere, forvalte og utveksle informasjon slik at den kan forstås og gjenbrukes på tvers av aktører og systemer.
-* **Koordinering av sammenhengende pasientforløp:** gjelder å samordne planer, oppgaver, ansvar og overganger. Informasjonsdeling er her en forutsetning for koordinering, ikke hovedformålet.
+* **Sammenhengende tjenester og pasientforløp:** orkestrering binder sammen tjenestene, verktøyene og kontaktformene innbyggeren møter. Koordinering avklarer planer, oppgaver og ansvar mellom aktørene. Informasjonsdeling er en forutsetning for begge.
 * **Kvalitet og sikkerhet:** kvalitet og pasientsikkerhet gjelder forsvarlig innhold, verktøy og klinisk praksis; personvern og informasjonssikkerhet gjelder lovlig og trygg behandling av data og tilgang.
 * **Gjennomføring og forbedring:** gjennomføring gjelder å organisere, bemanne, innføre og drifte; forbedring gjelder å måle resultater og bruke innsikten til å endre praksis.
 
@@ -101,7 +101,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 1. **Tilgang og tilgjengeliggjøring** — hjelpe innbyggere med å finne, forstå og nå relevante helseopplysninger, tilbud og tjenester på en tilgjengelig og likeverdig måte. Tilgjengeliggjøre digitale verktøy.
 2. **Forebygging og mestring** — støtte helse, egenmestring og oppfølging gjennom informasjon, selvhjelp og digitale behandlingstilbud.
 3. **Klinisk vurdering og behandling** — vurdere helsetilstand og yte faglig forsvarlig helsehjelp, digitalt eller fysisk.
-4. **Koordinering av sammenhengende pasientforløp** — samordne planer, oppgaver, ansvar og overganger mellom aktører rundt innbyggerens behov.
+4. **Sammenhengende tjenester og pasientforløp** — få tjenester og verktøy til å virke sammen fra første behov for hjelp til behandling og oppfølging, og samordne planer, oppgaver og ansvar ved overganger.
 5. **Dokumentasjon og tilgang til helseopplysninger** — registrere, vedlikeholde og gjøre relevante helseopplysninger tilgjengelige for helsehjelp og innbygger.
 6. **Innbyggers medvirkning og dialog med helsetjenesten** — gjøre det mulig for innbyggere og pårørende å kommunisere med tjenesten, dele relevante opplysninger, medvirke og håndtere egne tjenestekontakter.
 7. **Informasjonsutveksling og informasjonsforvaltning** — sikre at data, begreper og innhold forvaltes og kan utveksles og gjenbrukes på tvers av løsninger og aktører.
@@ -117,7 +117,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
 | Finne informasjon, tjenester og verktøy | Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy. | Kildebeskrevet: [A], [B], [F], [G], [J], [K]. Realisering er fragmentert og ikke dokumentert som én samlet katalog og inngang. |
-| Veivise til riktig hjelp | Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre. | Kildebeskrevet: [B], [C], [D], [F], [I], [K]. **Syntetisert gap:** Kildene beskriver flere innganger og tiltak, men ikke en gjennomgående evne som holder sammen navigasjon, valg og trygg overlevering. |
+| Veivise til riktig hjelp | Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre. | Kildebeskrevet: [B], [C], [D], [F], [I], [K]. Sammenhengen mellom veivisning, tilgang til tilbudet og videre oppfølging er beskrevet under «Orkestrere sammenhengende tjenester og verktøy». |
 | Sikre likeverdig tilgang til tjenester og informasjon | Tilpasse informasjon og digitale kontaktflater til ulike språk-, funksjons- og helsekompetansebehov, og tilby ikke-digitale alternativer når digitale løsninger ikke passer. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [K]. Behovet er tydelig; helhetlig realisering på tvers av tilbud er ikke dokumentert. |
 | Tilgjengeliggjøre tjenester og verktøy | Gjøre egnede tjenester og verktøy tilgjengelige for forebygging, mestring og oppfølging, med tydelig informasjon om målgruppe, kvalitet og begrensninger. | Kildebeskrevet: [A], [B], [F], [G], [H], [I], [J], [K], [L]. Kildene beskriver varierende kvalitet, bruk og tilgang. |
 
@@ -140,10 +140,11 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Yte helsehjelp | Gjennomføre egnet behandling, konsultasjoner og oppfølging. Helsehjelpen kan gjennomføres via video, tekst eller andre digitale kanaler og integreres med fysisk helsehjelp og behandling. | Kildebeskrevet: [C], [E], [F], [G], [H], [I], [K]. Nettlege og digitale kontaktformer er omtalt som tiltak og utprøvinger, ikke som universelt tilgjengelig tilbud. |
 | Tilpasse behandling til behov og preferanser | Velge mellom selvhjelp, veiledet digital behandling, fysisk behandling og kombinasjoner av disse ut fra faglig vurdering og innbyggerens situasjon. Bruke pasientrapporterte mål, symptomer, funksjon, PROM-svar og opplevd nytte i vurdering, planlegging, justering og oppfølging av behandlingen, uavhengig av om den er digital eller fysisk. | Kildebeskrevet: [B], [D], [E], [F], [H], [I]. **Syntetisert gap:** Kildene peker mot trinnvis og tilpasset hjelp, men beskriver ikke en felles evne for å velge og endre behandlingsform gjennom hele forløpet. |
 
-#### Koordinering av sammenhengende pasientforløp
+#### Sammenhengende tjenester og pasientforløp
 
 | Nivå 2-kapabilitet | Funksjonelt omfang | Kildegrunnlag og status |
 |---|---|---|
+| Orkestrere sammenhengende tjenester og verktøy | Koble veiledning til faktisk tilgang til hjelp. Samordne tjenester, digitale verktøy og fysiske og digitale kontaktformer ut fra innbyggerens behov og preferanser. La verktøy inngå i behandlingsplanen og oppfølgingen, og sikre trygge overganger til andre tilbud eller til helsepersonell når behovet endres. | **Syntetisert** fra [A], [B], [C], [F], [I], [J], [K], [L]. Kildene beskriver blant annet veivisning, selvhjelp og veiledet behandling. Samlet realisering gjennom hele forløpet er ikke dokumentert. |
 | Utforme og følge felles planer | Opprette, dele og oppdatere planer med mål, tiltak, tidslinje og ansvar på tvers av faggrupper og virksomheter. | Kildebeskrevet: [D], [E], [F], [H]. E-helsemodellen beskriver plan, oppgaveadministrasjon og fagfellestøtte; ungdomsutredningen konkretiserer behovet for felles plan og avklaringsteam. |
 | Koordinere oppgaver og ansvar | Gjøre tydelig hvem som har ansvar for neste oppgave, følge status og sikre at ansvar faktisk overtas ved overføring. | Kildebeskrevet: [D], [E], [F], [H], [K]. **Realisering ikke dokumentert:** Ansvar og informasjonsflyt er fortsatt beskrevet som fragmentert eller personavhengig. |
 | Håndtere henvisninger og overganger | Understøtte henvisning, vurdering, tilbakemelding, avslag/alternativt tilbud og oppfølging til mottakende tjeneste har overtatt eller behovet er avklart. | Kildebeskrevet: [D], [E], [F], [K]. **Syntetisert gap:** Lukket sløyfe fra henvisning til bekreftet oppstart eller alternativ hjelp er ikke dokumentert som en helhetlig nasjonal evne. |
@@ -213,17 +214,34 @@ Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kilde
 
 | Gap / nødvendig evne | Hvorfor den trengs | Hva kildene allerede dekker | Hva som fortsatt må avklares eller bygges |
 |---|---|---|---|
-| **Orkestrere en trygg, sammenhengende inngang til hjelp** | Innbyggeren skal gå fra informasjon og behovsavklaring til riktig tilbud, og videre til menneskelig helsehjelp når nødvendig. | Helsenorge som inngang, veiviser, symptomvurdering, nettlege og selvhjelpsverktøy omtales i [B], [C], [F], [I], [J], [K]. | Felles ansvar for navigasjon, beslutningsgrenser, overgang til tjeneste, eskalering og oppfølging på tvers av komponenter. |
 | **Lukke sløyfen i henvisning og ansvarsoverføring** | Forløpet må fortsette til mottaker har vurdert henvendelsen, overtatt ansvar eller pasienten har fått et reelt alternativ. | Henvisningsfunksjoner og status finnes i e-helsemodellen [E]; ungdomsutredningen beskriver oppfølging til nytt tilbud er etablert [D]. | Samlet digital støtte for status, ansvarlig aktør, frister, avslag/alternativ og bekreftet overtakelse. |
-| **Integrere digitale verktøy i ordinær behandling** | Verktøy skal velges ut fra behov, inngå i klinisk plan, følges opp og kunne endres ved manglende effekt eller økt risiko. | Kvalitetsrammeverk, verktøykatalog, veiledet behandling og verktøykasse omtales i [A], [B], [F], [I], [J], [L]. | En ende-til-ende-evne for anbefaling/ordinering, tilgang, klinisk oppfølging, finansiering og utfallsevaluering. |
 | **Koble pasientrapporterte data til helsehjelp** | Egenregistrering skaper verdi når data kan forstås, nå riktig behandler og utløse relevant oppfølging uten å overbelaste tjenesten. | Egenregistrering og måledata omtales i [E], [F], [G], [I], [J], [K]. | Standarder, samtykke, klinisk ansvar, terskler for varsling og arbeidsflyt for mottak og oppfølging. |
 | **Etablere felles styring av innhold og katalogdata** | Riktig og oppdatert informasjon om tjenestetilbud og verktøy må kunne publiseres og gjenbrukes på tvers av kanaler. | TB2024-46 anbefaler en forvaltningsmodell; veikartene omtaler innhold, katalog, API-er og kvalitet [A], [J], [K]. | Tydelig dataeier, felles beskrivelser/metadata, oppdateringsansvar, kvalitetskontroll og samspill mellom tjeneste- og verktøykataloger. |
 | **Lukke måle- og læringssløyfen** | Uten måling av faktisk bruk, effekt, sikkerhet og ressursbruk er det vanskelig å prioritere, forbedre eller avvikle tiltak. | Kildene omtaler indikatorer, evaluering, registerdata og effektmåling [B], [D], [E], [F], [G], [H], [I], [J], [L]. | Felles målemodell, dataansvar, baseline, oppfølgingsintervaller og mekanisme for å omsette funn i endringer. |
 | **Sikre livsløpsansvar og bærekraftig innføring** | Løsninger krever mer enn anskaffelse: finansiering, implementering, kompetanse, drift, videreutvikling og avvikling må henge sammen. | Anskaffelser, finansiering, Helseteknologiordningen, nasjonal kvalitetsvurdering og innføringsstøtte omtales i [A], [B], [F], [G], [H], [I], [J], [K], [L]. | Eierskap for hele livsløpet, rollefordeling mellom myndighet/tjeneste/leverandør, finansiering etter pilot og beslutningspunkter for skalering eller stopp. |
 
-## Eksempel på tverrgående kapabiliteter
+## Eksempler på tverrgående kapabiliteter
 
-Eksempel på at enkelte kapabiliteter kan være sentrale for verdiskapning gjennom hele verdikjeden.
+En kapabilitet kan høre hjemme i ett område og likevel bidra i flere steg i verdikjeden.
+
+### Orkestrere sammenhengende tjenester og verktøy
+
+**Orkestrering er en sentral tverrgående evne under «Sammenhengende tjenester og pasientforløp».** Innbyggeren skal vite hva som skjer videre og slippe å samordne tilbudene selv. Orkestrering binder stegene sammen, også når samme behandler følger opp hele veien. Det er ikke et eget steg i verdikjeden.
+
+For eksempel kan en innbygger bruke et digitalt verktøy mellom fysiske konsultasjoner. Behandleren og innbyggeren vurderer sammen om tiltaket gir ønsket effekt. Ved liten nytte kan de velge tettere oppfølging. Den kliniske vurderingen avgjør **hvilken hjelp som er riktig**. Orkestreringen sikrer at **endringen faktisk henger sammen**: svarene fra verktøyet er tilgjengelige i konsultasjonen, planen oppdateres og innbyggeren får tilgang til den avtalte oppfølgingen.
+
+![verdikjede-innbygger-orkestrering](kapabilitetsmodell-e-helse.drawio)
+
+I utsnittet viser de åpne pilene hvilke kapabiliteter som understøtter orkestreringen, og hvordan den bidrar i hvert steg. Plasseringen viser eksempler, ikke en fast rekkefølge for bruk av kapabilitetene.
+
+| Steg i verdikjeden | Orkestreringens bidrag | Eksempel på understøttende kapabilitet |
+|---|---|---|
+| **Forstå behov, symptomer og kontekst** | La opplysninger innbyggeren deler digitalt eller i samtale, følge med til behovsvurderingen. | Innhente pasientrapporterte opplysninger |
+| **Veiledning til rett tjeneste** | Koble anbefalingen til et tilbud innbyggeren kan ta i bruk, med tilgang til helsepersonell ved behov. | Veivise til riktig hjelp |
+| **Behandling** | Få digitale verktøy og konsultasjoner til å fungere sammen i den avtalte behandlingsplanen. | Tilpasse behandling til behov og preferanser |
+| **Oppfølging og tilpassing** | Sørge for at endrede behov eller manglende effekt fører til ny vurdering og at avtalte endringer blir gjennomført. | Følge opp bruk og behov over tid |
+| **Ivareta overganger og kontinuitet** | Koble det nye tilbudet til gjeldende plan og gjøre det tydelig for innbyggeren hvem som følger opp videre. | Håndtere henvisninger og overganger |
+| **(Eventuelt) Avslutte behandling** | Gi tilgang til avtalt støtte for egenmestring og vise hvordan innbyggeren kan få hjelp igjen. | Tilgjengeliggjøre tjenester og verktøy |
 
 ### Finne informasjon, tjenester og verktøy
 
@@ -260,7 +278,7 @@ Pilretningen betyr «understøtter», ikke en teknisk dataflyt.
 
 ## Eksempel: Sortering innbyggernære evner
 
-Modellen under viser en sortering av kapabiliteter som er direkte knyttet til å understøtte innbyggers behov og innbygger sin bruk av verktøy og helsetjenester. Her er i tillegg kapabilitetene sortert under det steget i verdikjeden som kapabiliteten er sterkest knyttet til å understøtte.  
+Modellen viser [innbyggernære kapabiliteter](./innbyggernaere-kapabiliteter.md) under steget i verdikjeden der de bidrar mest. Orkestrering er vist på tvers av stegene fordi den binder sammen tilbudene gjennom hele forløpet.
 
 ![verdikjede-eksempel-innbygger](kapabilitetsmodell-e-helse.drawio)
 
@@ -270,7 +288,7 @@ Modellen under viser en sortering av kapabiliteter som er direkte knyttet til å
 |---|---|---|
 | Aktiv medvirkning, selvbetjening og mestring | [A], [B], [C], [E], [F], [G], [H], [I], [J], [K] | Kapabiliteter for å finne informasjon, forstå egne behov, bruke digitale tilbud, følge eget forløp og involvere pårørende. |
 | Tidlig hjelp og riktig nivå | [B], [C], [D], [F], [I] | Kapabiliteter for kartlegging, vurdering, triage, veivisning, digital konsultasjon og menneskelig eskalering. |
-| Kontinuitet og koordinering | [D], [E], [F], [G], [H], [I], [K] | Kapabiliteter for felles plan, oppgave- og ansvarsdeling, henvisning, informasjonsflyt og trygge overganger. |
+| Sammenhengende tjenester og pasientforløp | [A], [B], [C], [D], [E], [F], [G], [H], [I], [J], [K], [L] | Orkestrering av tjenester og verktøy gjennom hele forløpet, felles plan, oppgave- og ansvarsdeling, henvisning, informasjonsflyt og trygge overganger. |
 | Strukturert informasjon og datadeling | [A], [E], [F], [G], [H], [I], [J], [K] | Kapabiliteter for dokumentasjon, standardisering, integrasjon, innsyn og sekundærbruk av data. |
 | Kvalitet, sikkerhet og personvern | [A], [B], [E], [F], [G], [H], [I], [J], [K], [L] | Kvalitetsvurdering, klinisk risikostyring, tilgangskontroll, samtykke, sporbarhet og robust drift må være innebygd i tjenestene. |
 | Gjennomføring og bærekraft | [A], [B], [D], [F], [G], [H], [I], [J], [K], [L] | Ledelse, finansiering, kompetanse, anskaffelser, innføring og evaluering er nødvendige virksomhetsevner, ikke bare tekniske forutsetninger. |
