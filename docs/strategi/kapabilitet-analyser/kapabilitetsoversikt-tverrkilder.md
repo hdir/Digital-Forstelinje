@@ -208,7 +208,7 @@ Hvert kjerneområde utdypes med sine nivå 2-kapabiliteter i avsnittene nedenfor
 | Analysere data for styring og forbedring | Bruke kvalitetssikrede data til å forstå behov, variasjon, ressursbruk, pasientforløp og forbedringsmuligheter, innenfor avklarte formål og tilganger. | Kildebeskrevet: [E], [F], [G], [H], [I], [K]. |
 | Evaluere og justere tiltak over tid | Evaluere effekt og risiko i faktisk bruk, bruke funn til å forbedre eller endre tilbud og avgjøre om tiltak skal videreføres, skaleres eller avsluttes. | Kildebeskrevet: [A], [B], [D], [F], [G], [H], [I], [J], [L]. **Syntetisert gap:** Kildene understreker behovet for evaluering, men beskriver ikke en felles tilbakemeldingssløyfe fra bruk til prioritering og forvaltning. |
 
-## Gap som bør behandles som egne kapabiliteter
+## Kjente mangler og gap i modellen
 
 Gapene under beskriver manglende sammenheng eller utilstrekkelig dekning i kildegrunnlaget. De betyr ikke at ingen aktør allerede utfører deler av arbeidet. De markerer evner som må avklares, eies og realiseres for at de samlede målene skal kunne nås.
 
