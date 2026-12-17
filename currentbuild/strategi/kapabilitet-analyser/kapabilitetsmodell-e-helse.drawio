@@ -20,7 +20,7 @@
                         <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veivise til riktig hjelp" tooltip="Veivise til riktig hjelp — Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre." id="cap-01-02">
+                <object label="Veivise til relevante tjenester og verktøy" tooltip="Veivise til relevante tjenester og verktøy — Vise innbyggere og helsepersonell hvilke tilgjengelige tilbud som passer innbyggerens behov, situasjon og preferanser. Forklare forskjellene og hvordan tilbudene kan tas i bruk. Følge eventuelle helsefaglige vurderinger av hjelpebehov og hastegrad." id="cap-01-02">
                     <mxCell parent="group-01" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
                         <mxGeometry height="62" width="242" x="14" y="128" as="geometry"/>
                     </mxCell>
@@ -75,7 +75,7 @@
                         <mxGeometry height="62" width="242" x="264" y="58" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Avklare behov og hastegrad" tooltip="Avklare behov og hastegrad — Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose." id="cap-03-03">
+                <object label="Vurdere hjelpebehov og hastegrad" tooltip="Vurdere hjelpebehov og hastegrad — Identifisere faresignaler og vurdere alvorlighetsgrad ut fra symptomer, helsetilstand og situasjon. Avklare om egenmestring er tilstrekkelig eller om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå. Triage krever ikke at det stilles en diagnose." id="cap-03-03">
                     <mxCell parent="group-03" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
                         <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
                     </mxCell>
@@ -270,7 +270,7 @@
                         <mxGeometry height="62" width="242" x="14" y="58" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="" tooltip="Veivise til riktig hjelp ↔ Orkestrere sammenhengende tjenester og verktøy — Veivisningen peker ut et egnet tilbud. Orkestreringen knytter anbefalingen til faktisk tilgang og videre oppfølging." id="l-guidance-orchestration">
+                <object label="" tooltip="Veivise til relevante tjenester og verktøy ↔ Orkestrere sammenhengende tjenester og verktøy — Veivisningen viser aktuelle alternativer. Orkestreringen sikrer tilgang til det valgte tilbudet og videre oppfølging." id="l-guidance-orchestration">
                     <mxCell edge="1" parent="1" source="cap-01-02" style="edgeStyle=none;html=1;strokeWidth=1.5;startArrow=none;endArrow=none;exitX=0.15;exitY=1;entryX=0.15;entryY=0;exitPerimeter=0;entryPerimeter=0;" target="cap-04-05">
                         <mxGeometry relative="1" as="geometry"/>
                     </mxCell>
@@ -343,12 +343,12 @@
                         <mxGeometry height="70" width="160" x="260" y="280" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Innhente relevante opplysninger om innbyggerens situasjon, symptomer og behov som grunnlag for å vurdere hva slags hjelp som er riktig." id="iMl2hOBgCJoIfEnY6dF8-1">
+                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Kartlegge innbyggerens situasjon og symptomer og ved behov vurdere om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå." id="iMl2hOBgCJoIfEnY6dF8-1">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="180" x="40" y="119" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veiledning til rett tjeneste" tooltip="Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy. Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre." id="iMl2hOBgCJoIfEnY6dF8-2">
+                <object label="Veiledning til rett tjeneste" tooltip="Veiledning til rett tjeneste — Vise innbyggeren hvilke konkrete tjenester og verktøy som passer, hva som skiller dem og hvordan de kan tas i bruk. Veiledningen skal følge eventuelle helsefaglige vurderinger." id="iMl2hOBgCJoIfEnY6dF8-2">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="180" x="320" y="119" as="geometry"/>
                     </mxCell>
@@ -482,12 +482,12 @@
             <root>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-0"/>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-1" parent="XRjPU09xyftnQzxrwhFN-0"/>
-                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Innhente relevante opplysninger om innbyggerens situasjon, symptomer og behov som grunnlag for å vurdere hva slags hjelp som er riktig." id="cPjOmi-7Xe_jqciVZhKQ-2">
+                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Kartlegge innbyggerens situasjon og symptomer og ved behov vurdere om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå." id="cPjOmi-7Xe_jqciVZhKQ-2">
                     <mxCell parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="180" x="250" y="192" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veiledning til rett tjeneste" tooltip="Hjelpe innbygger og helsepersonell med å finne relevant, forståelig og kvalitetssikret informasjon, helsetilbud og digitale verktøy. Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre." id="cPjOmi-7Xe_jqciVZhKQ-3">
+                <object label="Veiledning til rett tjeneste" tooltip="Veiledning til rett tjeneste — Vise innbyggeren hvilke konkrete tjenester og verktøy som passer, hva som skiller dem og hvordan de kan tas i bruk. Veiledningen skal følge eventuelle helsefaglige vurderinger." id="cPjOmi-7Xe_jqciVZhKQ-3">
                     <mxCell parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="180" x="530" y="192" as="geometry"/>
                     </mxCell>
@@ -532,7 +532,7 @@
                         <mxGeometry height="65" width="160" x="260" y="460" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Avklare behov og hastegrad" tooltip="Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose." id="cPjOmi-7Xe_jqciVZhKQ-13">
+                <object label="Vurdere hjelpebehov og hastegrad" tooltip="Vurdere hjelpebehov og hastegrad — Identifisere faresignaler og vurdere alvorlighetsgrad ut fra symptomer, helsetilstand og situasjon. Avklare om egenmestring er tilstrekkelig eller om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå. Triage krever ikke at det stilles en diagnose." id="cPjOmi-7Xe_jqciVZhKQ-13">
                     <mxCell parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="65" width="160" x="260.5" y="570" as="geometry"/>
                     </mxCell>
@@ -542,7 +542,7 @@
                         <mxGeometry height="65" width="1000" x="540" y="340" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veivise til riktig hjelp" tooltip="Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre." id="cPjOmi-7Xe_jqciVZhKQ-15">
+                <object label="Veivise til relevante tjenester og verktøy" tooltip="Veivise til relevante tjenester og verktøy — Vise innbyggere og helsepersonell hvilke tilgjengelige tilbud som passer innbyggerens behov, situasjon og preferanser. Forklare forskjellene og hvordan tilbudene kan tas i bruk. Følge eventuelle helsefaglige vurderinger av hjelpebehov og hastegrad." id="cPjOmi-7Xe_jqciVZhKQ-15">
                     <mxCell parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="65" width="160" x="540" y="460" as="geometry"/>
                     </mxCell>
@@ -598,12 +598,19 @@
                         <mxPoint x="640" y="503" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="pICYtL4--E3JvRDQU-AE-5" edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-13" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-15" value="">
-                    <mxGeometry relative="1" width="160" as="geometry">
-                        <mxPoint x="520" y="570" as="sourcePoint"/>
-                        <mxPoint x="640" y="570" as="targetPoint"/>
-                    </mxGeometry>
-                </mxCell>
+                <object label="" tooltip="Kartlegging → Vurdering av hjelpebehov og hastegrad — Opplysninger om symptomer, helsetilstand og situasjon gir grunnlag for å vurdere alvorlighetsgrad og hastegrad." id="kartlegging-til-hastegrad">
+                    <mxCell edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-12" style="edgeStyle=none;html=1;endArrow=open;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-13">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Vurdering av hjelpebehov og hastegrad → Veivisning — Når det foreligger en vurdering, skal tilbudene som vises, passe til anbefalt omsorgsnivå og hastegrad. Veivisning krever ikke alltid triage." id="pICYtL4--E3JvRDQU-AE-5">
+                    <mxCell edge="1" parent="XRjPU09xyftnQzxrwhFN-1" source="cPjOmi-7Xe_jqciVZhKQ-13" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;elbow=vertical;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="cPjOmi-7Xe_jqciVZhKQ-15">
+                        <mxGeometry relative="1" width="160" as="geometry">
+                            <mxPoint x="520" y="570" as="sourcePoint"/>
+                            <mxPoint x="640" y="570" as="targetPoint"/>
+                        </mxGeometry>
+                    </mxCell>
+                </object>
                 <object label="Koordinere oppgaver og ansvar" tooltip="Koordinere oppgaver og ansvar — Gjøre tydelig hvem som har ansvar for neste oppgave, følge status og sikre at ansvar faktisk overtas ved overføring." id="WvPESsknSDP7_ne9TxKc-0">
                     <mxCell parent="XRjPU09xyftnQzxrwhFN-1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=12;fontColor=#333333;align=center;verticalAlign=middle;spacing=4;" vertex="1">
                         <mxGeometry height="62" width="160" x="820.5" y="570" as="geometry"/>
@@ -754,7 +761,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-innbygger-orkestrering" name="verdikjede-innbygger-orkestrering">
-        <mxGraphModel dx="1550" dy="924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1580" pageHeight="570" math="0" shadow="0">
+        <mxGraphModel dx="1550" dy="924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1580" pageHeight="680" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -764,12 +771,12 @@
                 <mxCell id="ork-caption" parent="1" style="text;html=1;align=left;fontFamily=Arial;fontSize=14;fontColor=#333333;" value="Les nedenfra og opp: De åpne pilene viser hvordan utvalgte kapabiliteter støtter orkestreringen, og hvordan den bidrar i hvert steg i innbyggerens verdikjede." vertex="1">
                     <mxGeometry height="24" width="1500" x="40" y="60" as="geometry"/>
                 </mxCell>
-                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Innhente relevante opplysninger om innbyggerens situasjon som grunnlag for å vurdere behovet for hjelp." id="behov">
+                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Kartlegge innbyggerens situasjon og symptomer og ved behov vurdere om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå." id="behov">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="210" x="60" y="150" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veiledning til rett tjeneste" tooltip="Veiledning til rett tjeneste — Hjelpe innbyggeren videre til et relevant tilbud, fra informasjon og egenmestring til behandling." id="veiledning">
+                <object label="Veiledning til rett tjeneste" tooltip="Veiledning til rett tjeneste — Vise innbyggeren hvilke konkrete tjenester og verktøy som passer, hva som skiller dem og hvordan de kan tas i bruk. Veiledningen skal følge eventuelle helsefaglige vurderinger." id="veiledning">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="210" x="310" y="150" as="geometry"/>
                     </mxCell>
@@ -836,10 +843,20 @@
                 </object>
                 <object label="Innhente pasientrapporterte opplysninger" tooltip="Innhente pasientrapporterte opplysninger — La innbyggeren dele mål, symptomer, funksjon og PROM-svar digitalt eller i samtale." id="rapportering">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=14;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="72" width="220" x="55" y="560" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Støtte medvirkning og representasjon" tooltip="Støtte medvirkning og representasjon — La innbyggeren påvirke valg og oppfølging, selv eller med hjelp fra en representant." id="medvirkning">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=14;fontColor=#333333;spacing=7;" vertex="1">
+                        <mxGeometry height="72" width="220" x="305" y="560" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="Vurdere hjelpebehov og hastegrad" tooltip="Vurdere hjelpebehov og hastegrad — Identifisere faresignaler og vurdere alvorlighetsgrad ut fra symptomer, helsetilstand og situasjon. Avklare om egenmestring er tilstrekkelig eller om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå. Triage krever ikke at det stilles en diagnose." id="hastegrad">
+                    <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=14;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="72" width="220" x="55" y="450" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veivise til riktig hjelp" tooltip="Veivise til riktig hjelp — Koble innbyggerens behov til aktuelle tilbud og støtte overgangen videre." id="veivise">
+                <object label="Veivise til relevante tjenester og verktøy" tooltip="Veivise til relevante tjenester og verktøy — Vise innbyggere og helsepersonell hvilke tilgjengelige tilbud som passer innbyggerens behov, situasjon og preferanser. Forklare forskjellene og hvordan tilbudene kan tas i bruk. Følge eventuelle helsefaglige vurderinger av hjelpebehov og hastegrad." id="veivise">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=14;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="72" width="220" x="305" y="450" as="geometry"/>
                     </mxCell>
@@ -864,12 +881,27 @@
                         <mxGeometry height="72" width="220" x="1305" y="450" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="" tooltip="Pasientrapportering → Orkestrering — Innbyggerens opplysninger kan følge med fra første kontakt til vurdering." id="fra-rapportering">
-                    <mxCell edge="1" parent="1" source="rapportering" style="edgeStyle=none;html=1;endArrow=open;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.083333;entryY=1;entryPerimeter=0;" target="orkestrering">
+                <object label="" tooltip="Pasientrapportering → Vurdering av hjelpebehov og hastegrad — Innbyggerens opplysninger om symptomer og funksjon inngår i vurderingen." id="fra-rapportering">
+                    <mxCell edge="1" parent="1" source="rapportering" style="edgeStyle=none;html=1;endArrow=open;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="hastegrad">
                         <mxGeometry relative="1" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="" tooltip="Veivisning → Orkestrering — Et anbefalt tilbud gir grunnlag for å koble innbyggeren til riktig tjeneste." id="fra-veivise">
+                <object label="" tooltip="Medvirkning → Veivisning — Innbyggerens preferanser bidrar til å velge mellom egnede tilbud." id="fra-medvirkning">
+                    <mxCell edge="1" parent="1" source="medvirkning" style="edgeStyle=none;html=1;endArrow=open;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="veivise">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Vurdering av hjelpebehov og hastegrad → Veivisning — Når det foreligger en vurdering, skal tilbudene som vises, passe til anbefalt omsorgsnivå og hastegrad. Veivisning krever ikke alltid triage." id="hastegrad-til-veivisning">
+                    <mxCell edge="1" parent="1" source="hastegrad" style="edgeStyle=none;html=1;endArrow=open;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="veivise">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Vurdering av hjelpebehov og hastegrad → Orkestrering — Når det haster, kan helsepersonell kobles inn direkte uten at innbyggeren først må velge mellom tilbud." id="fra-hastegrad">
+                    <mxCell edge="1" parent="1" source="hastegrad" style="edgeStyle=none;html=1;endArrow=open;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.083333;entryY=1;entryPerimeter=0;" target="orkestrering">
+                        <mxGeometry relative="1" as="geometry"/>
+                    </mxCell>
+                </object>
+                <object label="" tooltip="Veivisning → Orkestrering — Veivisningen viser aktuelle alternativer. Orkestreringen sikrer tilgang til det valgte tilbudet og videre oppfølging." id="fra-veivise">
                     <mxCell edge="1" parent="1" source="veivise" style="edgeStyle=none;html=1;endArrow=open;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.25;entryY=1;entryPerimeter=0;" target="orkestrering">
                         <mxGeometry relative="1" as="geometry"/>
                     </mxCell>
@@ -894,7 +926,7 @@
                         <mxGeometry relative="1" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="" tooltip="Orkestrering → Behovsvurdering — Opplysninger fra samtaler og verktøy blir tilgjengelige ved vurderingen." id="til-behov">
+                <object label="" tooltip="Orkestrering → Behovsvurdering — Opplysninger fra samtaler og verktøy blir tilgjengelige ved vurderingen, og nødvendig hjelp kobles inn i tide." id="til-behov">
                     <mxCell edge="1" parent="1" source="orkestrering" style="edgeStyle=none;html=1;endArrow=open;exitX=0.083333;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="behov">
                         <mxGeometry relative="1" as="geometry"/>
                     </mxCell>
@@ -928,7 +960,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="3_TVSLH0wI7r9KE9Mmbq" name="verdikjede-eksempel-forvaltning">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1500" pageHeight="550" math="0" shadow="0">
+        <mxGraphModel dx="558" dy="407" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="550" math="0" shadow="0">
             <root>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-0"/>
                 <mxCell id="qRaU_x3uJQpMFXnAplar-1" parent="qRaU_x3uJQpMFXnAplar-0"/>
@@ -1046,12 +1078,12 @@
                 <mxCell id="innbygger-caption" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#333333;" value="Orkestrering binder sammen hele forløpet. De øvrige kapabilitetene er vist under steget der de er mest relevante." vertex="1">
                     <mxGeometry height="24" width="1250" x="40" y="80" as="geometry"/>
                 </mxCell>
-                <object label="Forstå behov, symptomer og kontekst" tooltip="Innhente relevante opplysninger om innbyggerens situasjon, symptomer og behov for å vurdere hva slags hjelp som er riktig." id="innbygger-behov">
+                <object label="Forstå behov, symptomer og kontekst" tooltip="Forstå behov, symptomer og kontekst — Kartlegge innbyggerens situasjon og symptomer og ved behov vurdere om det trengs helsehjelp, hvor raskt og på hvilket omsorgsnivå." id="innbygger-behov">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="180" x="67.5" y="155" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veiledning til rett tjeneste" tooltip="Hjelpe innbyggeren videre til et relevant tilbud, fra informasjon og egenmestring til helsepersonell og behandling." id="innbygger-veiledning">
+                <object label="Veiledning til rett tjeneste" tooltip="Veiledning til rett tjeneste — Vise innbyggeren hvilke konkrete tjenester og verktøy som passer, hva som skiller dem og hvordan de kan tas i bruk. Veiledningen skal følge eventuelle helsefaglige vurderinger." id="innbygger-veiledning">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=valueStream;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=16;fontColor=#333333;align=center;verticalAlign=middle;spacing=8;" vertex="1">
                         <mxGeometry height="86" width="180" x="347.5" y="155" as="geometry"/>
                     </mxCell>
@@ -1109,7 +1141,7 @@
                         <mxGeometry height="65" width="235" x="40" y="330" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Avklare behov og hastegrad" tooltip="Innhente opplysninger om behov, vurdere alvorlighet og hastegrad, fange faresignaler og anbefale et trygt neste steg. Skill vurdering/triage fra diagnose.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren beskriver situasjonen og får råd om hvor raskt det trengs hjelp, og hva som er et trygt neste steg." id="innbygger-hastegrad">
+                <object label="Vurdere hjelpebehov og hastegrad" tooltip="Vurdere hjelpebehov og hastegrad — Vurdere om egenmestring er tilstrekkelig eller om det trengs helsehjelp. Dette er ikke det samme som å stille en diagnose.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren får vite hva slags hjelp som trengs og hvor raskt." id="innbygger-hastegrad">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="65" width="235" x="40" y="405" as="geometry"/>
                     </mxCell>
@@ -1119,7 +1151,7 @@
                         <mxGeometry height="65" width="235" x="320" y="330" as="geometry"/>
                     </mxCell>
                 </object>
-                <object label="Veivise til riktig hjelp" tooltip="Koble behov til selvhjelp, digital konsultasjon, kommunalt tilbud, fastlege, legevakt eller spesialisthelsetjeneste, og støtte overgangen videre.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren får veiledning til et tilbud som passer behovet, eller råd om hva som kan gjøres på egen hånd." id="innbygger-veivise">
+                <object label="Veivise til relevante tjenester og verktøy" tooltip="Veivise til relevante tjenester og verktøy — Presentere konkrete tilbud som passer innbyggerens behov og preferanser og følger eventuelle helsefaglige råd.&lt;br&gt;&lt;br&gt;For innbygger: Innbyggeren kan sammenligne tilbudene og se hvordan de kan tas i bruk." id="innbygger-veivise">
                     <mxCell parent="1" style="html=1;whiteSpace=wrap;shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontFamily=Arial;fontSize=13;fontColor=#333333;spacing=7;" vertex="1">
                         <mxGeometry height="65" width="235" x="320" y="405" as="geometry"/>
                     </mxCell>
