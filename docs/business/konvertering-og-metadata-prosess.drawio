@@ -13,7 +13,7 @@
                 <mxCell id="source_files" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Kildedokumenter&lt;br&gt;PDF, DOCX, HTML m.m." vertex="1">
                     <mxGeometry height="70" width="130" x="280" y="80" as="geometry"/>
                 </mxCell>
-                <mxCell id="metadata_schema" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Metadata-skjema (PROV-O)&lt;br&gt;metadata-schema.prov.md + .json" vertex="1">
+                <mxCell id="metadata_schema" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Metadata-skjema&lt;br&gt;stamme + DF-profil&lt;br&gt;metadata-schema.df.json" vertex="1">
                     <mxGeometry height="70" width="130" x="520" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="p1" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.application;appType=proc;archiType=rounded;fontColor=#333333;fontSize=14;" value="Finn kilder/&lt;br&gt;last ned" vertex="1">
@@ -31,7 +31,7 @@
                 <mxCell id="datalab" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.service;fontColor=#333333;" value="Datalab API" vertex="1">
                     <mxGeometry height="70" width="130" x="280" y="400" as="geometry"/>
                 </mxCell>
-                <mxCell id="converted_files" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Konvertert filoutput&lt;br&gt;Markdown&lt;br&gt;ekstraherte bilder&amp;nbsp;&lt;br&gt;metadata" vertex="1">
+                <mxCell id="converted_files" parent="1" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;shape=mxgraph.archimate3.businessObject;overflow=fill;fontColor=#333333;" value="Konvertert filoutput&lt;br&gt;Markdown&lt;br&gt;ekstraherte bilder&amp;nbsp;&lt;br&gt;metadata i sidefil" vertex="1">
                     <mxGeometry height="70" width="130" x="520" y="400" as="geometry"/>
                 </mxCell>
                 <mxCell id="e_creator_source" edge="1" parent="1" source="source_creator" style="html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#666666;fontColor=#333333;" target="source_files" value="utgir / leverer">

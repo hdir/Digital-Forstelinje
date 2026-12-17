@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "metadata-schema.df.json",
+  "title": "Digital førstelinje: applikasjonsprofil for dokumentmetadata",
+  "description": "DF application profile of the shared metadata core (metadata-schema.stamme.json). One record per original document, stored as YAML front matter in a sidecar file. Top-level keys describe the focus entity: the original document as stored in the repository. Other entities (such as the Markdown conversion), agents and activities are listed in entities, agents and activities. Every record that is valid against this profile is also valid against the core. See metadata-stamme-og-applikasjonsprofiler.md.",
+  "type": "object",
+  "allOf": [
+    { "$ref": "#/$defs/Entity" },
+    {
+      "anyOf": [
+        { "required": ["localPath"] },
+        { "required": ["onlineUrl"] }
+      ]
+    }
+  ],
+  "required": [
+    "id",
+    "type",
+    "title",
+    "language",
+    "information_categories",
+    "accessRights",
+    "format",
+    "metadata_confidence"
+  ],
+  "properties": {
+    "entities": {
+      "type": "array",
+      "description": "Other entities in the graph, for example the Markdown conversion (MD-<id>), a consultation or a document this one responds to. The PROV class prov:Entity is implied.",
+      "items": { "$ref": "#/$defs/EntityItem" }
+    },
+    "agents": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Agent" }
+    },
+    "activities": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Activity" }
+    }
+  },
+  "unevaluatedProperties": false,
+  "$defs": {
+    "Id": {
+      "type": "string",
+      "pattern": "^\\S+$",
+      "description": "Internal identifier; JSON-LD @id, a relative IRI resolved against the profile's @base."
+    },
+    "Reference": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The id of an object in this record or of another record in the repository, or an absolute IRI/URL."
+    },
+    "References": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Reference" },
+      "uniqueItems": true
+    },
+    "Date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "DateTime": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "DateOrDateTime": {
+      "anyOf": [
+        { "$ref": "#/$defs/Date" },
+        { "$ref": "#/$defs/DateTime" }
+      ]
+    },
+    "HttpUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "Entity": {
+      "type": "object",
+      "description": "Properties shared by the focus entity and the items in entities.",
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "type": {
+          "description": "dcterms:type; document type. Not the PROV class.",
+          "$ref": "#/$defs/DocumentType"
+        },
+        "title": { "type": "string", "minLength": 1, "description": "dcterms:title" },
+        "alternative": { "type": "string", "minLength": 1, "description": "dcterms:alternative" },
+        "abstract": { "type": "string", "minLength": 1, "description": "dcterms:abstract" },
+        "subject": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "description": "dcterms:subject; free text."
+        },
+        "identifier": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "dcterms:identifier; business identifiers published by the author or source, such as a NOU number, case number, ISBN or DOI. Prefer URI forms (https://doi.org/..., urn:isbn:...). Not the internal id."
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "dcat:version; the version label published by the source. DCMI Terms has no version literal."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["nb", "nn", "no", "en", "mul"],
+          "description": "dcterms:language"
+        },
+        "issued": { "$ref": "#/$defs/Date", "description": "dcterms:issued" },
+        "modified": { "$ref": "#/$defs/Date", "description": "dcterms:modified" },
+        "accessRights": {
+          "type": "string",
+          "enum": ["web_published", "open", "restricted", "secret"],
+          "description": "dcterms:accessRights"
+        },
+        "web_published": { "type": "boolean" },
+        "information_categories": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/InformationCategory" }
+        },
+        "normative_level": {
+          "type": "string",
+          "enum": [
+            "none",
+            "descriptive",
+            "advisory",
+            "guideline",
+            "recommended_standard",
+            "mandatory_standard",
+            "legal_or_regulatory",
+            "formal_decision"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["current", "superseded", "draft", "historical", "unknown"]
+        },
+        "metadata_confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "notes": { "type": "string" },
+        "format": {
+          "type": "string",
+          "enum": ["pdf", "docx", "pptx", "xlsx", "html", "csv", "epub", "md", "other"]
+        },
+        "localPath": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path from the repository root to the file."
+        },
+        "onlineUrl": { "$ref": "#/$defs/HttpUrl" },
+        "onlineStatus": {
+          "type": "string",
+          "enum": ["verified", "candidate", "not_found", "not_checked", "not_applicable"]
+        },
+        "generatedAtTime": {
+          "$ref": "#/$defs/DateOrDateTime",
+          "description": "prov:generatedAtTime. On the focus entity: when the repository copy was retrieved. On MD-<id>: when the conversion produced the file."
+        },
+        "invalidatedAtTime": { "$ref": "#/$defs/DateOrDateTime" },
+        "qualifiedAttribution": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/QualifiedAttribution" }
+        },
+        "wasGeneratedBy": { "$ref": "#/$defs/Reference" },
+        "wasInvalidatedBy": { "$ref": "#/$defs/Reference" },
+        "wasDerivedFrom": { "$ref": "#/$defs/References" },
+        "hadPrimarySource": { "$ref": "#/$defs/References" },
+        "wasQuotedFrom": { "$ref": "#/$defs/References" },
+        "wasRevisionOf": { "$ref": "#/$defs/References" },
+        "alternateOf": { "$ref": "#/$defs/References" },
+        "specializationOf": { "$ref": "#/$defs/References" },
+        "hadMember": { "$ref": "#/$defs/References" }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": { "onlineStatus": { "const": "verified" } },
+            "required": ["onlineStatus"]
+          },
+          "then": { "required": ["onlineUrl"] }
+        }
+      ]
+    },
+    "EntityItem": {
+      "$ref": "#/$defs/Entity",
+      "required": ["id"],
+      "unevaluatedProperties": false
+    },
+    "DocumentType": {
+      "type": "string",
+      "enum": [
+        "report",
+        "directive_or_assignment",
+        "strategy_or_plan",
+        "analysis_or_evaluation",
+        "legal_assessment",
+        "guidance",
+        "standard_or_requirement",
+        "consultation_response",
+        "submission_or_feedback",
+        "research_publication",
+        "presentation_or_note",
+        "summary",
+        "other"
+      ]
+    },
+    "InformationCategory": {
+      "type": "string",
+      "enum": [
+        "descriptive",
+        "empirical_evidence",
+        "stakeholder_view",
+        "problem_or_challenge",
+        "need_or_requirement",
+        "goal_or_outcome",
+        "proposal_or_measure",
+        "recommendation",
+        "decision_or_mandate",
+        "legal_or_regulatory",
+        "technical_or_architectural",
+        "organizational_or_governance",
+        "economic_or_financial",
+        "risk_or_security",
+        "privacy_or_data_protection",
+        "implementation_or_operations",
+        "evaluation_or_effects",
+        "research_or_method",
+        "definitions_or_terminology",
+        "other"
+      ]
+    },
+    "QualifiedAttribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent", "hadRole"],
+      "properties": {
+        "agent": { "$ref": "#/$defs/Reference" },
+        "hadRole": {
+          "type": "string",
+          "enum": [
+            "http://purl.org/dc/terms/creator",
+            "http://purl.org/dc/terms/contributor",
+            "http://purl.org/dc/terms/publisher"
+          ]
+        }
+      }
+    },
+    "Agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "name"],
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "type": {
+          "type": "string",
+          "enum": [
+            "http://www.w3.org/ns/prov#Agent",
+            "http://www.w3.org/ns/prov#Person",
+            "http://www.w3.org/ns/prov#Organization",
+            "http://www.w3.org/ns/prov#SoftwareAgent"
+          ],
+          "description": "PROV agent class (JSON-LD @type in the agents scope)."
+        },
+        "name": { "type": "string", "minLength": 1 },
+        "identifier": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "dcterms:identifier, for example an organization number."
+        },
+        "actedOnBehalfOf": { "$ref": "#/$defs/References" },
+        "stakeholder_category": { "$ref": "#/$defs/StakeholderCategory" }
+      }
+    },
+    "StakeholderCategory": {
+      "type": "string",
+      "enum": [
+        "helsetjeneste",
+        "offentlig_forvaltning",
+        "forskning_utdanning",
+        "helsepersonell",
+        "ideell_organisasjon",
+        "kommunesektor",
+        "naeringsliv",
+        "privatperson",
+        "anonym",
+        "ukjent"
+      ]
+    },
+    "Activity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id"],
+      "description": "The PROV class prov:Activity is implied.",
+      "properties": {
+        "id": { "$ref": "#/$defs/Id" },
+        "label": { "type": "string", "minLength": 1 },
+        "activityType": { "type": "string", "format": "uri" },
+        "used": { "$ref": "#/$defs/References" },
+        "wasAssociatedWith": { "$ref": "#/$defs/References" },
+        "qualifiedAssociation": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/QualifiedAssociation" }
+        },
+        "wasInformedBy": { "$ref": "#/$defs/References" },
+        "startedAtTime": { "$ref": "#/$defs/DateTime" },
+        "endedAtTime": { "$ref": "#/$defs/DateTime" }
+      }
+    },
+    "QualifiedAssociation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent"],
+      "properties": {
+        "agent": { "$ref": "#/$defs/Reference" },
+        "hadRole": { "type": "string", "format": "uri" },
+        "hadPlan": { "$ref": "#/$defs/Reference" }
+      }
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 Dette er en separat modell for metadata og proveniens for dokumenter i kunnskapslageret. JSON Schema-varianten er [metadata-schema.prov.json](metadata-schema.prov.json). Modellen er tatt i bruk for de 21 katalogiserte dokumentene i `private/markdown` fra 11. desember 2026. Øvrige samlinger er ikke migrert; det eldre Dublin Core-forslaget er uendret.
 
+En foreslått etterfølger, DF-profilen av den felles metadatastammen med sidefiler og originalen som fokusentitet, er beskrevet i [metadata-stamme-og-applikasjonsprofiler.md](metadata-stamme-og-applikasjonsprofiler.md) og [metadata-schema.df.json](metadata-schema.df.json).
+
 ## Migrering av private dokumenter
 
 Opprinnelige YAML-metadata er bevart uendret i `private/metadata-old/<dokument-ID>.yaml`. `private/metadata-old/migration.json` kobler sikkerhetskopiene til dokumentstiene og registrerer datogrunnlag, konverteringskjøringer og kontrollsummer. Dokumenttekst, bilder og originalfiler er ikke endret. Arbeidsnotatet `Rapport 2b_V0.8.md`, som mangler katalogmetadata, er ikke migrert.

@@ -1,0 +1,77 @@
+# Felles metadatastamme: JSON Schema (Draft 2020-12) skrevet i YAML.
+# Samme innhold som metadata-schema.stamme.json, som er den kanoniske varianten.
+# Endre JSON-filen og generer denne på nytt, slik at de ikke kommer ut av takt.
+
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: metadata-schema.stamme.json
+title: Felles metadatastamme
+description: Shared, flat core for document metadata in Architecture-collector and Digital førstelinje. Each key
+  is a property of the one prov:Entity the record describes. Only id is required. Keys outside the core are allowed;
+  application profiles decide which. See metadata-stamme-og-applikasjonsprofiler.md.
+type: object
+required:
+- id
+properties:
+  id:
+    type: string
+    pattern: ^\S+$
+    description: Internal identifier of the entity in the collection. Mapped to JSON-LD @id (a relative IRI resolved
+      against the profile's @base), not to a vocabulary term.
+  title:
+    type: string
+    minLength: 1
+    description: dcterms:title
+  abstract:
+    type: string
+    description: dcterms:abstract
+  type:
+    type: string
+    minLength: 1
+    description: dcterms:type; text or IRI. Not the PROV class.
+  subject:
+    type: array
+    items:
+      type: string
+      minLength: 1
+    description: dcterms:subject; text or IRI.
+  issued:
+    $ref: '#/$defs/Date'
+    description: dcterms:issued; first formal publication.
+  modified:
+    $ref: '#/$defs/Date'
+    description: dcterms:modified; date of the version the record describes.
+  wasAttributedTo:
+    $ref: '#/$defs/References'
+    description: prov:wasAttributedTo; text or IRI.
+  generatedAtTime:
+    $ref: '#/$defs/DateOrDateTime'
+    description: prov:generatedAtTime
+  invalidatedAtTime:
+    $ref: '#/$defs/DateOrDateTime'
+    description: prov:invalidatedAtTime
+  hadPrimarySource:
+    $ref: '#/$defs/References'
+    description: prov:hadPrimarySource
+  wasDerivedFrom:
+    $ref: '#/$defs/References'
+    description: prov:wasDerivedFrom
+  wasRevisionOf:
+    $ref: '#/$defs/References'
+    description: prov:wasRevisionOf
+$defs:
+  References:
+    type: array
+    items:
+      type: string
+      minLength: 1
+      description: IRI, URL, path to another file, or the id of another record.
+  Date:
+    type: string
+    format: date
+    pattern: ^\d{4}-\d{2}-\d{2}$
+  DateOrDateTime:
+    anyOf:
+    - $ref: '#/$defs/Date'
+    - type: string
+      format: date-time
+      pattern: ^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$
