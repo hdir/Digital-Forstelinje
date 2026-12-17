@@ -16,17 +16,25 @@ The metadata follows the Digital førstelinje profile of the shared metadata cor
 
 ### File layout
 
-Each collection has one sidecar file per original document:
+Each original document has one sidecar file. The sidecar is stored next to the original in `input/`:
 
 ```text
 background/<collection>/
-  input/<original file>                 original document (PDF, DOCX, ...)
+  input/<name>.<ext>                    original document (PDF, DOCX, ...)
+  input/<name>.metadata.md              sidecar: YAML front matter only
   markdown/<name>.md                    Markdown conversion, no front matter
   markdown/<name>/                      images extracted from the conversion
-  metadata/<id>.md                      sidecar: YAML front matter only
 ```
 
-The sidecar is named after the document's internal `id`, for example `ANNET-033.md`. The name does not change when the original or the Markdown file is renamed. The sidecar points to both files with `localPath`.
+`<name>` is the original's file name without its extension. The converter uses the same name for the Markdown file, so the original, the sidecar and the conversion share one name. Example: `input/rapport.docx`, `input/rapport.metadata.md` and `markdown/rapport.md`.
+
+- The sidecar lies next to the original, because the metadata describes the original. The converter only reads PDF, DOCX, PPTX, XLSX, EPUB and HTML files from `input/`, so the sidecar is never converted. It is also kept out of `markdown/`, where tools that read all `*.md` files would mistake it for a converted document.
+- The `.metadata.md` suffix marks the file as a sidecar. Tools find sidecars with the pattern `*.metadata.md`.
+- File names without extension must be unique within `input/`. For example, `rapport.pdf` and `rapport.docx` cannot both be stored there, because they would share both the sidecar and the Markdown file.
+- If the original or the Markdown file is renamed, rename the sidecar and update `localPath` in the same change. The internal `id` does not change.
+- If the original is only available online and is not stored in the repository, the sidecar is still placed in `input/`, with a name chosen for the document. The record then has `onlineUrl` instead of `localPath`.
+
+The sidecar points to the original and to the Markdown file with `localPath`.
 
 ### What the sidecar contains
 
@@ -36,15 +44,15 @@ The sidecar is named after the document's internal `id`, for example `ANNET-033.
 
 ### Procedure
 
-1. **Collect the original.** Store it in `input/`. Choose the next free `id` in the collection and create the sidecar. Record the original's format, local path, online URL and retrieval date.
+1. **Collect the original.** Store it in `input/`. Choose the next free `id` in the collection and create the sidecar `input/<name>.metadata.md` next to it. Record the original's format, local path, online URL and retrieval date.
 2. **Convert to Markdown.** Run the converter and record its start and end times in UTC. Check the Markdown file and the extracted images. Add `MD-<id>` and `CONVERT-<id>` to the sidecar. Do not add front matter to the Markdown file.
 3. **Describe the original.** Read the Markdown file and fill in the descriptive metadata at the top level of the sidecar, because it describes the original document. Add business identifiers only when the source publishes them, and do not invent missing values. Record the method and any uncertainty in `notes` and `metadata_confidence`, and optionally add `CATALOG-<id>`.
-4. **Validate.** Validate the sidecar against `metadata-schema.df.json`, with format checking enabled. Also check the rules JSON Schema cannot express: all `localPath` values exist, references resolve, IDs are unique across the repository, and every Markdown file has exactly one sidecar.
+4. **Validate.** Validate the sidecar against `metadata-schema.df.json`, with format checking enabled. Also check the rules JSON Schema cannot express: all `localPath` values exist, references resolve, IDs are unique across the repository, every original in `input/` has exactly one sidecar with the same name, the focus entity's `localPath` is the original next to the sidecar, and every Markdown file is described by exactly one sidecar.
 5. **Quality assurance.** Review the metadata and the Markdown together, and correct the sidecar where needed.
 
 ### New versions
 
 - **Reconversion of the same original** (new converter or processing method): overwrite the Markdown file, and update `MD-<id>` and `CONVERT-<id>` in the sidecar. The descriptive metadata is kept, because it describes the original. Earlier conversions remain in the Git history.
-- **New version of the original from the source:** create a new sidecar with a new `id`, `wasRevisionOf` pointing to the previous record, and the new `version` or `modified` date. Set `status: superseded` on the previous record.
+- **New version of the original from the source:** store the new original under a new file name, and create its sidecar with a new `id`, `wasRevisionOf` pointing to the previous record, and the new `version` or `modified` date. Set `status: superseded` on the previous record.
 
 Existing documents still have their metadata as front matter in the Markdown files. They must be migrated to sidecar files before the validator and the `konvertering-og-metadata` skill are switched to this procedure.

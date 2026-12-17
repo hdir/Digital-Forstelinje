@@ -58,7 +58,7 @@ Regler:
 JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjema i YAML: [metadata-schema.df.yaml](metadata-schema.df.yaml). JSON-LD-kontekst: [metadata-context.df.jsonld](metadata-context.df.jsonld), som importerer stammekonteksten. Eksempel: [metadata-schema.df.eksempel.md](metadata-schema.df.eksempel.md).
 
 - **Hva posten beskriver:** originaldokumentet slik det er lagret i repoet. Det er fokusentiteten, og feltene står på øverste nivå. Markdown-konverteringen er bare et arbeidsformat for maskinell behandling. Den er en egen entitet, `MD-<id>`, med bare forvaltningsdata.
-- **Lagring:** én sidefil per originaldokument, `<samling>/metadata/<id>.md`. Filen har bare YAML-frontmatter. Markdown-konverteringen har ingen frontmatter. Se [Konvertering og metadata](../../docs/business/konvertering-og-metadata-prosess.md).
+- **Lagring:** én sidefil per originaldokument, ved siden av originalen: `<samling>/input/<navn>.metadata.md`, der `<navn>` er originalens filnavn uten filtype. Markdown-filen heter `<samling>/markdown/<navn>.md`. Sidefilen har bare YAML-frontmatter, og Markdown-konverteringen har ingen frontmatter. Filnavn uten filtype må være unike i `input/`. Finnes originalen bare på nett, ligger sidefilen likevel i `input/`. Se [Konvertering og metadata](../../docs/business/konvertering-og-metadata-prosess.md).
 - **Påkrevd (forslag, DF bestemmer):** `id`, `type`, `title`, `language`, `information_categories`, `accessRights`, `format`, `metadata_confidence`, og `localPath` eller `onlineUrl`.
 - **Kontrollerte verdier:** lukkede lister uten SKOS, f.eks. `language` og dokumenttypene, som nå står i `type`. `subject` er fritekst.
 - **Andre Dublin Core-termer:** `alternative`, `language`, `accessRights` og `identifier`.
@@ -115,7 +115,7 @@ Importadressen i DF-konteksten er også en plassholder og må peke til en publis
 ### Nye versjoner
 
 - **Ny konvertering av samme original,** f.eks. med en ny konverterer eller metode: `MD-<id>` og `CONVERT-<id>` oppdateres i sidefilen. ID-ene beholdes, og beskrivende metadata endres bare hvis innholdet tolkes annerledes. Tidligere konverteringer finnes i Git-historikken.
-- **Ny versjon av originalen fra kilden:** ny sidefil med ny `id`, `wasRevisionOf` til forrige post og ny `version` eller `modified`. Forrige post får `status: superseded`.
+- **Ny versjon av originalen fra kilden:** ny original med nytt filnavn og ny sidefil med ny `id`, `wasRevisionOf` til forrige post og ny `version` eller `modified`. Forrige post får `status: superseded`.
 
 ## 5. Begrunnelse
 
@@ -129,6 +129,7 @@ Importadressen i DF-konteksten er også en plassholder og må peke til en publis
 - **Påkrevd `id` i stammen.** Uten en stabil intern ID kan poster ikke refereres på tvers av filer og samlinger. JSON-LD bruker `@id` til nodens identitet, så det trengs ingen egen term.
 - **Originalen som fokus i DF.** DF samler dokumenter for videre behandling. Markdown er bare et middel, så metadataene skal beskrive originalen og ikke konverteringen.
 - **Sidefiler i DF.** Konvertereren skriver Markdown-filen på nytt ved ny konvertering. Metadata i en egen fil overlever ny konvertering, og originaler uten Markdown kan også katalogiseres. YAML-frontmatter i sidefilen kan leses av de samme verktøyene som frontmatter i Markdown.
+- **Sidefilen ved originalen.** Metadataene beskriver originalen, og navnet `<navn>.metadata.md` kobler sidefilen til originalen og Markdown-filen uten en egen katalog. Konvertereren leser bare dokumentformatene i `input/`, så sidefilen blir ikke konvertert. I `markdown/` kunne verktøy som leser alle `*.md`-filer, ha tolket den som et konvertert dokument.
 
 ## 6. Hva må gjøres
 
@@ -142,7 +143,7 @@ Importadressen i DF-konteksten er også en plassholder og må peke til en publis
 
 **DF**
 
-- Flytte metadata fra frontmatter i Markdown-filene til sidefiler i `<samling>/metadata/`. Originalen blir fokusentitet, og fokusfeltene flyttes fra `metadata` til øverste nivå. Markdown-entiteten reduseres til `MD-<id>`.
+- Flytte metadata fra frontmatter i Markdown-filene til sidefiler `<samling>/input/<navn>.metadata.md` ved siden av originalene. Originalen blir fokusentitet, og fokusfeltene flyttes fra `metadata` til øverste nivå. Markdown-entiteten reduseres til `MD-<id>`.
 - Flytte `document_type` til `type` (`dcterms:type`). PROV-klassen skrives ikke i `type`.
 - Erstatte `retrievedDate` på originalen med `generatedAtTime`.
 - Flytte eksterne identifikatorer fra `notes` og sikkerhetskopiene i `private/metadata-old` til `identifier`.

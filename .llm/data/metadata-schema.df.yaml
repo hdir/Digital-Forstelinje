@@ -6,7 +6,8 @@ $schema: https://json-schema.org/draft/2020-12/schema
 $id: metadata-schema.df.json
 title: 'Digital førstelinje: applikasjonsprofil for dokumentmetadata'
 description: 'DF application profile of the shared metadata core (metadata-schema.stamme.json). One record per original
-  document, stored as YAML front matter in a sidecar file. Top-level keys describe the focus entity: the original
+  document, stored as YAML front matter in a sidecar file next to the original: input/<name>.metadata.md, where <name>
+  is the original''s file name without extension. Top-level keys describe the focus entity: the original
   document as stored in the repository. Other entities (such as the Markdown conversion), agents and activities
   are listed in entities, agents and activities. Every record that is valid against this profile is also valid against
   the core. See metadata-stamme-og-applikasjonsprofiler.md.'

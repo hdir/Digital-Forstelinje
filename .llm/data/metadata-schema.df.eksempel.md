@@ -1,6 +1,8 @@
 ---
 # Eksempel på sidefil (sidecar) etter DF-profilen: metadata-schema.df.json.
-# I bruk ligger filen i background/annet/metadata/ANNET-033.md og inneholder bare denne frontmatteren.
+# I bruk ligger filen ved siden av originalen, i
+# background/annet/input/helsereformutvalget-nou202620260012000ddddocx.metadata.md,
+# og inneholder bare denne frontmatteren.
 # Verdiene er hentet fra dagens metadata for NOU 2026: 12. Tidspunktene for konvertering
 # og katalogisering er illustrasjoner.
 #
