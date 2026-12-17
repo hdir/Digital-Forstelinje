@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@import": "https://example.org/digital-forstelinje/context/metadata-context.stamme.jsonld",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "df": "https://example.org/digital-forstelinje/vocab#",
+    "schema": "https://schema.org/",
+    "alternative": "dcterms:alternative",
+    "identifier": {
+      "@id": "dcterms:identifier",
+      "@container": "@set"
+    },
+    "version": "dcat:version",
+    "language": "dcterms:language",
+    "accessRights": "dcterms:accessRights",
+    "format": "dcterms:format",
+    "web_published": "df:web_published",
+    "information_categories": {
+      "@id": "df:information_categories",
+      "@container": "@set"
+    },
+    "normative_level": "df:normative_level",
+    "status": "df:status",
+    "metadata_confidence": "df:metadata_confidence",
+    "notes": "df:notes",
+    "localPath": "df:localPath",
+    "onlineUrl": {
+      "@id": "schema:url",
+      "@type": "@id"
+    },
+    "onlineStatus": "df:onlineStatus",
+    "entities": {
+      "@id": "df:entity",
+      "@container": "@set"
+    },
+    "agents": {
+      "@id": "df:agent",
+      "@container": "@set",
+      "@context": {
+        "type": "@type",
+        "name": "foaf:name",
+        "actedOnBehalfOf": {
+          "@id": "prov:actedOnBehalfOf",
+          "@type": "@id",
+          "@container": "@set"
+        },
+        "stakeholder_category": "df:stakeholder_category"
+      }
+    },
+    "activities": {
+      "@id": "df:activity",
+      "@container": "@set",
+      "@context": {
+        "label": "rdfs:label",
+        "activityType": {
+          "@id": "prov:type",
+          "@type": "@id"
+        },
+        "used": {
+          "@id": "prov:used",
+          "@type": "@id",
+          "@container": "@set"
+        },
+        "wasAssociatedWith": {
+          "@id": "prov:wasAssociatedWith",
+          "@type": "@id",
+          "@container": "@set"
+        },
+        "wasInformedBy": {
+          "@id": "prov:wasInformedBy",
+          "@type": "@id",
+          "@container": "@set"
+        },
+        "startedAtTime": {
+          "@id": "prov:startedAtTime",
+          "@type": "xsd:dateTime"
+        },
+        "endedAtTime": {
+          "@id": "prov:endedAtTime",
+          "@type": "xsd:dateTime"
+        }
+      }
+    },
+    "qualifiedAttribution": {
+      "@id": "prov:qualifiedAttribution",
+      "@container": "@set",
+      "@context": {
+        "agent": {
+          "@id": "prov:agent",
+          "@type": "@id"
+        },
+        "hadRole": {
+          "@id": "prov:hadRole",
+          "@type": "@id"
+        }
+      }
+    },
+    "qualifiedAssociation": {
+      "@id": "prov:qualifiedAssociation",
+      "@container": "@set",
+      "@context": {
+        "agent": {
+          "@id": "prov:agent",
+          "@type": "@id"
+        },
+        "hadRole": {
+          "@id": "prov:hadRole",
+          "@type": "@id"
+        },
+        "hadPlan": {
+          "@id": "prov:hadPlan",
+          "@type": "@id"
+        }
+      }
+    },
+    "wasGeneratedBy": {
+      "@id": "prov:wasGeneratedBy",
+      "@type": "@id"
+    },
+    "wasInvalidatedBy": {
+      "@id": "prov:wasInvalidatedBy",
+      "@type": "@id"
+    },
+    "wasQuotedFrom": {
+      "@id": "prov:wasQuotedFrom",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "alternateOf": {
+      "@id": "prov:alternateOf",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "specializationOf": {
+      "@id": "prov:specializationOf",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "hadMember": {
+      "@id": "prov:hadMember",
+      "@type": "@id",
+      "@container": "@set"
+    }
+  }
+}

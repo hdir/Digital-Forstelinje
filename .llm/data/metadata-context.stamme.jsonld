@@ -1,0 +1,46 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@base": "https://example.org/digital-forstelinje/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "id": "@id",
+    "title": "dcterms:title",
+    "abstract": "dcterms:abstract",
+    "type": "dcterms:type",
+    "subject": {
+      "@id": "dcterms:subject",
+      "@container": "@set"
+    },
+    "issued": {
+      "@id": "dcterms:issued",
+      "@type": "xsd:date"
+    },
+    "modified": {
+      "@id": "dcterms:modified",
+      "@type": "xsd:date"
+    },
+    "wasAttributedTo": {
+      "@id": "prov:wasAttributedTo",
+      "@container": "@set"
+    },
+    "generatedAtTime": "prov:generatedAtTime",
+    "invalidatedAtTime": "prov:invalidatedAtTime",
+    "hadPrimarySource": {
+      "@id": "prov:hadPrimarySource",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "wasDerivedFrom": {
+      "@id": "prov:wasDerivedFrom",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "wasRevisionOf": {
+      "@id": "prov:wasRevisionOf",
+      "@type": "@id",
+      "@container": "@set"
+    }
+  }
+}

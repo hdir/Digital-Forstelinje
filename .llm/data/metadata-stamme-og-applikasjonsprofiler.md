@@ -12,7 +12,7 @@ Architecture-collector (AC) og DF beskriver dokumentene sine med metadata som de
 
 ## 2. Stammen
 
-Hver nøkkel er en egenskap ved ressursen posten beskriver, én `prov:Entity`. JSON Schema: [metadata-schema.stamme.json](metadata-schema.stamme.json), med samme skjema i YAML: [metadata-schema.stamme.yaml](metadata-schema.stamme.yaml). JSON-filen er den kanoniske varianten, og YAML-filen genereres fra den.
+Hver nøkkel er en egenskap ved ressursen posten beskriver, én `prov:Entity`. JSON Schema: [metadata-schema.stamme.json](metadata-schema.stamme.json), med samme skjema i YAML: [metadata-schema.stamme.yaml](metadata-schema.stamme.yaml). JSON-LD-kontekst: [metadata-context.stamme.jsonld](metadata-context.stamme.jsonld). JSON Schema- og YAML-filene beskriver validering; konteksten kobler nøklene til vokabulartermer.
 
 | Nøkkel | Term | Betydning | Verdi |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Regler:
 
 ## 4. Profil for Digital førstelinje
 
-JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjema i YAML: [metadata-schema.df.yaml](metadata-schema.df.yaml). Eksempel: [metadata-schema.df.eksempel.md](metadata-schema.df.eksempel.md).
+JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjema i YAML: [metadata-schema.df.yaml](metadata-schema.df.yaml). JSON-LD-kontekst: [metadata-context.df.jsonld](metadata-context.df.jsonld), som importerer stammekonteksten. Eksempel: [metadata-schema.df.eksempel.md](metadata-schema.df.eksempel.md).
 
 - **Hva posten beskriver:** originaldokumentet slik det er lagret i repoet. Det er fokusentiteten, og feltene står på øverste nivå. Markdown-konverteringen er bare et arbeidsformat for maskinell behandling. Den er en egen entitet, `MD-<id>`, med bare forvaltningsdata.
 - **Lagring:** én sidefil per originaldokument, `<samling>/metadata/<id>.md`. Filen har bare YAML-frontmatter. Markdown-konverteringen har ingen frontmatter. Se [Konvertering og metadata](../../docs/business/konvertering-og-metadata-prosess.md).
@@ -82,6 +82,18 @@ JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjem
   - PROV-klassen skrives ikke i `type`. Den følger av listen objektet står i: øverste nivå og `entities` er `prov:Entity`, `activities` er `prov:Activity`. For aktører angir `type` PROV-klassen (`Person`, `Organization`, `SoftwareAgent` eller `Agent`).
   - En referanse er `id` til et objekt i samme post eller til en annen post i repoet, eller en absolutt IRI eller URL.
   - Ukjente felt avvises.
+
+### JSON-LD-kontekster (forslag)
+
+JSON-LD-kontekstene supplerer JSON Schema; de erstatter ikke valideringen. [Stammekonteksten](metadata-context.stamme.jsonld) kobler fellesfeltene til DCMI Terms og PROV-O. Den kobler `id` til JSON-LD `@id`, og relasjonsfeltene som inneholder objektreferanser, til IRI-verdier. `wasAttributedTo` forblir uten IRI-tvang fordi stammen tillater både tekst og IRI.
+
+[DF-konteksten](metadata-context.df.jsonld) importerer stammekonteksten og legger til DF-feltene. Den bruker scoped context for `agents.type`, der `type` betyr JSON-LD `@type` (PROV-klassen), mens `type` på dokumententiteter fortsatt betyr `dcterms:type`. `identifier` er `dcterms:identifier`, og `version` er `dcat:version`. `df:`-navnerommet er foreløpig `https://example.org/digital-forstelinje/vocab#` og må erstattes med et vedtatt stabilt navnerom. Tilsvarende er `@base` i stammekonteksten et eksempel (`https://example.org/digital-forstelinje/`), ikke en vedtatt ID-base. Før produksjonsbruk må begge verdiene fastsettes, og den eksterne `@import`-adressen bør låses til en versjonert eller uforanderlig URL.
+
+Konteksten kan ikke utlede PROV-klasser som profilen bare impliserer ut fra hvilken liste objektet står i. Ved JSON-LD-serialisering må en konverterer derfor sette `@type: prov:Entity` på fokusentiteten og `entities`-elementer, `@type: prov:Activity` på `activities`-elementer, og `@type: prov:Attribution`/`prov:Association` på kvalifiserte relasjonsobjekter. `agents.type` blir allerede serialisert som `@type` av sin scoped context. Feltene `entities`, `agents` og `activities` serialiseres som DF-navneromsmedlemskap; de er beholdere i YAML-profilen, ikke PROV-relasjoner. En JSON-LD-prosessor alene utfører ikke denne profilspesifikke transformasjonen. Tilsvarende må transformasjonen skrive datoer for `generatedAtTime` og `invalidatedAtTime` som `xsd:date` eller `xsd:dateTime` ut fra verdien; konteksten kan ikke uttrykke begge datatypene for samme felt samtidig.
+
+Stammen tillater tekst eller IRI i `type`, `subject` og `wasAttributedTo`, mens JSON-LD må skille mellom literal og node-referanse. Transformasjonen må beholde vanlige tekstverdier som tekst og representere verdier som faktisk er IRI-er som `@id`-verdier. Ikke sett generell `@type: @id` på disse feltene, ellers blir fritekst tolket som lenker.
+
+Importadressen i DF-konteksten er også en plassholder og må peke til en publisert JSON-LD-kontekst med riktig innholdstype. Sidefilen kan fortsatt være vanlig YAML uten `@context`; et konverteringssteg laster YAML, validerer mot JSON Schema, gjør profiltransformasjonene over og bruker deretter konteksten ved JSON-LD-serialisering.
 
 ### Hva som står hvor
 
@@ -131,4 +143,4 @@ JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjem
 - Fjerne `hdir.kj_domain` og `hdir.eif_dimension`.
 - Bruke ID, IRI, URL eller sti i referanser som peker ut av posten.
 - Oppdatere valideringsskriptet og skillen `konvertering-og-metadata` for sidefiler og den nye profilen.
-- Lage en JSON-LD-kontekst for DF-profilen: `id` til `@id` med `@base`, `type` til `dcterms:type`, `type` til `@type` i `agents`, og `version` til `dcat:version`.
+- Fastsette produksjonsverdier for `@base`, DF-navnerommet og en versjonert publiseringsadresse for kontekstene. Implementere og teste transformasjonen fra DF-sidefilens YAML-struktur til JSON-LD, inkludert PROV-klasser som er implisert av objektlistene.
