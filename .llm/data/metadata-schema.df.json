@@ -167,7 +167,12 @@
         "invalidatedAtTime": { "$ref": "#/$defs/DateOrDateTime" },
         "qualifiedAttribution": {
           "type": "array",
-          "items": { "$ref": "#/$defs/QualifiedAttribution" }
+          "items": { "$ref": "#/$defs/QualifiedAttribution" },
+          "description": "prov:qualifiedAttribution; attribution with a role. Do not also list the same agent in wasAttributedTo."
+        },
+        "wasAttributedTo": {
+          "$ref": "#/$defs/References",
+          "description": "prov:wasAttributedTo; direct attribution when the role is unknown or not relevant. In DF, values are agent references."
         },
         "wasGeneratedBy": { "$ref": "#/$defs/Reference" },
         "wasInvalidatedBy": { "$ref": "#/$defs/Reference" },

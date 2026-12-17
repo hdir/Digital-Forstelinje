@@ -64,7 +64,8 @@ JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjem
 - **Andre Dublin Core-termer:** `alternative`, `language`, `accessRights` og `identifier`.
 - **Andre termer:** `version` (`dcat:version`, DCAT 3). DCMI Terms har ingen term for en versjonsbetegnelse, bare relasjonene `hasVersion` og `isVersionOf`.
 - **Annet fra PROV-O:**
-  - `qualifiedAttribution` med roller (`dcterms:creator`, `contributor`, `publisher`).
+  - `wasAttributedTo` fra stammen for direkte attribusjon når rollen ikke er kjent eller ikke trengs.
+  - `qualifiedAttribution` for attribusjon med rolle (`dcterms:creator`, `contributor`, `publisher`).
   - `wasGeneratedBy` og aktiviteter.
   - Aktører med type og `actedOnBehalfOf`.
   - `wasQuotedFrom`, `alternateOf`, `specializationOf`, `hadMember` og `wasInvalidatedBy`.
@@ -75,8 +76,13 @@ JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjem
 - **Identifikatorer:**
   - `id` er repoets interne ID for den lagrede kopien, f.eks. `ANNET-033`. Den endres ikke når dokumentet konverteres på nytt.
   - `identifier` (`dcterms:identifier`) er identifikatorer som opphavet eller kilden har publisert, f.eks. NOU-nummer, saksnummer, ISBN eller DOI. Feltet er en liste. Bruk URI-form der den finnes (`https://doi.org/…`, `urn:isbn:…`). Aktører kan også ha `identifier`, f.eks. organisasjonsnummer.
+- **Attribusjon (`wasAttributedTo` og `qualifiedAttribution`):**
+  - `wasAttributedTo` arves fra stammen. I DF er verdiene referanser til aktører, ikke fritekst.
+  - Bruk `wasAttributedTo` når ansvarlig aktør er kjent, men rolle ikke er kjent eller relevant. Bruk `qualifiedAttribution` når rollen er kjent og relevant.
+  - Feltene kan brukes hver for seg eller sammen. Når begge brukes, skal samme aktør ikke stå i begge. En aktør kan ha flere kvalifiserte attribusjoner med ulike roller.
+  - Ved uttrekk av stammemetadata beregnes `wasAttributedTo` som den unike mengden av direkte referanser og aktørene i `qualifiedAttribution[].agent`. Ikke skriv de utledede verdiene tilbake i `wasAttributedTo` på samme DF-post.
+  - JSON Schema validerer formen på hvert felt, men kan ikke håndheve at aktørreferanser på tvers av de to listene er disjunkte. DF-validering må kontrollere referanseintegritet og at samme aktør ikke finnes i begge.
 - **Innstramminger:**
-  - `wasAttributedTo` brukes ikke. Opphav og utgiver føres bare i `qualifiedAttribution`, med rolle, slik at det ikke står to steder. `wasAttributedTo` utledes ved eksport.
   - `issued` og `modified` er dato. `generatedAtTime` og `invalidatedAtTime` er dato, eller dato og tid. Aktivitetstider er dato og tid.
   - `generatedAtTime` på fokusentiteten er når kopien ble hentet til repoet. Det erstatter `retrievedDate` og har samme betydning som i AC. På `MD-<id>` er det når konverteringen laget filen.
   - PROV-klassen skrives ikke i `type`. Den følger av listen objektet står i: øverste nivå og `entities` er `prov:Entity`, `activities` er `prov:Activity`. For aktører angir `type` PROV-klassen (`Person`, `Organization`, `SoftwareAgent` eller `Agent`).
@@ -85,13 +91,13 @@ JSON Schema: [metadata-schema.df.json](metadata-schema.df.json), med samme skjem
 
 ### JSON-LD-kontekster (forslag)
 
-JSON-LD-kontekstene supplerer JSON Schema; de erstatter ikke valideringen. [Stammekonteksten](metadata-context.stamme.jsonld) kobler fellesfeltene til DCMI Terms og PROV-O. Den kobler `id` til JSON-LD `@id`, og relasjonsfeltene som inneholder objektreferanser, til IRI-verdier. `wasAttributedTo` forblir uten IRI-tvang fordi stammen tillater både tekst og IRI.
+JSON-LD-kontekstene supplerer JSON Schema; de erstatter ikke valideringen. [Stammekonteksten](metadata-context.stamme.jsonld) kobler fellesfeltene til DCMI Terms og PROV-O. Den kobler `id` til JSON-LD `@id`, og relasjonsfeltene som inneholder objektreferanser, til IRI-verdier. `wasAttributedTo` forblir uten IRI-tvang i stammen fordi den tillater både tekst og IRI.
 
 [DF-konteksten](metadata-context.df.jsonld) importerer stammekonteksten og legger til DF-feltene. Den bruker scoped context for `agents.type`, der `type` betyr JSON-LD `@type` (PROV-klassen), mens `type` på dokumententiteter fortsatt betyr `dcterms:type`. `identifier` er `dcterms:identifier`, og `version` er `dcat:version`. `df:`-navnerommet er foreløpig `https://example.org/digital-forstelinje/vocab#` og må erstattes med et vedtatt stabilt navnerom. Tilsvarende er `@base` i stammekonteksten et eksempel (`https://example.org/digital-forstelinje/`), ikke en vedtatt ID-base. Før produksjonsbruk må begge verdiene fastsettes, og den eksterne `@import`-adressen bør låses til en versjonert eller uforanderlig URL.
 
 Konteksten kan ikke utlede PROV-klasser som profilen bare impliserer ut fra hvilken liste objektet står i. Ved JSON-LD-serialisering må en konverterer derfor sette `@type: prov:Entity` på fokusentiteten og `entities`-elementer, `@type: prov:Activity` på `activities`-elementer, og `@type: prov:Attribution`/`prov:Association` på kvalifiserte relasjonsobjekter. `agents.type` blir allerede serialisert som `@type` av sin scoped context. Feltene `entities`, `agents` og `activities` serialiseres som DF-navneromsmedlemskap; de er beholdere i YAML-profilen, ikke PROV-relasjoner. En JSON-LD-prosessor alene utfører ikke denne profilspesifikke transformasjonen. Tilsvarende må transformasjonen skrive datoer for `generatedAtTime` og `invalidatedAtTime` som `xsd:date` eller `xsd:dateTime` ut fra verdien; konteksten kan ikke uttrykke begge datatypene for samme felt samtidig.
 
-Stammen tillater tekst eller IRI i `type`, `subject` og `wasAttributedTo`, mens JSON-LD må skille mellom literal og node-referanse. Transformasjonen må beholde vanlige tekstverdier som tekst og representere verdier som faktisk er IRI-er som `@id`-verdier. Ikke sett generell `@type: @id` på disse feltene, ellers blir fritekst tolket som lenker.
+Stammen tillater tekst eller IRI i `type`, `subject` og `wasAttributedTo`, mens JSON-LD må skille mellom literal og node-referanse. DF snevrer inn `wasAttributedTo` til aktørreferanser, og DF-konteksten serialiserer derfor verdiene som `@id`. For `type` og `subject` må transformasjonen fortsatt beholde vanlige tekstverdier som tekst og representere verdier som faktisk er IRI-er som `@id`-verdier. Ikke sett generell `@type: @id` på disse feltene, ellers blir fritekst tolket som lenker.
 
 Importadressen i DF-konteksten er også en plassholder og må peke til en publisert JSON-LD-kontekst med riktig innholdstype. Sidefilen kan fortsatt være vanlig YAML uten `@context`; et konverteringssteg laster YAML, validerer mot JSON Schema, gjør profiltransformasjonene over og bruker deretter konteksten ved JSON-LD-serialisering.
 
@@ -102,7 +108,7 @@ Importadressen i DF-konteksten er også en plassholder og må peke til en publis
 | `title`, `alternative`, `abstract`, `subject`, `type`, `information_categories`, `language`, `issued`, `modified`, `identifier`, `version` | Fokusentiteten. Verdiene utledes ofte fra Markdown, men beskriver originalen. |
 | `accessRights`, `web_published`, `normative_level`, `status`, `metadata_confidence`, `notes` | Fokusentiteten. |
 | `format`, `localPath`, `onlineUrl`, `onlineStatus`, `generatedAtTime` | Fokusentiteten for originalfilen. `MD-<id>` har bare `format`, `localPath` og `generatedAtTime`. |
-| Opphav og utgiver | `qualifiedAttribution` på fokusentiteten. |
+| Opphav og utgiver | `wasAttributedTo` når rollen ikke er kjent eller relevant; ellers `qualifiedAttribution` på fokusentiteten. Ved uttrekk av stammemetadata samles begge formene i `wasAttributedTo`. |
 | Konvertering | `MD-<id>` med `wasDerivedFrom` originalen og `wasGeneratedBy` `CONVERT-<id>`. Aktiviteten har `used` originalen, `wasAssociatedWith` konverteringsverktøyene, og start og slutt. |
 | Utledning av metadata fra Markdown | Valgfri aktivitet `CATALOG-<id>` med `used` `MD-<id>`, agent og tid. Metode og forbehold står i `notes`. |
 
