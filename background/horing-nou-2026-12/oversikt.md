@@ -1,65 +1,72 @@
 # Høringssvar – NOU 2026: 12 Én helsetjeneste
 
-Høringsside: <https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/>. Høringsfrist: 2027-02-02. Sist kontrollert: 2026-12-15T06:38:32+00:00.
+Høringsside: <https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/>. Høringsfrist: 2027-02-02. Sist kontrollert: 2026-12-18T10:27:20+00:00.
 
-Filen genereres av `src/build_horing_metadata.py` fra `manifest.json` og `klassifisering.json`. Originalene ligger i `input/`, og Markdown med PROV-metadata ligger i `markdown/`.
+Filen genereres av `src/build_horing_metadata.py` fra `manifest.json` og `klassifisering.json`. Originalene ligger i `input/`, med metadata i en sidefil `input/<navn>.metadata.md` etter DF-profilen (`.llm/data/metadata-schema.df.json`). Markdown uten metadata ligger i `markdown/`. Høringen har sin egen sidefil, `input/horing-nou-2026-12.metadata.md`.
 
-Oppdatering med nye svar: bruk prompten `.llm/prompts/oppdater-horingssvar-nou-2026-12.md`, eller kjør `py src/fetch_horingssvar.py` og `py src/convert_horingssvar.py`, klassifiser nye svar i `klassifisering.json` og kjør `py src/build_horing_metadata.py`. Valider til slutt med `py .llm/skills/konvertering-og-metadata/scripts/validate_prov_metadata.py background/horing-nou-2026-12/markdown`.
+Oppdatering med nye svar: bruk prompten `.llm/prompts/oppdater-horingssvar-nou-2026-12.md`.
 
-Antall svar: 53. Fordeling på innspillerkategori: privatperson 23, anonym 15, ideell_organisasjon 6, uten innhold 2, helsepersonell 2, kommunesektor 2, offentlig_forvaltning 1, naeringsliv 1, helsetjeneste 1.
+Antall svar: 60. Fordeling på innspillerkategori: privatperson 24, anonym 16, ideell_organisasjon 8, kommunesektor 5, uten innhold 2, helsepersonell 2, offentlig_forvaltning 1, naeringsliv 1, helsetjeneste 1.
 
 | Nr. | Avsender | Kategori | Kategori på regjeringen.no | Dato | Svartype | Dokumenter |
 | --- | --- | --- | --- | --- | --- | --- |
-| 001 | Abloom | ideell_organisasjon | Annen frivillig organisasjon | 2026-11-08 | Med merknad | [pdf](markdown/001-abloom.md), [html](markdown/001-abloom-2.md) |
-| 002 | Arnfinn Arnesen | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/002-arnfinn-arnesen.md) |
-| 003 | Charlotte Hvalby | privatperson | Privatperson | 2026-11-12 | Med merknad | [html](markdown/003-charlotte-hvalby.md) |
-| 004 | Datatilsynet | offentlig_forvaltning | Annen offentlig etat | 2026-11-11 | Med merknad | [pdf](markdown/004-datatilsynet.md) |
+| 001 | Abloom | ideell_organisasjon | Annen frivillig organisasjon | 2026-11-08 | Med merknad | [pdf](markdown/001-abloom.md) ([metadata](input/001-abloom.metadata.md)), [html](markdown/001-abloom-2.md) ([metadata](input/001-abloom-2.metadata.md)) |
+| 002 | Arnfinn Arnesen | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/002-arnfinn-arnesen.md) ([metadata](input/002-arnfinn-arnesen.metadata.md)) |
+| 003 | Charlotte Hvalby | privatperson | Privatperson | 2026-11-12 | Med merknad | [html](markdown/003-charlotte-hvalby.md) ([metadata](input/003-charlotte-hvalby.metadata.md)) |
+| 004 | Datatilsynet | offentlig_forvaltning | Annen offentlig etat | 2026-11-11 | Med merknad | [pdf](markdown/004-datatilsynet.md) ([metadata](input/004-datatilsynet.metadata.md)) |
 | 005 | Direktoratet for byggkvalitet | – | Annen offentlig etat | 2026-12-04 | Uten merknad | ingen innhold |
-| 006 | Else Judith Håland | privatperson | Privatperson | 2026-11-29 | Med merknad | [html](markdown/006-else-judith-haland.md) |
-| 007 | Forsvarets Seniorforbund avd Hamar | ideell_organisasjon | Annen | 2026-12-02 | Med merknad | [pdf](markdown/007-forsvarets-seniorforbund-avd-hamar.md), [html](markdown/007-forsvarets-seniorforbund-avd-hamar-2.md) |
-| 008 | Gro Westerhagen Ilseng | helsepersonell | Privatperson | 2026-11-26 | Med merknad | [html](markdown/008-gro-westerhagen-ilseng.md) |
-| 009 | Gry Sande | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/009-gry-sande.md) |
-| 010 | Ingrid Marie Reppen | privatperson | Privatperson | 2026-12-10 | Med merknad | [html](markdown/010-ingrid-marie-reppen.md) |
-| 011 | Jeanett | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/011-jeanett.md) |
-| 012 | Jim van Dijk | privatperson | Privatperson | 2026-12-08 | Med merknad | [html](markdown/012-jim-van-dijk.md) |
-| 013 | Jørn Atle Brattli | privatperson | Privatperson | 2026-12-08 | Med merknad | [html](markdown/013-jorn-atle-brattli.md) |
-| 014 | Karl Sæbjørn Molne Kjøllesdal | privatperson | Privatperson | 2026-11-23 | Med merknad | [pdf](markdown/014-karl-saebjorn-molne-kjollesdal.md), [pdf](markdown/014-karl-saebjorn-molne-kjollesdal-2.md), [pdf](markdown/014-karl-saebjorn-molne-kjollesdal-3.md), [pdf](markdown/014-karl-saebjorn-molne-kjollesdal-4.md), [html](markdown/014-karl-saebjorn-molne-kjollesdal-5.md) |
-| 015 | Kernel AS | naeringsliv | Privat virksomhet | 2026-12-01 | Med merknad | [pdf](markdown/015-kernel-as.md), [html](markdown/015-kernel-as-2.md) |
+| 006 | Else Judith Håland | privatperson | Privatperson | 2026-11-29 | Med merknad | [html](markdown/006-else-judith-haland.md) ([metadata](input/006-else-judith-haland.metadata.md)) |
+| 007 | Forsvarets Seniorforbund avd Hamar | ideell_organisasjon | Annen | 2026-12-02 | Med merknad | [pdf](markdown/007-forsvarets-seniorforbund-avd-hamar.md) ([metadata](input/007-forsvarets-seniorforbund-avd-hamar.metadata.md)), [html](markdown/007-forsvarets-seniorforbund-avd-hamar-2.md) ([metadata](input/007-forsvarets-seniorforbund-avd-hamar-2.metadata.md)) |
+| 008 | Gro Westerhagen Ilseng | helsepersonell | Privatperson | 2026-11-26 | Med merknad | [html](markdown/008-gro-westerhagen-ilseng.md) ([metadata](input/008-gro-westerhagen-ilseng.metadata.md)) |
+| 009 | Gry Sande | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/009-gry-sande.md) ([metadata](input/009-gry-sande.metadata.md)) |
+| 010 | Ingrid Marie Reppen | privatperson | Privatperson | 2026-12-10 | Med merknad | [html](markdown/010-ingrid-marie-reppen.md) ([metadata](input/010-ingrid-marie-reppen.metadata.md)) |
+| 011 | Jeanett | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/011-jeanett.md) ([metadata](input/011-jeanett.metadata.md)) |
+| 012 | Jim van Dijk | privatperson | Privatperson | 2026-12-08 | Med merknad | [html](markdown/012-jim-van-dijk.md) ([metadata](input/012-jim-van-dijk.metadata.md)) |
+| 013 | Jørn Atle Brattli | privatperson | Privatperson | 2026-12-08 | Med merknad | [html](markdown/013-jorn-atle-brattli.md) ([metadata](input/013-jorn-atle-brattli.metadata.md)) |
+| 014 | Karl Sæbjørn Molne Kjøllesdal | privatperson | Privatperson | 2026-11-23 | Med merknad | [pdf](markdown/014-karl-saebjorn-molne-kjollesdal.md) ([metadata](input/014-karl-saebjorn-molne-kjollesdal.metadata.md)), [pdf](markdown/014-karl-saebjorn-molne-kjollesdal-2.md) ([metadata](input/014-karl-saebjorn-molne-kjollesdal-2.metadata.md)), [pdf](markdown/014-karl-saebjorn-molne-kjollesdal-3.md) ([metadata](input/014-karl-saebjorn-molne-kjollesdal-3.metadata.md)), [pdf](markdown/014-karl-saebjorn-molne-kjollesdal-4.md) ([metadata](input/014-karl-saebjorn-molne-kjollesdal-4.metadata.md)), [html](markdown/014-karl-saebjorn-molne-kjollesdal-5.md) ([metadata](input/014-karl-saebjorn-molne-kjollesdal-5.metadata.md)) |
+| 015 | Kernel AS | naeringsliv | Privat virksomhet | 2026-12-01 | Med merknad | [pdf](markdown/015-kernel-as.md) ([metadata](input/015-kernel-as.metadata.md)), [html](markdown/015-kernel-as-2.md) ([metadata](input/015-kernel-as-2.metadata.md)) |
 | 016 | Ketil Olsen | – | Privatperson | 2026-11-26 | Uten merknad | ingen innhold |
-| 017 | Lone Hansen | privatperson | Privatperson | 2026-11-02 | Med merknad | [html](markdown/017-lone-hansen.md) |
-| 018 | Mental Helse Nordreisa | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-11-25 | Med merknad | [pdf](markdown/018-mental-helse-nordreisa.md), [html](markdown/018-mental-helse-nordreisa-2.md) |
-| 019 | Nina Skoglund | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/019-nina-skoglund.md) |
-| 020 | Norsk forening mot støy | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-11-04 | Med merknad | [pdf](markdown/020-norsk-forening-mot-stoy.md) |
-| 021 | Norsk lymfødem- og lipødemforbund | ideell_organisasjon | Annen frivillig organisasjon | 2026-11-04 | Med merknad | [html](markdown/021-norsk-lymfodem-og-lipodemforbund.md) |
-| 022 | Person som ikke har oppgitt navn (104706) | anonym | Privatperson | 2026-11-15 | Med merknad | [html](markdown/022-person-som-ikke-har-oppgitt-navn-104706.md) |
-| 023 | Person som ikke har oppgitt navn (234192) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/023-person-som-ikke-har-oppgitt-navn-234192.md) |
-| 024 | Person som ikke har oppgitt navn (241211) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/024-person-som-ikke-har-oppgitt-navn-241211.md) |
-| 025 | Person som ikke har oppgitt navn (263677) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/025-person-som-ikke-har-oppgitt-navn-263677.md) |
-| 026 | Person som ikke har oppgitt navn (274417) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/026-person-som-ikke-har-oppgitt-navn-274417.md) |
-| 027 | Person som ikke har oppgitt navn (282712) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/027-person-som-ikke-har-oppgitt-navn-282712.md) |
-| 028 | Person som ikke har oppgitt navn (291217) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/028-person-som-ikke-har-oppgitt-navn-291217.md) |
-| 029 | Person som ikke har oppgitt navn (313339) | anonym | Privatperson | 2026-11-27 | Med merknad | [html](markdown/029-person-som-ikke-har-oppgitt-navn-313339.md) |
-| 030 | Person som ikke har oppgitt navn (353057) | anonym | Privatperson | 2026-11-29 | Med merknad | [html](markdown/030-person-som-ikke-har-oppgitt-navn-353057.md) |
-| 031 | Person som ikke har oppgitt navn (371617) | anonym | Privatperson | 2026-11-30 | Med merknad | [html](markdown/031-person-som-ikke-har-oppgitt-navn-371617.md) |
-| 032 | Person som ikke har oppgitt navn (441163) | anonym | Privatperson | 2026-12-06 | Med merknad | [html](markdown/032-person-som-ikke-har-oppgitt-navn-441163.md) |
-| 033 | Person som ikke har oppgitt navn (481372) | anonym | Privatperson | 2026-12-08 | Med merknad | [html](markdown/033-person-som-ikke-har-oppgitt-navn-481372.md) |
-| 034 | Person som ikke har oppgitt navn (504763) | anonym | Privatperson | 2026-12-09 | Med merknad | [html](markdown/034-person-som-ikke-har-oppgitt-navn-504763.md) |
-| 035 | Person som ikke har oppgitt navn (514152) | anonym | Privatperson | 2026-12-09 | Med merknad | [html](markdown/035-person-som-ikke-har-oppgitt-navn-514152.md) |
-| 036 | Person som ikke har oppgitt navn (521246) | anonym | Privatperson | 2026-12-09 | Med merknad | [html](markdown/036-person-som-ikke-har-oppgitt-navn-521246.md) |
-| 037 | Pårørendeunionen | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-12-08 | Med merknad | [pdf](markdown/037-parorendeunionen.md) |
-| 038 | Ragnar Larsen | privatperson | Privatperson | 2026-11-28 | Med merknad | [html](markdown/038-ragnar-larsen.md) |
-| 039 | Randi Gunveig Bratland | helsepersonell | Privatperson | 2026-11-27 | Med merknad | [pdf](markdown/039-randi-gunveig-bratland.md) |
-| 040 | Randi Merete Moe | privatperson | Privatperson | 2026-11-27 | Med merknad | [html](markdown/040-randi-merete-moe.md) |
-| 041 | Reidi Halsan | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/041-reidi-halsan.md) |
-| 042 | Richard Havstein | privatperson | Privatperson | 2026-12-01 | Med merknad | [pdf](markdown/042-richard-havstein.md) |
-| 043 | Roar Hegg Larsen | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/043-roar-hegg-larsen.md) |
-| 044 | Ruta Kjeldal | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/044-ruta-kjeldal.md) |
-| 045 | Rådet for personer med funksjonsnedsettelse | kommunesektor | Fylkeskommune | 2026-12-10 | Med merknad | [html](markdown/045-radet-for-personer-med-funksjonsnedsettelse.md) |
-| 046 | Siri Twijnstra | privatperson | Privatperson | 2026-12-03 | Med merknad | [html](markdown/046-siri-twijnstra.md) |
-| 047 | Sonja Risa | privatperson | Privatperson | 2026-12-08 | Med merknad | [html](markdown/047-sonja-risa.md) |
-| 048 | Stein-Erik Wendel | privatperson | Ugrupperte svar | – | – | [pdf](markdown/048-stein-erik-wendel.md) |
-| 049 | Synnøve Søndergaard | privatperson | Privatperson | 2026-11-03 | Med merknad | [html](markdown/049-synnove-sondergaard.md) |
-| 050 | Thomas Johansen (tidligere saksbehandler innenfor helseberedskap) | privatperson | Privatperson | 2026-11-05 | Med merknad | [html](markdown/050-thomas-johansen-tidligere-saksbehandler-innenfor-helsebereds.md) |
-| 051 | Torbjørn Rodal | privatperson | Privatperson | 2026-11-07 | Med merknad | [html](markdown/051-torbjorn-rodal.md) |
-| 052 | Unicare Bakke | helsetjeneste | Privat virksomhet | 2026-11-27 | Med merknad | [pdf](markdown/052-unicare-bakke.md) |
-| 053 | Utisra kommune | kommunesektor | Kommune | 2026-12-04 | Med merknad | [pdf](markdown/053-utisra-kommune.md), [html](markdown/053-utisra-kommune-2.md) |
+| 017 | Lone Hansen | privatperson | Privatperson | 2026-11-02 | Med merknad | [html](markdown/017-lone-hansen.md) ([metadata](input/017-lone-hansen.metadata.md)) |
+| 018 | Mental Helse Nordreisa | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-11-25 | Med merknad | [pdf](markdown/018-mental-helse-nordreisa.md) ([metadata](input/018-mental-helse-nordreisa.metadata.md)), [html](markdown/018-mental-helse-nordreisa-2.md) ([metadata](input/018-mental-helse-nordreisa-2.metadata.md)) |
+| 019 | Nina Skoglund | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/019-nina-skoglund.md) ([metadata](input/019-nina-skoglund.metadata.md)) |
+| 020 | Norsk forening mot støy | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-11-04 | Med merknad | [pdf](markdown/020-norsk-forening-mot-stoy.md) ([metadata](input/020-norsk-forening-mot-stoy.metadata.md)) |
+| 021 | Norsk lymfødem- og lipødemforbund | ideell_organisasjon | Annen frivillig organisasjon | 2026-11-04 | Med merknad | [html](markdown/021-norsk-lymfodem-og-lipodemforbund.md) ([metadata](input/021-norsk-lymfodem-og-lipodemforbund.metadata.md)) |
+| 022 | Person som ikke har oppgitt navn (104706) | anonym | Privatperson | 2026-11-15 | Med merknad | [html](markdown/022-person-som-ikke-har-oppgitt-navn-104706.md) ([metadata](input/022-person-som-ikke-har-oppgitt-navn-104706.metadata.md)) |
+| 023 | Person som ikke har oppgitt navn (234192) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/023-person-som-ikke-har-oppgitt-navn-234192.md) ([metadata](input/023-person-som-ikke-har-oppgitt-navn-234192.metadata.md)) |
+| 024 | Person som ikke har oppgitt navn (241211) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/024-person-som-ikke-har-oppgitt-navn-241211.md) ([metadata](input/024-person-som-ikke-har-oppgitt-navn-241211.metadata.md)) |
+| 025 | Person som ikke har oppgitt navn (263677) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/025-person-som-ikke-har-oppgitt-navn-263677.md) ([metadata](input/025-person-som-ikke-har-oppgitt-navn-263677.metadata.md)) |
+| 026 | Person som ikke har oppgitt navn (274417) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/026-person-som-ikke-har-oppgitt-navn-274417.md) ([metadata](input/026-person-som-ikke-har-oppgitt-navn-274417.metadata.md)) |
+| 027 | Person som ikke har oppgitt navn (282712) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/027-person-som-ikke-har-oppgitt-navn-282712.md) ([metadata](input/027-person-som-ikke-har-oppgitt-navn-282712.metadata.md)) |
+| 028 | Person som ikke har oppgitt navn (291217) | anonym | Privatperson | 2026-11-26 | Med merknad | [html](markdown/028-person-som-ikke-har-oppgitt-navn-291217.md) ([metadata](input/028-person-som-ikke-har-oppgitt-navn-291217.metadata.md)) |
+| 029 | Person som ikke har oppgitt navn (313339) | anonym | Privatperson | 2026-11-27 | Med merknad | [html](markdown/029-person-som-ikke-har-oppgitt-navn-313339.md) ([metadata](input/029-person-som-ikke-har-oppgitt-navn-313339.metadata.md)) |
+| 030 | Person som ikke har oppgitt navn (353057) | anonym | Privatperson | 2026-11-29 | Med merknad | [html](markdown/030-person-som-ikke-har-oppgitt-navn-353057.md) ([metadata](input/030-person-som-ikke-har-oppgitt-navn-353057.metadata.md)) |
+| 031 | Person som ikke har oppgitt navn (371617) | anonym | Privatperson | 2026-11-30 | Med merknad | [html](markdown/031-person-som-ikke-har-oppgitt-navn-371617.md) ([metadata](input/031-person-som-ikke-har-oppgitt-navn-371617.metadata.md)) |
+| 032 | Person som ikke har oppgitt navn (441163) | anonym | Privatperson | 2026-12-06 | Med merknad | [html](markdown/032-person-som-ikke-har-oppgitt-navn-441163.md) ([metadata](input/032-person-som-ikke-har-oppgitt-navn-441163.metadata.md)) |
+| 033 | Person som ikke har oppgitt navn (481372) | anonym | Privatperson | 2026-12-08 | Med merknad | [html](markdown/033-person-som-ikke-har-oppgitt-navn-481372.md) ([metadata](input/033-person-som-ikke-har-oppgitt-navn-481372.metadata.md)) |
+| 034 | Person som ikke har oppgitt navn (504763) | anonym | Privatperson | 2026-12-09 | Med merknad | [html](markdown/034-person-som-ikke-har-oppgitt-navn-504763.md) ([metadata](input/034-person-som-ikke-har-oppgitt-navn-504763.metadata.md)) |
+| 035 | Person som ikke har oppgitt navn (514152) | anonym | Privatperson | 2026-12-09 | Med merknad | [html](markdown/035-person-som-ikke-har-oppgitt-navn-514152.md) ([metadata](input/035-person-som-ikke-har-oppgitt-navn-514152.metadata.md)) |
+| 036 | Person som ikke har oppgitt navn (521246) | anonym | Privatperson | 2026-12-09 | Med merknad | [html](markdown/036-person-som-ikke-har-oppgitt-navn-521246.md) ([metadata](input/036-person-som-ikke-har-oppgitt-navn-521246.metadata.md)) |
+| 037 | Pårørendeunionen | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-12-08 | Med merknad | [pdf](markdown/037-parorendeunionen.md) ([metadata](input/037-parorendeunionen.metadata.md)) |
+| 038 | Ragnar Larsen | privatperson | Privatperson | 2026-11-28 | Med merknad | [html](markdown/038-ragnar-larsen.md) ([metadata](input/038-ragnar-larsen.metadata.md)) |
+| 039 | Randi Gunveig Bratland | helsepersonell | Privatperson | 2026-11-27 | Med merknad | [pdf](markdown/039-randi-gunveig-bratland.md) ([metadata](input/039-randi-gunveig-bratland.metadata.md)) |
+| 040 | Randi Merete Moe | privatperson | Privatperson | 2026-11-27 | Med merknad | [html](markdown/040-randi-merete-moe.md) ([metadata](input/040-randi-merete-moe.metadata.md)) |
+| 041 | Reidi Halsan | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/041-reidi-halsan.md) ([metadata](input/041-reidi-halsan.metadata.md)) |
+| 042 | Richard Havstein | privatperson | Privatperson | 2026-12-01 | Med merknad | [pdf](markdown/042-richard-havstein.md) ([metadata](input/042-richard-havstein.metadata.md)) |
+| 043 | Roar Hegg Larsen | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/043-roar-hegg-larsen.md) ([metadata](input/043-roar-hegg-larsen.metadata.md)) |
+| 044 | Ruta Kjeldal | privatperson | Privatperson | 2026-11-26 | Med merknad | [html](markdown/044-ruta-kjeldal.md) ([metadata](input/044-ruta-kjeldal.metadata.md)) |
+| 045 | Rådet for personer med funksjonsnedsettelse | kommunesektor | Fylkeskommune | 2026-12-10 | Med merknad | [html](markdown/045-radet-for-personer-med-funksjonsnedsettelse.md) ([metadata](input/045-radet-for-personer-med-funksjonsnedsettelse.metadata.md)) |
+| 046 | Siri Twijnstra | privatperson | Privatperson | 2026-12-03 | Med merknad | [html](markdown/046-siri-twijnstra.md) ([metadata](input/046-siri-twijnstra.metadata.md)) |
+| 047 | Sonja Risa | privatperson | Privatperson | 2026-12-08 | Med merknad | [html](markdown/047-sonja-risa.md) ([metadata](input/047-sonja-risa.metadata.md)) |
+| 048 | Stein-Erik Wendel | privatperson | Ugrupperte svar | – | – | [pdf](markdown/048-stein-erik-wendel.md) ([metadata](input/048-stein-erik-wendel.metadata.md)) |
+| 049 | Synnøve Søndergaard | privatperson | Privatperson | 2026-11-03 | Med merknad | [html](markdown/049-synnove-sondergaard.md) ([metadata](input/049-synnove-sondergaard.metadata.md)) |
+| 050 | Thomas Johansen (tidligere saksbehandler innenfor helseberedskap) | privatperson | Privatperson | 2026-11-05 | Med merknad | [html](markdown/050-thomas-johansen-tidligere-saksbehandler-innenfor-helsebereds.md) ([metadata](input/050-thomas-johansen-tidligere-saksbehandler-innenfor-helsebereds.metadata.md)) |
+| 051 | Torbjørn Rodal | privatperson | Privatperson | 2026-11-07 | Med merknad | [html](markdown/051-torbjorn-rodal.md) ([metadata](input/051-torbjorn-rodal.metadata.md)) |
+| 052 | Unicare Bakke | helsetjeneste | Privat virksomhet | 2026-11-27 | Med merknad | [pdf](markdown/052-unicare-bakke.md) ([metadata](input/052-unicare-bakke.metadata.md)) |
+| 053 | Utsira kommune | kommunesektor | Kommune | 2026-12-04 | Med merknad | [pdf](markdown/053-utisra-kommune.md) ([metadata](input/053-utisra-kommune.metadata.md)), [html](markdown/053-utisra-kommune-2.md) ([metadata](input/053-utisra-kommune-2.metadata.md)) |
+| 054 | Beate Byre | privatperson | Privatperson | 2026-12-16 | Med merknad | [html](markdown/054-beate-byre.md) ([metadata](input/054-beate-byre.metadata.md)) |
+| 055 | Person som ikke har oppgitt navn (562702) | anonym | Privatperson | 2026-12-12 | Med merknad | [html](markdown/055-person-som-ikke-har-oppgitt-navn-562702.md) ([metadata](input/055-person-som-ikke-har-oppgitt-navn-562702.metadata.md)) |
+| 056 | Pustpunktet | ideell_organisasjon | Bruker- og interesseorganisasjon | 2026-12-14 | Med merknad | [html](markdown/056-pustpunktet.md) ([metadata](input/056-pustpunktet.metadata.md)) |
+| 057 | Rana kommune | kommunesektor | Kommune | 2026-12-15 | Med merknad | [pdf](markdown/057-rana-kommune.md) ([metadata](input/057-rana-kommune.metadata.md)), [html](markdown/057-rana-kommune-2.md) ([metadata](input/057-rana-kommune-2.metadata.md)) |
+| 058 | Samarbeidsrådet for Nedre Romerike IPR (SNR) | kommunesektor | Annen offentlig etat | 2026-12-16 | Med merknad | [pdf](markdown/058-samarbeidsradet-for-nedre-romerike-ipr-snr.md) ([metadata](input/058-samarbeidsradet-for-nedre-romerike-ipr-snr.metadata.md)), [html](markdown/058-samarbeidsradet-for-nedre-romerike-ipr-snr-2.md) ([metadata](input/058-samarbeidsradet-for-nedre-romerike-ipr-snr-2.metadata.md)) |
+| 059 | Sentralt Ungdomsråd i Oslo | kommunesektor | Annen | 2026-12-15 | Med merknad | [pdf](markdown/059-sentralt-ungdomsrad-i-oslo.md) ([metadata](input/059-sentralt-ungdomsrad-i-oslo.metadata.md)) |
+| 060 | Søvnforeningen | ideell_organisasjon | Annen frivillig organisasjon | 2026-12-15 | Med merknad | [html](markdown/060-sovnforeningen.md) ([metadata](input/060-sovnforeningen.metadata.md)) |

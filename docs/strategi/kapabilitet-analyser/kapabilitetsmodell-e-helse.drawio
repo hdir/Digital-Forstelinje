@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="capability-map" name="Kapabilitetsoversikt">
-        <mxGraphModel dx="1830" dy="1090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+        <mxGraphModel dx="2013" dy="1090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -329,7 +329,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-innbygger" name="Verdikjede innbygger">
-        <mxGraphModel dx="1345" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
+        <mxGraphModel dx="1349" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -405,7 +405,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="verdikjede-forvaltning" name="Verdikjede forvaltning">
-        <mxGraphModel dx="1298" dy="773" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
+        <mxGraphModel dx="1293" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="850" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -478,7 +478,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="Jy1oZcAX_NEIpLjoPMme" name="verdikjede-innbygger-finne">
-        <mxGraphModel dx="1860" dy="1108" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1861" dy="1008" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-0"/>
                 <mxCell id="XRjPU09xyftnQzxrwhFN-1" parent="XRjPU09xyftnQzxrwhFN-0"/>

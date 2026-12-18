@@ -1,15 +1,18 @@
 # Oppdater høringssvar til NOU 2026: 12 Én helsetjeneste
 
-Hent nye høringssvar som er publisert på [høringssiden](https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/). Konverter dem til Markdown og gi dem PROV-metadata, på samme måte som svarene som allerede er samlet inn.
+Hent nye høringssvar som er publisert på [høringssiden](https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/). Konverter dem til Markdown og gi dem metadata etter DF-profilen, på samme måte som svarene som allerede er samlet inn.
 
-Les først [SKILL.md for konvertering og metadata](../skills/konvertering-og-metadata/SKILL.md). Les også avsnittet «Innspillere og høringssvar» i [metadata-schema.prov.md](../data/metadata-schema.prov.md).
+Les først [SKILL.md for konvertering og metadata](../skills/konvertering-og-metadata/SKILL.md). Les også DF-profilen i [metadata-schema.df.yaml](../data/metadata-schema.df.yaml), stammen i [metadata-schema.stamme.yaml](../data/metadata-schema.stamme.yaml) og eksemplet i [metadata-schema.df.eksempel.md](../data/metadata-schema.df.eksempel.md). Avsnittet «Innspillere og høringssvar» i [metadata-schema.prov.md](../data/metadata-schema.prov.md) beskriver innspillerkategoriene.
+
+Metadata lagres i sidefiler ved siden av originalen, ikke som front matter i Markdown. Hver sidefil har originalen som fokus. Markdown-versjonen er en avledet entitet (`MD-<id>`) med `wasDerivedFrom` til originalen.
 
 ## Filer
 
 Alt ligger i `background/horing-nou-2026-12/`:
 
 - `manifest.json` viser hva som er hentet. Fila oppdateres bare av skriptet.
-- `input/` inneholder originalene. `markdown/` inneholder Markdown med front matter.
+- `input/` inneholder originalene og én sidefil `<navn>.metadata.md` per original. Høringen beskrives i sidefilen `input/horing-nou-2026-12.metadata.md`. Sidefilene genereres. Ikke rediger dem.
+- `markdown/` inneholder konvertert Markdown uten front matter.
 - `conversion-log.json` inneholder konverteringstidene. Fila oppdateres bare av skriptet.
 - `klassifisering.json` inneholder vurderingene. Den har én post per svarnummer, og det er bare denne fila du skal redigere for hånd.
 - `oversikt.md` genereres. Ikke rediger den.
@@ -52,8 +55,15 @@ Alt ligger i `background/horing-nou-2026-12/`:
    - Når et svar har en kort følgetekst og en PDF med selve svaret, skal PDF-en ha hovedtittelen. Følgeteksten får tittelen «Følgetekst til høringssvar fra …».
    - Sammendraget skal ikke gjengi personlige helseopplysninger eller navn på tredjepersoner.
    - Ikke endre eksisterende poster med mindre brukeren ber om det.
-4. **Skriv metadata.** Kjør `py src/build_horing_metadata.py`. Skriptet skriver front matter for alle dokumentene og lager `oversikt.md` på nytt. Det skal stå `0 hoppet over`.
-5. **Valider.** Kjør `py .llm/skills/konvertering-og-metadata/scripts/validate_prov_metadata.py background/horing-nou-2026-12/markdown`. Rett alle feil, enten i `klassifisering.json` eller i skriptene, og kjør steg 4 og 5 på nytt.
+   - Skriv `klassifisering.json` fra en UTF-8-fil eller med redigeringsverktøy. Ikke send Python-kode med æ, ø og å via stdin i PowerShell, for da blir tegnene til `?`.
+4. **Skriv metadata.** Kjør `py src/build_horing_metadata.py`. Skriptet skriver sidefiler for alle dokumentene og for høringen, fjerner eventuell front matter fra `markdown/` og lager `oversikt.md` på nytt. Det skal stå `0 hoppet over`.
+5. **Valider.** Kjør `py .llm/skills/konvertering-og-metadata/scripts/validate_df_metadata.py background/horing-nou-2026-12/input`. Validatoren kontrollerer:
+   - sidefilene mot `metadata-schema.df.json`
+   - at referansene løses
+   - at agenter er definert likt i alle filer
+   - at hver original har én sidefil og hver Markdown-fil er beskrevet én gang
+
+   Rett alle feil, enten i `klassifisering.json` eller i skriptene, og kjør steg 4 og 5 på nytt.
 
 ## Rapport til brukeren
 

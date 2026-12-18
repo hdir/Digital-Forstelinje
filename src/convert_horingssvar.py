@@ -20,6 +20,7 @@ COLLECTION = REPO_ROOT / "background" / "horing-nou-2026-12"
 INPUT_DIR = COLLECTION / "input"
 OUTPUT_DIR = COLLECTION / "markdown"
 LOG = COLLECTION / "conversion-log.json"
+CONVERTIBLE = {".pdf", ".docx", ".pptx", ".xlsx", ".epub", ".html"}
 
 
 def now() -> str:
@@ -32,7 +33,7 @@ def main() -> int:
     failed = converted = 0
     for source in sorted(INPUT_DIR.iterdir()):
         markdown = OUTPUT_DIR / f"{source.stem}.md"
-        if not source.is_file() or markdown.exists():
+        if not source.is_file() or source.suffix.lower() not in CONVERTIBLE or markdown.exists():
             continue
         started = now()
         subprocess.run([sys.executable, str(REPO_ROOT / "src" / "convert_to_markdown.py"), str(source),
