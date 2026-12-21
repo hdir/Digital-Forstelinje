@@ -1,0 +1,604 @@
+<mxfile host="app.diagrams.net">
+    <diagram id="helsevirksomheter" name="Kapabilitetsmodell for helsevirksomheter">
+        <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2380" pageHeight="1580" math="0" shadow="0" background="#FFFFFF">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="title" value="Kapabilitetsmodell for helsevirksomheter" parent="1" style="text;align=left;verticalAlign=middle;fontSize=32;fontStyle=1;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                    <mxGeometry x="30" y="18" width="1450" height="44" as="geometry" />
+                </mxCell>
+                <mxCell id="guide" value="Hvite felt viser nivå 1. Gule bokser viser nivå 2 der dette er angitt i kilden." parent="1" style="text;align=left;verticalAlign=middle;fontSize=17;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                    <mxGeometry x="30" y="65" width="1480" height="26" as="geometry" />
+                </mxCell>
+                <mxCell id="source" value="Kilde: Helse Vest IKT, Kapabilitetsmodell – nivå 1 og full, lysbilde 2" parent="1" style="text;align=right;verticalAlign=middle;fontSize=16;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                    <mxGeometry x="1530" y="65" width="820" height="26" as="geometry" />
+                </mxCell>
+                <object label="Kjernevirksomhet" tooltip="Kjernevirksomhet — 10 kapabiliteter på nivå 1 og 25 på nivå 2." id="kjerne">
+                    <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;container=1;collapsible=0;fillColor=#C4ECE9;strokeColor=#88CCC7;fontSize=24;fontStyle=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=10;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="30" y="108" width="1248" height="822" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Medisinsk service" tooltip="Medisinsk service — 9 kapabiliteter på nivå 1 og 13 på nivå 2." id="service">
+                    <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;container=1;collapsible=0;fillColor=#C4ECE9;strokeColor=#88CCC7;fontSize=24;fontStyle=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=10;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="30" y="950" width="1248" height="600" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Styring og retning" tooltip="Styring og retning — 6 kapabiliteter på nivå 1 og 17 på nivå 2." id="styring">
+                    <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;container=1;collapsible=0;fillColor=#E2EEE6;strokeColor=#B3CFBE;fontSize=24;fontStyle=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=10;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="1302" y="108" width="1048" height="548" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Støtte" tooltip="Støtte — 12 kapabiliteter på nivå 1 og 21 på nivå 2." id="stotte">
+                    <mxCell parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;container=1;collapsible=0;fillColor=#E2EEE6;strokeColor=#B3CFBE;fontSize=24;fontStyle=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=10;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="1302" y="676" width="1048" height="874" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Folkehelsearbeid" tooltip="Folkehelsearbeid — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Helsefremmende arbeid · Forebygging · Håndtering av folkesykdommer" id="kjerne-01">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="54" width="290" height="362" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Helsefremmende arbeid" tooltip="Helsefremmende arbeid — Nivå 2&lt;br&gt;Kjernevirksomhet › Folkehelsearbeid" id="kjerne-01-01">
+                    <mxCell parent="kjerne-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="92" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Forebygging" tooltip="Forebygging — Nivå 2&lt;br&gt;Kjernevirksomhet › Folkehelsearbeid" id="kjerne-01-02">
+                    <mxCell parent="kjerne-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="158" width="266" height="92" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av folkesykdommer" tooltip="Håndtering av folkesykdommer — Nivå 2&lt;br&gt;Kjernevirksomhet › Folkehelsearbeid" id="kjerne-01-03">
+                    <mxCell parent="kjerne-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="258" width="266" height="92" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Vurdering av helsetilstand" tooltip="Vurdering av helsetilstand — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Anamnese og undersøkelse · Evaluering og diagnostisering · Planlegging av behandling, pleie og omsorg" id="kjerne-02">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="326" y="54" width="290" height="362" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Anamnese og undersøkelse" tooltip="Anamnese og undersøkelse — Nivå 2&lt;br&gt;Kjernevirksomhet › Vurdering av helsetilstand" id="kjerne-02-01">
+                    <mxCell parent="kjerne-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="92" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Evaluering og diagnostisering" tooltip="Evaluering og diagnostisering — Nivå 2&lt;br&gt;Kjernevirksomhet › Vurdering av helsetilstand" id="kjerne-02-02">
+                    <mxCell parent="kjerne-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="158" width="266" height="92" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Planlegging av behandling, pleie og omsorg" tooltip="Planlegging av behandling, pleie og omsorg — Nivå 2&lt;br&gt;Kjernevirksomhet › Vurdering av helsetilstand" id="kjerne-02-03">
+                    <mxCell parent="kjerne-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="258" width="266" height="92" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Behandling" tooltip="Behandling — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Medikamentell behandling · Invasiv behandling · Psykoterapi · Annen behandling" id="kjerne-03">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="632" y="54" width="290" height="362" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Medikamentell behandling" tooltip="Medikamentell behandling — Nivå 2&lt;br&gt;Kjernevirksomhet › Behandling" id="kjerne-03-01">
+                    <mxCell parent="kjerne-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Invasiv behandling" tooltip="Invasiv behandling — Nivå 2&lt;br&gt;Kjernevirksomhet › Behandling" id="kjerne-03-02">
+                    <mxCell parent="kjerne-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="133" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Psykoterapi" tooltip="Psykoterapi — Nivå 2&lt;br&gt;Kjernevirksomhet › Behandling" id="kjerne-03-03">
+                    <mxCell parent="kjerne-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="208" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Annen behandling" tooltip="Annen behandling — Nivå 2&lt;br&gt;Kjernevirksomhet › Behandling" id="kjerne-03-04">
+                    <mxCell parent="kjerne-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="283" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Pasient- og brukermedvirkning" tooltip="Pasient- og brukermedvirkning — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Generell informasjon · Individuelt tilpasset kommunikasjon · Pasient-/pårørende opplæring · Klagemottak og -håndtering" id="kjerne-04">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="938" y="54" width="290" height="362" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Generell informasjon" tooltip="Generell informasjon — Nivå 2&lt;br&gt;Kjernevirksomhet › Pasient- og brukermedvirkning" id="kjerne-04-01">
+                    <mxCell parent="kjerne-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Individuelt tilpasset kommunikasjon" tooltip="Individuelt tilpasset kommunikasjon — Nivå 2&lt;br&gt;Kjernevirksomhet › Pasient- og brukermedvirkning" id="kjerne-04-02">
+                    <mxCell parent="kjerne-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="133" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Pasient-/pårørende opplæring" tooltip="Pasient-/pårørende opplæring — Nivå 2&lt;br&gt;Kjernevirksomhet › Pasient- og brukermedvirkning" id="kjerne-04-03">
+                    <mxCell parent="kjerne-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="208" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Klagemottak og -håndtering" tooltip="Klagemottak og -håndtering — Nivå 2&lt;br&gt;Kjernevirksomhet › Pasient- og brukermedvirkning" id="kjerne-04-04">
+                    <mxCell parent="kjerne-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="283" width="266" height="67" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Beredskap og respons" tooltip="Beredskap og respons — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Dimensjonering av beredskap · Akuttmedisinsk kjede" id="kjerne-08">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="432" width="290" height="222" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Dimensjonering av beredskap" tooltip="Dimensjonering av beredskap — Nivå 2&lt;br&gt;Kjernevirksomhet › Beredskap og respons" id="kjerne-08-01">
+                    <mxCell parent="kjerne-08" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="48" width="266" height="77" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Akuttmedisinsk kjede" tooltip="Akuttmedisinsk kjede — Nivå 2&lt;br&gt;Kjernevirksomhet › Beredskap og respons" id="kjerne-08-02">
+                    <mxCell parent="kjerne-08" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="133" width="266" height="77" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Samhandling" tooltip="Samhandling — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Samhandling mellom helseaktører · Samhandling med aktører utenfor sektoren" id="kjerne-09">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="326" y="432" width="290" height="222" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Samhandling mellom helseaktører" tooltip="Samhandling mellom helseaktører — Nivå 2&lt;br&gt;Kjernevirksomhet › Samhandling" id="kjerne-09-01">
+                    <mxCell parent="kjerne-09" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="48" width="266" height="77" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Samhandling med aktører utenfor sektoren" tooltip="Samhandling med aktører utenfor sektoren — Nivå 2&lt;br&gt;Kjernevirksomhet › Samhandling" id="kjerne-09-02">
+                    <mxCell parent="kjerne-09" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="133" width="266" height="77" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Administrasjon av helsehjelp" tooltip="Administrasjon av helsehjelp — Nivå 1 · Kjernevirksomhet&lt;br&gt;Nivå 2: Journalføring · Aktivitetsplanlegging · Monitorering av pasientflyt · Transportkoordinering · Prioritering · Ressursplanlegging · Koding og avstemming" id="kjerne-10">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="632" y="432" width="596" height="370" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Journalføring" tooltip="Journalføring — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-01">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="48.0" width="280" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Aktivitetsplanlegging" tooltip="Aktivitetsplanlegging — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-02">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="304" y="48" width="280" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Monitorering av pasientflyt" tooltip="Monitorering av pasientflyt — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-03">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="127.5" width="280" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Transportkoordinering" tooltip="Transportkoordinering — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-04">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="304" y="127.5" width="280" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Prioritering" tooltip="Prioritering — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-05">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="207.0" width="280" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Ressursplanlegging" tooltip="Ressursplanlegging — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-06">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="304" y="207" width="280" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Koding og avstemming" tooltip="Koding og avstemming — Nivå 2&lt;br&gt;Kjernevirksomhet › Administrasjon av helsehjelp" id="kjerne-10-07">
+                    <mxCell parent="kjerne-10" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="286.5" width="572" height="71.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Pleie og omsorg" tooltip="Pleie og omsorg — Nivå 1 · Kjernevirksomhet&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="kjerne-05">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="670" width="290" height="58" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Utdanning av helsepersonell" tooltip="Utdanning av helsepersonell — Nivå 1 · Kjernevirksomhet&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="kjerne-07">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="326" y="670" width="290" height="58" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Medisinsk og helsefaglig forskning" tooltip="Medisinsk og helsefaglig forskning — Nivå 1 · Kjernevirksomhet&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="kjerne-06">
+                    <mxCell parent="kjerne" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="744" width="596" height="58" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Bildedannende undersøkelser" tooltip="Bildedannende undersøkelser — Nivå 1 · Medisinsk service&lt;br&gt;Nivå 2: Bildefangst · Bildegranskning og -prosessering · Bilderapportering" id="service-01">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="54" width="290" height="364" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Bildefangst" tooltip="Bildefangst — Nivå 2&lt;br&gt;Medisinsk service › Bildedannende undersøkelser" id="service-01-01">
+                    <mxCell parent="service-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Bildegranskning og -prosessering" tooltip="Bildegranskning og -prosessering — Nivå 2&lt;br&gt;Medisinsk service › Bildedannende undersøkelser" id="service-01-02">
+                    <mxCell parent="service-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="158.66666666666666666666666667" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Bilderapportering" tooltip="Bilderapportering — Nivå 2&lt;br&gt;Medisinsk service › Bildedannende undersøkelser" id="service-01-03">
+                    <mxCell parent="service-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="259.33333333333333333333333334" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Laboratorieundersøkelser" tooltip="Laboratorieundersøkelser — Nivå 1 · Medisinsk service&lt;br&gt;Nivå 2: Prøvetaking · Prøveanalysering · Prøveresultatrapportering" id="service-02">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="326" y="54" width="290" height="364" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Prøvetaking" tooltip="Prøvetaking — Nivå 2&lt;br&gt;Medisinsk service › Laboratorieundersøkelser" id="service-02-01">
+                    <mxCell parent="service-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Prøveanalysering" tooltip="Prøveanalysering — Nivå 2&lt;br&gt;Medisinsk service › Laboratorieundersøkelser" id="service-02-02">
+                    <mxCell parent="service-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="158.66666666666666666666666667" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Prøveresultatrapportering" tooltip="Prøveresultatrapportering — Nivå 2&lt;br&gt;Medisinsk service › Laboratorieundersøkelser" id="service-02-03">
+                    <mxCell parent="service-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="259.33333333333333333333333334" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Smittevern" tooltip="Smittevern — Nivå 1 · Medisinsk service&lt;br&gt;Nivå 2: Infeksjonsforebygging · Infeksjonsovervåkning · Smittesporing" id="service-04">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="632" y="54" width="290" height="364" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Infeksjonsforebygging" tooltip="Infeksjonsforebygging — Nivå 2&lt;br&gt;Medisinsk service › Smittevern" id="service-04-01">
+                    <mxCell parent="service-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Infeksjonsovervåkning" tooltip="Infeksjonsovervåkning — Nivå 2&lt;br&gt;Medisinsk service › Smittevern" id="service-04-02">
+                    <mxCell parent="service-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="158.66666666666666666666666667" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Smittesporing" tooltip="Smittesporing — Nivå 2&lt;br&gt;Medisinsk service › Smittevern" id="service-04-03">
+                    <mxCell parent="service-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="259.33333333333333333333333334" width="266" height="92.66666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av medisinsk utstyr" tooltip="Håndtering av medisinsk utstyr — Nivå 1 · Medisinsk service&lt;br&gt;Nivå 2: Forvaltning, drift og vedlikehold av medisinsk utstyr · Lokalisering og flåtestyring av medisinsk utstyr · Brukssporing av medisinsk utstyr · Tilpasning av boliger" id="service-05">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="938" y="54" width="290" height="364" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Forvaltning, drift og vedlikehold av medisinsk utstyr" tooltip="Forvaltning, drift og vedlikehold av medisinsk utstyr — Nivå 2&lt;br&gt;Medisinsk service › Håndtering av medisinsk utstyr" id="service-05-01">
+                    <mxCell parent="service-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58.0" width="266" height="67.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Lokalisering og flåtestyring av medisinsk utstyr" tooltip="Lokalisering og flåtestyring av medisinsk utstyr — Nivå 2&lt;br&gt;Medisinsk service › Håndtering av medisinsk utstyr" id="service-05-02">
+                    <mxCell parent="service-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="133.5" width="266" height="67.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Brukssporing av medisinsk utstyr" tooltip="Brukssporing av medisinsk utstyr — Nivå 2&lt;br&gt;Medisinsk service › Håndtering av medisinsk utstyr" id="service-05-03">
+                    <mxCell parent="service-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="209.0" width="266" height="67.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Tilpasning av boliger" tooltip="Tilpasning av boliger — Nivå 2&lt;br&gt;Medisinsk service › Håndtering av medisinsk utstyr" id="service-05-04">
+                    <mxCell parent="service-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="284.5" width="266" height="67.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Legemiddelproduksjon og -forsyning" tooltip="Legemiddelproduksjon og -forsyning — Nivå 1 · Medisinsk service&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="service-03">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="434" width="392" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Transport" tooltip="Transport — Nivå 1 · Medisinsk service&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="service-06">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="428" y="434" width="392" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Donasjonshåndtering" tooltip="Donasjonshåndtering — Nivå 1 · Medisinsk service&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="service-07">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="836" y="434" width="392" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av biologisk materiale" tooltip="Håndtering av biologisk materiale — Nivå 1 · Medisinsk service&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="service-08">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="515" width="596" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Farmasifaglig veiledning" tooltip="Farmasifaglig veiledning — Nivå 1 · Medisinsk service&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="service-09">
+                    <mxCell parent="service" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="632" y="515" width="596" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Virksomhetsutvikling" tooltip="Virksomhetsutvikling — Nivå 1 · Styring og retning&lt;br&gt;Nivå 2: Innovasjon · Strategiutvikling · Tjenesteutvikling" id="styring-01">
+                    <mxCell parent="styring" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="54" width="324" height="229" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Innovasjon" tooltip="Innovasjon — Nivå 2&lt;br&gt;Styring og retning › Virksomhetsutvikling" id="styring-01-01">
+                    <mxCell parent="styring-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Strategiutvikling" tooltip="Strategiutvikling — Nivå 2&lt;br&gt;Styring og retning › Virksomhetsutvikling" id="styring-01-02">
+                    <mxCell parent="styring-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113.66666666666666666666666667" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Tjenesteutvikling" tooltip="Tjenesteutvikling — Nivå 2&lt;br&gt;Styring og retning › Virksomhetsutvikling" id="styring-01-03">
+                    <mxCell parent="styring-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="169.33333333333333333333333333" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kunnskapsforvaltning" tooltip="Kunnskapsforvaltning — Nivå 1 · Styring og retning&lt;br&gt;Nivå 2: Kunnskapsutvikling · Kunnskapsdistribusjon" id="styring-04">
+                    <mxCell parent="styring" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="299" width="324" height="229" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kunnskapsutvikling" tooltip="Kunnskapsutvikling — Nivå 2&lt;br&gt;Styring og retning › Kunnskapsforvaltning" id="styring-04-01">
+                    <mxCell parent="styring-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58.0" width="300" height="75.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kunnskapsdistribusjon" tooltip="Kunnskapsdistribusjon — Nivå 2&lt;br&gt;Styring og retning › Kunnskapsforvaltning" id="styring-04-02">
+                    <mxCell parent="styring-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="141.5" width="300" height="75.5" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Regnskap og finans" tooltip="Regnskap og finans — Nivå 1 · Støtte&lt;br&gt;Nivå 2: Kapitalforvaltning · Regnskapsføring · Oppgjørshåndtering" id="stotte-01">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="54" width="324" height="282" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kapitalforvaltning" tooltip="Kapitalforvaltning — Nivå 2&lt;br&gt;Støtte › Regnskap og finans" id="stotte-01-01">
+                    <mxCell parent="stotte-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="65.333333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Regnskapsføring" tooltip="Regnskapsføring — Nivå 2&lt;br&gt;Støtte › Regnskap og finans" id="stotte-01-02">
+                    <mxCell parent="stotte-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="131.33333333333333333333333333" width="300" height="65.333333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Oppgjørshåndtering" tooltip="Oppgjørshåndtering — Nivå 2&lt;br&gt;Støtte › Regnskap og finans" id="stotte-01-03">
+                    <mxCell parent="stotte-01" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="204.66666666666666666666666667" width="300" height="65.333333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Personalledelse" tooltip="Personalledelse — Nivå 1 · Støtte&lt;br&gt;Nivå 2: Rekruttering · Kompetansestyring · Arbeidstidsplanlegging · Håndtering av lønn og godtgjørelse · Kulturbygging" id="stotte-04">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="352" width="324" height="339" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Rekruttering" tooltip="Rekruttering — Nivå 2&lt;br&gt;Støtte › Personalledelse" id="stotte-04-01">
+                    <mxCell parent="stotte-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58.0" width="300" height="47.4" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kompetansestyring" tooltip="Kompetansestyring — Nivå 2&lt;br&gt;Støtte › Personalledelse" id="stotte-04-02">
+                    <mxCell parent="stotte-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113.4" width="300" height="47.4" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Arbeidstidsplanlegging" tooltip="Arbeidstidsplanlegging — Nivå 2&lt;br&gt;Støtte › Personalledelse" id="stotte-04-03">
+                    <mxCell parent="stotte-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="168.8" width="300" height="47.4" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av lønn og godtgjørelse" tooltip="Håndtering av lønn og godtgjørelse — Nivå 2&lt;br&gt;Støtte › Personalledelse" id="stotte-04-04">
+                    <mxCell parent="stotte-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="224.2" width="300" height="47.4" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kulturbygging" tooltip="Kulturbygging — Nivå 2&lt;br&gt;Støtte › Personalledelse" id="stotte-04-05">
+                    <mxCell parent="stotte-04" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="279.6" width="300" height="47.4" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Informasjonsforvaltning" tooltip="Informasjonsforvaltning — Nivå 1 · Støtte&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="stotte-07">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="707" width="324" height="66" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Beredskapsledelse" tooltip="Beredskapsledelse — Nivå 1 · Støtte&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="stotte-10">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="20" y="789" width="324" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Virksomhetsstyring" tooltip="Virksomhetsstyring — Nivå 1 · Styring og retning&lt;br&gt;Nivå 2: Styring og rapportering · Balansering av helsetjenestetilbud · Virksomhetsplanlegging" id="styring-02">
+                    <mxCell parent="styring" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="360" y="54" width="324" height="229" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Styring og rapportering" tooltip="Styring og rapportering — Nivå 2&lt;br&gt;Styring og retning › Virksomhetsstyring" id="styring-02-01">
+                    <mxCell parent="styring-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Balansering av helsetjenestetilbud" tooltip="Balansering av helsetjenestetilbud — Nivå 2&lt;br&gt;Styring og retning › Virksomhetsstyring" id="styring-02-02">
+                    <mxCell parent="styring-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113.66666666666666666666666667" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Virksomhetsplanlegging" tooltip="Virksomhetsplanlegging — Nivå 2&lt;br&gt;Styring og retning › Virksomhetsstyring" id="styring-02-03">
+                    <mxCell parent="styring-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="169.33333333333333333333333333" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Helse, miljø og sikkerhet" tooltip="Helse, miljø og sikkerhet — Nivå 1 · Styring og retning&lt;br&gt;Nivå 2: Bedriftshelsetjeneste · Miljøforvaltning · Sikkerhetsstyring" id="styring-05">
+                    <mxCell parent="styring" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="360" y="299" width="324" height="229" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Bedriftshelsetjeneste" tooltip="Bedriftshelsetjeneste — Nivå 2&lt;br&gt;Styring og retning › Helse, miljø og sikkerhet" id="styring-05-01">
+                    <mxCell parent="styring-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Miljøforvaltning" tooltip="Miljøforvaltning — Nivå 2&lt;br&gt;Styring og retning › Helse, miljø og sikkerhet" id="styring-05-02">
+                    <mxCell parent="styring-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113.66666666666666666666666667" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Sikkerhetsstyring" tooltip="Sikkerhetsstyring — Nivå 2&lt;br&gt;Styring og retning › Helse, miljø og sikkerhet" id="styring-05-03">
+                    <mxCell parent="styring-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="169.33333333333333333333333333" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Salg og formidling av varer og tjenester" tooltip="Salg og formidling av varer og tjenester — Nivå 1 · Støtte&lt;br&gt;Nivå 2: Håndtering av salgsordre · Markedsføring · Oppfølging av kunder og salgsavtaler" id="stotte-02">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="360" y="54" width="324" height="282" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av salgsordre" tooltip="Håndtering av salgsordre — Nivå 2&lt;br&gt;Støtte › Salg og formidling av varer og tjenester" id="stotte-02-01">
+                    <mxCell parent="stotte-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="65.333333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Markedsføring" tooltip="Markedsføring — Nivå 2&lt;br&gt;Støtte › Salg og formidling av varer og tjenester" id="stotte-02-02">
+                    <mxCell parent="stotte-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="131.33333333333333333333333333" width="300" height="65.333333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Oppfølging av kunder og salgsavtaler" tooltip="Oppfølging av kunder og salgsavtaler — Nivå 2&lt;br&gt;Støtte › Salg og formidling av varer og tjenester" id="stotte-02-03">
+                    <mxCell parent="stotte-02" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="204.66666666666666666666666667" width="300" height="65.333333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Eiendomsforvaltning" tooltip="Eiendomsforvaltning — Nivå 1 · Støtte&lt;br&gt;Nivå 2: Forvaltning, drift, vedlikehold og utvikling av eiendom · Vakthold og fysisk sikring · Sentralbord/kundesenter" id="stotte-05">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="360" y="352" width="324" height="339" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Forvaltning, drift, vedlikehold og utvikling av eiendom" tooltip="Forvaltning, drift, vedlikehold og utvikling av eiendom — Nivå 2&lt;br&gt;Støtte › Eiendomsforvaltning" id="stotte-05-01">
+                    <mxCell parent="stotte-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="84.33333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Vakthold og fysisk sikring" tooltip="Vakthold og fysisk sikring — Nivå 2&lt;br&gt;Støtte › Eiendomsforvaltning" id="stotte-05-02">
+                    <mxCell parent="stotte-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="150.33333333333333333333333333" width="300" height="84.33333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Sentralbord/kundesenter" tooltip="Sentralbord/kundesenter — Nivå 2&lt;br&gt;Støtte › Eiendomsforvaltning" id="stotte-05-03">
+                    <mxCell parent="stotte-05" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="242.66666666666666666666666666" width="300" height="84.33333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Teknologiforvaltning" tooltip="Teknologiforvaltning — Nivå 1 · Støtte&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="stotte-08">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="360" y="707" width="324" height="66" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Vask og renhold" tooltip="Vask og renhold — Nivå 1 · Støtte&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="stotte-11">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="360" y="789" width="324" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kvalitet og pasientsikkerhet" tooltip="Kvalitet og pasientsikkerhet — Nivå 1 · Styring og retning&lt;br&gt;Nivå 2: Kontinuerlig kvalitetsforbedring · Håndtering av etterlevelse · Avvikshåndtering" id="styring-03">
+                    <mxCell parent="styring" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="700" y="54" width="324" height="229" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kontinuerlig kvalitetsforbedring" tooltip="Kontinuerlig kvalitetsforbedring — Nivå 2&lt;br&gt;Styring og retning › Kvalitet og pasientsikkerhet" id="styring-03-01">
+                    <mxCell parent="styring-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av etterlevelse" tooltip="Håndtering av etterlevelse — Nivå 2&lt;br&gt;Styring og retning › Kvalitet og pasientsikkerhet" id="styring-03-02">
+                    <mxCell parent="styring-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113.66666666666666666666666667" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Avvikshåndtering" tooltip="Avvikshåndtering — Nivå 2&lt;br&gt;Styring og retning › Kvalitet og pasientsikkerhet" id="styring-03-03">
+                    <mxCell parent="styring-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="169.33333333333333333333333333" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kommunikasjon og samfunnskontakt" tooltip="Kommunikasjon og samfunnskontakt — Nivå 1 · Styring og retning&lt;br&gt;Nivå 2: Interessenthåndtering · Juridisk håndtering · Kommunikasjon" id="styring-06">
+                    <mxCell parent="styring" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="700" y="299" width="324" height="229" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Interessenthåndtering" tooltip="Interessenthåndtering — Nivå 2&lt;br&gt;Styring og retning › Kommunikasjon og samfunnskontakt" id="styring-06-01">
+                    <mxCell parent="styring-06" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Juridisk håndtering" tooltip="Juridisk håndtering — Nivå 2&lt;br&gt;Styring og retning › Kommunikasjon og samfunnskontakt" id="styring-06-02">
+                    <mxCell parent="styring-06" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113.66666666666666666666666667" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Kommunikasjon" tooltip="Kommunikasjon — Nivå 2&lt;br&gt;Styring og retning › Kommunikasjon og samfunnskontakt" id="styring-06-03">
+                    <mxCell parent="styring-06" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="169.33333333333333333333333333" width="300" height="47.666666666666666666666666667" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Innkjøp og vareforsyning" tooltip="Innkjøp og vareforsyning — Nivå 1 · Støtte&lt;br&gt;Nivå 2: Behovshåndtering · Anskaffelse og avtaleforvaltning · Bestilling av varer og ikke-helserelaterte tjenester · Vareforsyning" id="stotte-03">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="700" y="54" width="324" height="282" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Behovshåndtering" tooltip="Behovshåndtering — Nivå 2&lt;br&gt;Støtte › Innkjøp og vareforsyning" id="stotte-03-01">
+                    <mxCell parent="stotte-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="47" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Anskaffelse og avtaleforvaltning" tooltip="Anskaffelse og avtaleforvaltning — Nivå 2&lt;br&gt;Støtte › Innkjøp og vareforsyning" id="stotte-03-02">
+                    <mxCell parent="stotte-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="113" width="300" height="47" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Bestilling av varer og ikke-helserelaterte tjenester" tooltip="Bestilling av varer og ikke-helserelaterte tjenester — Nivå 2&lt;br&gt;Støtte › Innkjøp og vareforsyning" id="stotte-03-03">
+                    <mxCell parent="stotte-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="168" width="300" height="47" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Vareforsyning" tooltip="Vareforsyning — Nivå 2&lt;br&gt;Støtte › Innkjøp og vareforsyning" id="stotte-03-04">
+                    <mxCell parent="stotte-03" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="223" width="300" height="47" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Håndtering av ikke-medisinsk materiell" tooltip="Håndtering av ikke-medisinsk materiell — Nivå 1 · Støtte&lt;br&gt;Nivå 2: Forvaltning, drift og vedlikehold av ikke-medisinsk materiell · Lokalisering og flåtestyring av ikke-medisinsk materiell · Brukssporing av ikke-medisinsk materiell" id="stotte-06">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=top;spacingTop=9;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="700" y="352" width="324" height="339" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Forvaltning, drift og vedlikehold av ikke-medisinsk materiell" tooltip="Forvaltning, drift og vedlikehold av ikke-medisinsk materiell — Nivå 2&lt;br&gt;Støtte › Håndtering av ikke-medisinsk materiell" id="stotte-06-01">
+                    <mxCell parent="stotte-06" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="58" width="300" height="84.33333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Lokalisering og flåtestyring av ikke-medisinsk materiell" tooltip="Lokalisering og flåtestyring av ikke-medisinsk materiell — Nivå 2&lt;br&gt;Støtte › Håndtering av ikke-medisinsk materiell" id="stotte-06-02">
+                    <mxCell parent="stotte-06" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="150.33333333333333333333333333" width="300" height="84.33333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Brukssporing av ikke-medisinsk materiell" tooltip="Brukssporing av ikke-medisinsk materiell — Nivå 2&lt;br&gt;Støtte › Håndtering av ikke-medisinsk materiell" id="stotte-06-03">
+                    <mxCell parent="stotte-06" style="shape=mxgraph.archimate3.application;appType=capability;archiType=rounded;fillColor=#F5DEAA;fontSize=16;align=center;verticalAlign=middle;spacing=3;spacingLeft=20;spacingRight=20;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="12" y="242.66666666666666666666666666" width="300" height="84.33333333333333333333333333" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Matforsyning" tooltip="Matforsyning — Nivå 1 · Støtte&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="stotte-09">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="700" y="707" width="324" height="66" as="geometry" />
+                    </mxCell>
+                </object>
+                <object label="Velferdsstøtte" tooltip="Velferdsstøtte — Nivå 1 · Støtte&lt;br&gt;Ingen nivå 2-kapabiliteter vist på lysbildet." id="stotte-12">
+                    <mxCell parent="stotte" style="rounded=1;absoluteArcSize=1;arcSize=14;container=1;collapsible=0;fillColor=#FFFFFF;strokeColor=#A5B9BC;fontSize=18;fontStyle=1;align=center;spacingLeft=8;spacingRight=8;verticalAlign=middle;html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#333333;" vertex="1">
+                        <mxGeometry x="700" y="789" width="324" height="65" as="geometry" />
+                    </mxCell>
+                </object>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
