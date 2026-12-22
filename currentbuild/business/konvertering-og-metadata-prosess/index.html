@@ -557,13 +557,13 @@
 <li><strong>Reconversion of the same original</strong> (new converter or processing method): overwrite the Markdown file, and update <code>MD-&lt;id&gt;</code> and <code>CONVERT-&lt;id&gt;</code> in the sidecar. The descriptive metadata is kept, because it describes the original. Earlier conversions remain in the Git history.</li>
 <li><strong>New version of the original from the source:</strong> store the new original under a new file name, and create its sidecar with a new <code>id</code>, <code>wasRevisionOf</code> pointing to the previous record, and the new <code>version</code> or <code>modified</code> date. Set <code>status: superseded</code> on the previous record.</li>
 </ul>
-<p>Existing documents still have their metadata as front matter in the Markdown files. They must be migrated to sidecar files before the validator and the <code>konvertering-og-metadata</code> skill are switched to this procedure.</p>
+<p>The validator (<code>.llm/skills/konvertering-og-metadata/scripts/validate_df_metadata.py</code>) and the <code>konvertering-og-metadata</code> skill use this procedure. <code>background/horing-nou-2026-12</code> is migrated. Other collections still have their metadata as front matter in the Markdown files, either in the older PROV model (<code>private/markdown</code>) or the older flat schema. Migrate a whole collection at a time, as described in the skill. The old schemas and the PROV validator are kept in <code>.llm/data/historikk/</code> until migration is complete.</p>
 <aside class="md-source-file">
 <span class="md-source-file__fact">
 <span class="md-icon" title="Last update">
 <svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
 </span>
-<span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-datetime" title="December 17, 2026 12:40:37 UTC">December 17, 2026 12:40:37</span>
+<span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-datetime" title="December 22, 2026 09:58:49 UTC">December 22, 2026 09:58:49</span>
 </span>
 </aside>
 </article>
