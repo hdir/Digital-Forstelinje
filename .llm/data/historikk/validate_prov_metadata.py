@@ -1,8 +1,9 @@
-"""Validate PROV-O front matter in Markdown files.
+"""Validate PROV-O front matter in Markdown files (historical model).
 
-Checks each file against .llm/data/metadata-schema.prov.json and the graph rules
-in .llm/data/metadata-schema.prov.md that JSON Schema cannot express, including
-stakeholder-category rules for consultation responses.
+Checks each file against .llm/data/historikk/metadata-schema.prov.json and the graph rules
+in .llm/data/historikk/metadata-schema.prov.md that JSON Schema cannot express, including
+stakeholder-category rules for consultation responses. Kept only to check records before
+they are migrated to DF sidecars; use validate_df_metadata.py for new metadata.
 
 Usage:
     py validate_prov_metadata.py <file-or-directory> [...]
@@ -18,8 +19,8 @@ from urllib.parse import urlparse
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
-SCHEMA_PATH = REPO_ROOT / ".llm" / "data" / "metadata-schema.prov.json"
+REPO_ROOT = Path(__file__).resolve().parents[3]
+SCHEMA_PATH = Path(__file__).resolve().parent / "metadata-schema.prov.json"
 
 ENTITY_REFS = ("wasDerivedFrom", "hadPrimarySource", "wasQuotedFrom", "wasRevisionOf",
                "alternateOf", "specializationOf", "hadMember")

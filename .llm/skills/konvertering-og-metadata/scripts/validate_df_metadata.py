@@ -19,16 +19,16 @@ Usage:
 """
 
 import argparse
+import datetime as dt
 import json
 import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+from urllib.parse import urlparse
 
 import yaml
-from jsonschema import Draft202012Validator
-
-from validate_prov_metadata import format_checker, parse_time, read_front_matter
+from jsonschema import Draft202012Validator, FormatChecker
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 SCHEMA_PATH = REPO_ROOT / ".llm" / "data" / "metadata-schema.df.json"
@@ -41,6 +41,52 @@ ENTITY_REFS = ("wasDerivedFrom", "hadPrimarySource", "wasQuotedFrom", "wasRevisi
 IRI = re.compile(r"^[A-Za-z][A-Za-z0-9+.-]*:")
 LEGACY_ID = re.compile(r"^(?:id|focus):\s*['\"]?([^\s'\"]+)", re.M)
 SKIP_DIRS = {".git", "node_modules", ".venv"}
+
+# Built-in jsonschema format checks for date-time/uri need optional extras; define them here.
+format_checker = FormatChecker()
+
+
+@format_checker.checks("date-time", raises=ValueError)
+def _is_date_time(value):
+    if not isinstance(value, str):
+        return True
+    if "T" not in value.upper():
+        raise ValueError("missing time component")
+    return dt.datetime.fromisoformat(value.replace("Z", "+00:00")).tzinfo is not None
+
+
+@format_checker.checks("date", raises=ValueError)
+def _is_date(value):
+    if not isinstance(value, str):
+        return True
+    dt.date.fromisoformat(value)
+    return len(value) == 10
+
+
+@format_checker.checks("uri")
+def _is_uri(value):
+    if not isinstance(value, str):
+        return True
+    parsed = urlparse(value)
+    return bool(parsed.scheme) and bool(parsed.netloc or parsed.path) and " " not in value
+
+
+def read_front_matter(path: Path):
+    text = path.read_text(encoding="utf-8-sig")
+    if not text.startswith("---"):
+        return None
+    lines = text.splitlines()
+    for i, line in enumerate(lines[1:], start=1):
+        if line.strip() == "---":
+            return yaml.safe_load("\n".join(lines[1:i])) or {}
+    raise ValueError("front matter has no closing '---'")
+
+
+def parse_time(value):
+    try:
+        return dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (AttributeError, TypeError, ValueError):
+        return None
 
 
 def as_list(value) -> list:

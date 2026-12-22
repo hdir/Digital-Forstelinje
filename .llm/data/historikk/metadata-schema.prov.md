@@ -1,8 +1,10 @@
 # PROV-O-basert metadatamodell for kildedokumenter
 
+> **Historisk.** Modellen er erstattet av stammen og DF-profilen i [metadata-stamme-og-applikasjonsprofiler.md](../metadata-stamme-og-applikasjonsprofiler.md). Filen beholdes bare for å lese og konvertere metadata som ennå ikke er migrert. Validatoren for denne modellen er [validate_prov_metadata.py](validate_prov_metadata.py).
+
 Dette er en separat modell for metadata og proveniens for dokumenter i kunnskapslageret. JSON Schema-varianten er [metadata-schema.prov.json](metadata-schema.prov.json). Modellen er tatt i bruk for de 21 katalogiserte dokumentene i `private/markdown` fra 11. desember 2026. Øvrige samlinger er ikke migrert; det eldre Dublin Core-forslaget er uendret.
 
-En foreslått etterfølger, DF-profilen av den felles metadatastammen med sidefiler og originalen som fokusentitet, er beskrevet i [metadata-stamme-og-applikasjonsprofiler.md](metadata-stamme-og-applikasjonsprofiler.md) og [metadata-schema.df.json](metadata-schema.df.json).
+En foreslått etterfølger, DF-profilen av den felles metadatastammen med sidefiler og originalen som fokusentitet, er beskrevet i [metadata-stamme-og-applikasjonsprofiler.md](../metadata-stamme-og-applikasjonsprofiler.md) og [metadata-schema.df.json](../metadata-schema.df.json).
 
 ## Migrering av private dokumenter
 
@@ -70,7 +72,7 @@ Metadata ligger under `Entity.metadata`, og alle feltene der er valgfrie. Dette 
 
 Kategorien sier hvem innspilleren er. Den settes derfor på agenten, i `Agent.stakeholder_category`, og ikke på dokumentet. Samme agent-ID skal ha samme kategori i alle filer. Da kan kategorien brukes på tvers av samlinger med høringssvar og innspill.
 
-Kategoriene bygger på [categorize-input.md](../prompts/categorize-input.md). De fire siste kategoriene i tabellen er lagt til, slik at alle innspillere får en kategori.
+Kategoriene bygger på [categorize-input.md](../../prompts/categorize-input.md). De fire siste kategoriene i tabellen er lagt til, slik at alle innspillere får en kategori.
 
 Vekten lagres ikke i metadataene. Den utledes av kategorien når svarene analyseres. Da kan ikke vekt og kategori komme i strid med hverandre.
 

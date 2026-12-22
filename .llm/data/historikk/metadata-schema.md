@@ -1,5 +1,7 @@
 # Metadatamodell for kildedokumenter
 
+> **Historisk.** Modellen er erstattet av stammen og DF-profilen i [metadata-stamme-og-applikasjonsprofiler.md](../metadata-stamme-og-applikasjonsprofiler.md). Filen beholdes bare for å lese og konvertere metadata som ennå ikke er migrert.
+
 Dette er en kort metadata-modell for kildedokumenter i `background/*/markdown` og `private/markdown`. Bare Markdown-filer i disse katalogene omfattes. Modellen skal gjøre dokumentene søkbare, sammenlignbare og egnet som underlag for analyse og andre oppgaver.
 
 Maskinlesbar valideringsvariant i JSON Schema Draft 2020-12: [metadata-schema.json](metadata-schema.json).

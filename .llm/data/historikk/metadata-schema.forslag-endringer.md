@@ -1,5 +1,7 @@
 # Forslag til Dublin Core-basert metadataskjema
 
+> **Historisk.** Forslaget ble ikke tatt i bruk. Det er erstattet av stammen og DF-profilen i [metadata-stamme-og-applikasjonsprofiler.md](../metadata-stamme-og-applikasjonsprofiler.md).
+
 Dette notatet beskriver [metadata-schema.forslag.json](metadata-schema.forslag.json), både for brukere av [Digital førstelinjes eksisterende skjema](metadata-schema.json) og for brukere av [architecture-collectors skjema](https://github.com/xivind/architecture-collector/blob/main/konfigurasjon/metadata-schema.json).
 
 Forslaget er en lokal applikasjonsprofil: det bruker navn og betydninger fra [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) der de passer, men beholder lokale krav, kodeverdier og utvidelser. Det er ikke JSON-LD eller RDF; navnene alene gir ikke en maskinlesbar RDF-mapping.

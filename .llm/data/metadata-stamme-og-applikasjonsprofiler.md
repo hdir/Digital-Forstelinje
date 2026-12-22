@@ -117,6 +117,44 @@ Importadressen i DF-konteksten er også en plassholder og må peke til en publis
 - **Ny konvertering av samme original,** f.eks. med en ny konverterer eller metode: `MD-<id>` og `CONVERT-<id>` oppdateres i sidefilen. ID-ene beholdes, og beskrivende metadata endres bare hvis innholdet tolkes annerledes. Tidligere konverteringer finnes i Git-historikken.
 - **Ny versjon av originalen fra kilden:** ny original med nytt filnavn og ny sidefil med ny `id`, `wasRevisionOf` til forrige post og ny `version` eller `modified`. Forrige post får `status: superseded`.
 
+### Innspillere og høringssvar
+
+Kategorien sier hvem innspilleren er. Den settes derfor på aktøren, i `agents[].stakeholder_category`, og ikke på dokumentet. En aktør med samme `id` skal være lik i alle sidefiler, og dermed ha samme kategori. Da kan kategorien brukes på tvers av samlinger med høringssvar og innspill.
+
+Kategoriene bygger på [categorize-input.md](../prompts/categorize-input.md). De fire siste kategoriene i tabellen er lagt til, slik at alle innspillere får en kategori. Vekten lagres ikke i metadataene. Den utledes av kategorien når svarene analyseres, slik at vekt og kategori ikke kan komme i strid med hverandre.
+
+| `stakeholder_category` | Kategori | Omfatter | Vekt i analyse | Vanlig kategori på regjeringen.no |
+| --- | --- | --- | --- | --- |
+| `helsetjeneste` | Virksomheter i helsesektoren | Helseforetak, RHF, private som yter helsetjenester, apotek | Normal | Privat virksomhet, Annen offentlig etat |
+| `offentlig_forvaltning` | Direktorater og andre offentlige virksomheter | Offentlige virksomheter som ikke yter helsetjenester, for eksempel Helsedirektoratet, FHI og Datatilsynet | Normal | Annen offentlig etat |
+| `forskning_utdanning` | Undervisning og forskning | Universiteter, høyskoler, fagskoler, forskningsinstitutter | Normal | Annen offentlig etat, Privat virksomhet |
+| `helsepersonell` | Helsepersonell | Profesjons- og fagforeninger for helsepersonell, og enkeltpersoner som skriver som helsepersonell | Normal | Bruker- og interesseorganisasjon, Privatperson |
+| `ideell_organisasjon` | Ideelle organisasjoner | Pasient-, bruker- og pårørendeorganisasjoner, frivillige og ideelle organisasjoner | Normal | Bruker- og interesseorganisasjon, Annen frivillig organisasjon |
+| `kommunesektor` | Kommuner og kommunesektor | Kommuner, fylkeskommuner, KS, interkommunale samarbeid | Normal | Kommune, Fylkeskommune |
+| `naeringsliv` | Næringsliv og arbeidsgiverorganisasjoner | Leverandører, industri, konsulenter, NHO, Spekter og andre arbeidsgiver- og bransjeorganisasjoner | Normal | Privat virksomhet |
+| `privatperson` | Innbyggere og privatpersoner | Enkeltpersoner som ikke skriver som helsepersonell | Normal | Privatperson |
+| `anonym` | Anonyme svar | Svar uten identifiserbar avsender | **Redusert** | Ingen egen kategori; avsendernavnet mangler eller er anonymisert |
+| `ukjent` | Ikke mulig å kategorisere | Avsendere med for lite informasjon til å velge kategori. Disse kontrolleres manuelt. | Normal | Annen, Ugrupperte svar |
+
+Kategoriene i siste kolonne var de som var i bruk i høringen om NOU 2026: 12 per 14. desember 2026. Kategorien avsenderen selv valgte på regjeringen.no, er bare et utgangspunkt. Kategorien settes ut fra avsenderens navn og innholdet i svaret:
+
+- Et anonymt svar får alltid kategorien `anonym`, også når innholdet tyder på en bestemt avsendertype. Det innholdet tyder på, skrives i `notes`. Hvert anonymt svar får sin egen aktør med `type: Agent` og `name: "Anonym (<id>)"`, slik at anonyme svar ikke slås sammen til én avsender.
+- En privatperson får kategorien `helsepersonell` bare når svaret selv viser det, for eksempel «som fastlege …». Begrunnelsen skrives i `notes`, og usikkerheten i `metadata_confidence`.
+- Bruk `Organization` for virksomheter og organisasjoner, `Person` for navngitte enkeltpersoner og `Agent` for anonyme avsendere.
+- Felles svar fra flere avsendere får én `creator`-attribusjon per avsender.
+
+At et dokument er et høringssvar på et annet dokument, uttrykkes med felt og PROV-relasjoner som allerede finnes i profilen:
+
+| Forhold | Modellering i sidefilen |
+| --- | --- |
+| Dokumentet er et høringssvar | `type: consultation_response` på fokusentiteten (originalen). |
+| Svaret er skrevet til et bestemt dokument | Fokusentiteten har `wasGeneratedBy: SVAR-<id>`. Aktiviteten har `used` med dokumentet det svares på og høringen, og `wasAssociatedWith` med avsenderne. |
+| Svaret hører til høringen | En entitet for høringen, for eksempel `HORING-NOU-2026-12`, med `onlineUrl` til høringssiden og `hadMember` med svarenes `id`. |
+
+Entitetene for dokumentet det svares på og for høringen tas med i hver sidefil med samme `id`, slik at hver sidefil kan leses alene. Svartype, kategorien avsenderen valgte på regjeringen.no, og om avsenderen står på adresselisten, skrives i `notes`.
+
+Validatoren krever for poster med `type: consultation_response` minst én `creator`-aktør med `stakeholder_category`, og at fokusentiteten har `wasGeneratedBy` en aktivitet med `used`. Siden aktører med samme `id` må være like i alle filer, får samme aktør aldri ulike kategorier.
+
 ## 5. Begrunnelse
 
 - **Standarder i stedet for egne navn.** Begge samlingene bruker allerede PROV-O og Dublin Core. Med en felles kontekst blir koblingen til standardene maskinlesbar.
@@ -149,5 +187,5 @@ Importadressen i DF-konteksten er også en plassholder og må peke til en publis
 - Flytte eksterne identifikatorer fra `notes` og sikkerhetskopiene i `private/metadata-old` til `identifier`.
 - Fjerne `hdir.kj_domain` og `hdir.eif_dimension`.
 - Bruke ID, IRI, URL eller sti i referanser som peker ut av posten.
-- Oppdatere valideringsskriptet og skillen `konvertering-og-metadata` for sidefiler og den nye profilen.
+- Oppdatere valideringsskriptet og skillen `konvertering-og-metadata` for sidefiler og den nye profilen. *Gjort:* `validate_df_metadata.py` og skillen bruker DF-profilen. Gamle skjemaer og PROV-validatoren ligger i [historikk/](historikk/) til migreringen er ferdig. `background/horing-nou-2026-12` er migrert; `private/markdown` (PROV) og de øvrige `background`-samlingene (eldre flat frontmatter) gjenstår.
 - Fastsette produksjonsverdier for `@base`, DF-navnerommet og en versjonert publiseringsadresse for kontekstene. Implementere og teste transformasjonen fra DF-sidefilens YAML-struktur til JSON-LD, inkludert PROV-klasser som er implisert av objektlistene.

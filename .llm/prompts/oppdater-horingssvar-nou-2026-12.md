@@ -2,7 +2,7 @@
 
 Hent nye høringssvar som er publisert på [høringssiden](https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/). Konverter dem til Markdown og gi dem metadata etter DF-profilen, på samme måte som svarene som allerede er samlet inn.
 
-Les først [SKILL.md for konvertering og metadata](../skills/konvertering-og-metadata/SKILL.md). Les også DF-profilen i [metadata-schema.df.yaml](../data/metadata-schema.df.yaml), stammen i [metadata-schema.stamme.yaml](../data/metadata-schema.stamme.yaml) og eksemplet i [metadata-schema.df.eksempel.md](../data/metadata-schema.df.eksempel.md). Avsnittet «Innspillere og høringssvar» i [metadata-schema.prov.md](../data/metadata-schema.prov.md) beskriver innspillerkategoriene.
+Les først [SKILL.md for konvertering og metadata](../skills/konvertering-og-metadata/SKILL.md). Les også DF-profilen i [metadata-schema.df.yaml](../data/metadata-schema.df.yaml), stammen i [metadata-schema.stamme.yaml](../data/metadata-schema.stamme.yaml) og eksemplet i [metadata-schema.df.eksempel.md](../data/metadata-schema.df.eksempel.md). Avsnittet «Innspillere og høringssvar» i [metadata-stamme-og-applikasjonsprofiler.md](../data/metadata-stamme-og-applikasjonsprofiler.md#innspillere-og-høringssvar) beskriver innspillerkategoriene og hvordan høringssvar modelleres.
 
 Metadata lagres i sidefiler ved siden av originalen, ikke som front matter i Markdown. Hver sidefil har originalen som fokus. Markdown-versjonen er en avledet entitet (`MD-<id>`) med `wasDerivedFrom` til originalen.
 
