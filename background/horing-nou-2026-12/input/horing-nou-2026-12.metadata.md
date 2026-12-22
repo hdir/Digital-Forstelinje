@@ -17,7 +17,7 @@ status: current
 metadata_confidence: high
 notes: 'Høringsfrist: 2027-02-02. Høringen gjelder NOU 2026: 12 Én helsetjeneste (ANNET-033); svarene
   viser til den gjennom aktiviteten SVAR-<svar-ID>. hadMember lister alle innsamlede originaler. Sist
-  kontrollert: 2026-12-18T10:27:20+00:00. Svar uten innhold, uten egen post: 005 Direktoratet for byggkvalitet,
+  kontrollert: 2026-12-22T06:35:54+00:00. Svar uten innhold, uten egen post: 005 Direktoratet for byggkvalitet,
   016 Ketil Olsen.'
 format: html
 onlineUrl: https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/
@@ -97,6 +97,10 @@ hadMember:
 - HNOU12-058-2
 - HNOU12-059
 - HNOU12-060
+- HNOU12-061
+- HNOU12-061-2
+- HNOU12-062
+- HNOU12-062-2
 agents:
 - id: agent-f97e4e16-8911-5146-bf37-820224e34baa
   type: http://www.w3.org/ns/prov#Organization

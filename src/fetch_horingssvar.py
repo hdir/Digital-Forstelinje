@@ -7,6 +7,17 @@ the script can be re-run to pick up newly published responses.
 
 Usage:
     py src/fetch_horingssvar.py [--dry-run]
+
+Options:
+    --dry-run   Check the hearing page and report which responses/documents would
+                be collected, without downloading files or writing input/ or
+                manifest.json. Network requests are still made to inspect the
+                published responses.
+
+Without --dry-run, the script downloads new response documents to
+background/horing-nou-2026-12/input/ and updates manifest.json. Existing
+documents are left unchanged; re-running the script checks for newly published
+responses.
 """
 
 import argparse
@@ -253,7 +264,10 @@ def collect(dry_run: bool) -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
     parser.add_argument("--dry-run", action="store_true", help="list what would be collected without writing")
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     return collect(parser.parse_args().dry_run)

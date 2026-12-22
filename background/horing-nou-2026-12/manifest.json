@@ -1391,7 +1391,7 @@
       "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=89551fb8-1916-438e-bacd-3bdd9ec02579",
       "date": "2026-11-03",
       "response_type": "Med merknad",
-      "status": "collected"
+      "status": "error: HTTP 429"
     },
     {
       "uid": "c98afc4b-4c43-4eac-96b0-b6155557ec06",
@@ -1719,7 +1719,81 @@
       "date": "2026-12-15",
       "response_type": "Med merknad",
       "status": "collected"
+    },
+    {
+      "uid": "46fadc16-e26b-4497-b6a9-4f4d259af549",
+      "sender": "Forbundet Styrke",
+      "listed_name": "Forbundet Styrke",
+      "registered_category": "Arbeidstakerorganisasjon",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 61,
+      "first_seen": "2026-12-22",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "1cca2b5f-77c6-4852-9510-4517ae9471e5",
+          "original_name": "Høringssvar Helsereformen.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=1cca2b5f-77c6-4852-9510-4517ae9471e5",
+          "localPath": "background/horing-nou-2026-12/input/061-forbundet-styrke.pdf",
+          "format": "pdf",
+          "sha256": "c8778a713ff97513a10aec7e4f7d5b19a41a1febb14cfa5c7a259da8c609c641",
+          "retrievedDate": "2026-12-22"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=46fadc16-e26b-4497-b6a9-4f4d259af549",
+          "localPath": "background/horing-nou-2026-12/input/061-forbundet-styrke-2.html",
+          "format": "html",
+          "sha256": "51af973b179a7d66456ae5a705a73ac1ac8387fd66bb6e21972ff2cc049e494f",
+          "retrievedDate": "2026-12-22"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=46fadc16-e26b-4497-b6a9-4f4d259af549",
+      "date": "2026-12-17",
+      "response_type": "Med merknad",
+      "status": "collected"
+    },
+    {
+      "uid": "60c68885-afbb-40c0-953a-68047aa65814",
+      "sender": "Nord-Troms Interkommunale Politiske Råd",
+      "listed_name": "Nord-Troms Interkommunale Politiske Råd",
+      "registered_category": "Kommune",
+      "listed_response_type": null,
+      "direct_file_url": null,
+      "number": 62,
+      "first_seen": "2026-12-22",
+      "documents": [
+        {
+          "kind": "attachment",
+          "vedleggId": "cc9109c8-5920-4a4c-b32f-792b938f536d",
+          "original_name": "Figur 1 Nærhelsetjenestemodell Nord- Troms.pdf",
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/Download/?vedleggId=cc9109c8-5920-4a4c-b32f-792b938f536d",
+          "localPath": "background/horing-nou-2026-12/input/062-nord-troms-interkommunale-politiske-rad.pdf",
+          "format": "pdf",
+          "sha256": "f5e8ef098ac83705c50c10c47d35596cc275b0d8f060573d59347fe90b307c4f",
+          "retrievedDate": "2026-12-22"
+        },
+        {
+          "kind": "text",
+          "vedleggId": null,
+          "original_name": null,
+          "onlineUrl": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=60c68885-afbb-40c0-953a-68047aa65814",
+          "localPath": "background/horing-nou-2026-12/input/062-nord-troms-interkommunale-politiske-rad-2.html",
+          "format": "html",
+          "sha256": "6a6f51bd445fba682f3188742138204388006dcc8397627eb70581bad755f621",
+          "retrievedDate": "2026-12-22"
+        }
+      ],
+      "on_address_list": false,
+      "page_url": "https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/?uid=60c68885-afbb-40c0-953a-68047aa65814",
+      "date": "2026-12-17",
+      "response_type": "Med merknad",
+      "status": "collected"
     }
   ],
-  "last_checked": "2026-12-18T10:27:20+00:00"
+  "last_checked": "2026-12-22T06:35:54+00:00"
 }

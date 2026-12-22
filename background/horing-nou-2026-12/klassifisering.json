@@ -1723,5 +1723,91 @@
         ]
       }
     }
+  },
+  "061": {
+    "agent_type": "Organization",
+    "stakeholder_category": "helsepersonell",
+    "category_basis": "helsepersonell: arbeidstaker- og fagforening som representerer helse- og omsorgstjenestens ansatte, herunder helsefaglige, tekniske og laboratoriearbeidere.",
+    "metadata_confidence": "medium",
+    "documents": {
+      "061-forbundet-styrke.pdf": {
+        "title": "Høringssvar fra Forbundet Styrke – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Forbundet Styrke støtter hovedretningen i utredningen og ber om tydeligere ansvar, lokal beredskap og bedre rehabilitering. Svaret fremhever involvering av tillitsvalgte, kompetanseutvikling, gode arbeidsvilkår og forebygging av psykisk uhelse i arbeidslivet. Det etterlyser også nasjonal beredskap og produksjonskapasitet for kritiske legemidler og medisinsk utstyr.",
+        "subject": [
+          "arbeidsmiljø",
+          "helsepersonell",
+          "medbestemmelse",
+          "beredskap",
+          "rehabilitering",
+          "psykisk helse",
+          "legemiddelberedskap"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation",
+          "organizational_or_governance",
+          "economic_or_financial"
+        ]
+      },
+      "061-forbundet-styrke-2.html": {
+        "title": "Følgetekst til høringssvar fra Forbundet Styrke – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Kort følgetekst som viser til vedlagt høringssvar fra Forbundet Styrke.",
+        "subject": [
+          "høringssvar",
+          "medbestemmelse",
+          "arbeidsmiljø"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view"
+        ]
+      }
+    }
+  },
+  "062": {
+    "agent_type": "Organization",
+    "stakeholder_category": "kommunesektor",
+    "category_basis": "kommunesektor: interkommunalt politisk råd for kommunene Nordreisa, Skjervøy, Kåfjord og Kvænangen.",
+    "metadata_confidence": "high",
+    "documents": {
+      "062-nord-troms-interkommunale-politiske-rad.pdf": {
+        "title": "Figur 1: nærhelsetjenestemodell for Nord-Troms – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Skisse av en nærhelsetjenestemodell for psykisk helse i Nord-Troms, med felles inntak og triagering fra kommunale og regionale innganger og tilbud som døgnplasser, poliklinikk, psykologtjenester, FACT og oppfølging.",
+        "subject": [
+          "nærhelsetjenester",
+          "psykisk helse",
+          "triagering",
+          "distrikt",
+          "samhandling"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "technical_or_architectural",
+          "organizational_or_governance"
+        ]
+      },
+      "062-nord-troms-interkommunale-politiske-rad-2.html": {
+        "title": "Høringssvar fra Nord-Troms Interkommunale Politiske Råd – NOU 2026: 12 Én helsetjeneste",
+        "abstract": "Rådet støtter videreføring av delt sørge-for-ansvar og en primærhelsetjeneste som grunnmur, med kommunal legevakt og tilpassede finansieringsordninger i distriktene. Det ønsker å utvikle nærhelsetjenester i Nord-Troms med rammefinansiering, felles inngang til psykisk helsehjelp og tverrfaglige team. Kommunene etterlyser også langvarig finansiering for forskning, og vektlegger lokale behov, samhandling, beredskap og helhetlig tilgang til tjenester.",
+        "subject": [
+          "nærhelsetjenester",
+          "primærhelsetjenester",
+          "distrikt",
+          "psykisk helse",
+          "legevakt",
+          "tverrfaglige team",
+          "forskning"
+        ],
+        "language": "nb",
+        "information_categories": [
+          "stakeholder_view",
+          "recommendation",
+          "organizational_or_governance",
+          "economic_or_financial",
+          "technical_or_architectural"
+        ]
+      }
+    }
   }
 }

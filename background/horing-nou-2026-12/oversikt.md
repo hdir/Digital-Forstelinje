@@ -1,12 +1,12 @@
 # Høringssvar – NOU 2026: 12 Én helsetjeneste
 
-Høringsside: <https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/>. Høringsfrist: 2027-02-02. Sist kontrollert: 2026-12-18T10:27:20+00:00.
+Høringsside: <https://www.regjeringen.no/no/dokumenter/horing-nou-202612-en-helsetjeneste/id3190689/>. Høringsfrist: 2027-02-02. Sist kontrollert: 2026-12-22T06:35:54+00:00.
 
 Filen genereres av `src/build_horing_metadata.py` fra `manifest.json` og `klassifisering.json`. Originalene ligger i `input/`, med metadata i en sidefil `input/<navn>.metadata.md` etter DF-profilen (`.llm/data/metadata-schema.df.json`). Markdown uten metadata ligger i `markdown/`. Høringen har sin egen sidefil, `input/horing-nou-2026-12.metadata.md`.
 
 Oppdatering med nye svar: bruk prompten `.llm/prompts/oppdater-horingssvar-nou-2026-12.md`.
 
-Antall svar: 60. Fordeling på innspillerkategori: privatperson 24, anonym 16, ideell_organisasjon 8, kommunesektor 5, uten innhold 2, helsepersonell 2, offentlig_forvaltning 1, naeringsliv 1, helsetjeneste 1.
+Antall svar: 62. Fordeling på innspillerkategori: privatperson 24, anonym 16, ideell_organisasjon 8, kommunesektor 6, helsepersonell 3, uten innhold 2, offentlig_forvaltning 1, naeringsliv 1, helsetjeneste 1.
 
 | Nr. | Avsender | Kategori | Kategori på regjeringen.no | Dato | Svartype | Dokumenter |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -70,3 +70,5 @@ Antall svar: 60. Fordeling på innspillerkategori: privatperson 24, anonym 16, i
 | 058 | Samarbeidsrådet for Nedre Romerike IPR (SNR) | kommunesektor | Annen offentlig etat | 2026-12-16 | Med merknad | [pdf](markdown/058-samarbeidsradet-for-nedre-romerike-ipr-snr.md) ([metadata](input/058-samarbeidsradet-for-nedre-romerike-ipr-snr.metadata.md)), [html](markdown/058-samarbeidsradet-for-nedre-romerike-ipr-snr-2.md) ([metadata](input/058-samarbeidsradet-for-nedre-romerike-ipr-snr-2.metadata.md)) |
 | 059 | Sentralt Ungdomsråd i Oslo | kommunesektor | Annen | 2026-12-15 | Med merknad | [pdf](markdown/059-sentralt-ungdomsrad-i-oslo.md) ([metadata](input/059-sentralt-ungdomsrad-i-oslo.metadata.md)) |
 | 060 | Søvnforeningen | ideell_organisasjon | Annen frivillig organisasjon | 2026-12-15 | Med merknad | [html](markdown/060-sovnforeningen.md) ([metadata](input/060-sovnforeningen.metadata.md)) |
+| 061 | Forbundet Styrke | helsepersonell | Arbeidstakerorganisasjon | 2026-12-17 | Med merknad | [pdf](markdown/061-forbundet-styrke.md) ([metadata](input/061-forbundet-styrke.metadata.md)), [html](markdown/061-forbundet-styrke-2.md) ([metadata](input/061-forbundet-styrke-2.metadata.md)) |
+| 062 | Nord-Troms Interkommunale Politiske Råd | kommunesektor | Kommune | 2026-12-17 | Med merknad | [pdf](markdown/062-nord-troms-interkommunale-politiske-rad.md) ([metadata](input/062-nord-troms-interkommunale-politiske-rad.metadata.md)), [html](markdown/062-nord-troms-interkommunale-politiske-rad-2.md) ([metadata](input/062-nord-troms-interkommunale-politiske-rad-2.metadata.md)) |
